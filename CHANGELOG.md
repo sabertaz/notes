@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.5.4](https://github.com/sabertaz/notes/compare/v1.5.3...v1.5.4) (2026-12-15)
+
+### :sparkles: Today I Learned
+
+* **agent-claude:** harness setup without skill-creator ([405faa1](https://github.com/sabertaz/notes/commit/405faa1f5979d09be83fb7785795657141bc0d6c))
+* **pnpm:** `pnpx` to `pnpm dlx` ([2c73584](https://github.com/sabertaz/notes/commit/2c7358448df8a36aea3e4a76c7da8be5a75bc86d))
 ## [1.5.3](https://github.com/sabertaz/notes/compare/v1.5.2...v1.5.3) (2026-11-15)
 ## [1.5.2](https://github.com/sabertaz/notes/compare/v1.5.1...v1.5.2) (2026-10-15)
 ## [1.5.1](https://github.com/sabertaz/notes/compare/v1.5.0...v1.5.1) (2026-09-15)
