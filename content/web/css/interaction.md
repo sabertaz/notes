@@ -532,9 +532,9 @@ Scroll-driven [parallax effect](https://dan-webnotes.com/posts/2026-06-02-css-na
 
 ```css
 .parallax {
-  view-timeline-name: --parallax-tl;
-  view-timeline-axis: block;
   overflow: hidden;
+  view-timeline-axis: block;
+  view-timeline-name: --parallax-tl;
 
   & > * {
     scale: calc(1 + var(--parallax-offset, 20) * 2 / 100);

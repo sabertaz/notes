@@ -42,8 +42,8 @@ circle {
   stroke-linejoin: round;
   stroke-dasharray: 14px 4px 4px 4px; /* 实色长度 透明长度 实色长度 透明长度 ... */
   stroke-dashoffset: 0;
-  paint-order: stroke;
   vector-effect: non-scaling-stroke;
+  paint-order: stroke;
 }
 ```
 

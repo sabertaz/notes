@@ -441,7 +441,7 @@ const TransitionGroup = defineComponent({
     for (let i = 0; i < rawChildren.length; i++) {
       const c: VNode = rawChildren[i]
 
-      if (c.tag && c.key != null && String(c.key).indexOf('__vList') !== 0) {
+      if (c.tag && c.key != null && !String(c.key).startsWith('__vList')) {
         children.push(c)
         map[c.key] = c
         ;(c.data || (c.data = {})).transition = transitionData

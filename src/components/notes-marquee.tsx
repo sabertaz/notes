@@ -79,7 +79,7 @@ export function NotesMarquee({ notes = DefaultNotes }: NotesMarqueeProps) {
       <ScrollVelocityContainer className="w-full mt-8">
         {notes.map((row, index) => (
           <ScrollVelocityRow
-            key={row[0]?.href || index}
+            key={row[0]?.href}
             baseVelocity={0.5}
             direction={index % 2 === 0 ? 1 : -1}
             className="py-4"
