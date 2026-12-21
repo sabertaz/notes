@@ -106,8 +106,8 @@ $$
 $$
 
 Given $\boldsymbol{a}$ and $\boldsymbol{b}$, then:
-$(\boldsymbol{a}*\boldsymbol{b})_n=\sum\limits_{\substack{i,j\\i+j=n}}a_i\cdot{b_j}$,
-e.g. $(1,2,3)*(4,5,6)=(4,13,28,27,18)_{0\dots{4}}$.
+$(\boldsymbol{a}\ast\boldsymbol{b})_n=\sum\limits_{\substack{i,j\\i+j=n}}a_i\cdot{b_j}$,
+e.g. $(1,2,3)\ast(4,5,6)=(4,13,28,27,18)_{0\dots{4}}$.
 上述计算可以转换为多项式相乘的形式:
 
 $$
