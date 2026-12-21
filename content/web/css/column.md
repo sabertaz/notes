@@ -252,9 +252,9 @@ Multiple `column` layout:
 
 ```css
 .three-column {
+  column-count: 3;
   column-gap: 1em;
   padding: 1em;
-  column-count: 3;
 }
 
 .three-column > .last-child {

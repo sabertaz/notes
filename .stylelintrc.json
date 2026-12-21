@@ -1,3 +1,14 @@
 {
-  "extends": "@dg-scripts/stylelint-config"
+  "extends": "@dg-scripts/stylelint-config",
+  "overrides": [
+    {
+      "files": ["content/**/*.md"],
+      "rules": {
+        "at-rule-prelude-no-invalid": null,
+        "declaration-property-value-no-unknown": null,
+        "no-invalid-position-declaration": null,
+        "value-no-invalid": null
+      }
+    }
+  ]
 }

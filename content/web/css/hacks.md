@@ -28,7 +28,7 @@ tags: [Web, CSS, Internals]
 
 ```css
 /* Webkit */
-:-webkit-any(tag-not-found),
+:is(tag-not-found),
 .class {
   font-size: 1rem;
 }
