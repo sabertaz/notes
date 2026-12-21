@@ -89,7 +89,7 @@
     "@docusaurus/types": "^3.10.2",
     "@mdx-js/react": "^3.1.1",
     "@tailwindcss/postcss": "^4.3.3",
-    "@types/node": "^24.13.3",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.2.17",
     "@vitest/coverage-v8": "^4.1.10",
     "c8": "^12.0.0",
