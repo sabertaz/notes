@@ -38,4 +38,4 @@ $$
 \end{aligned}
 $$
 
-其中, $\pi^*= \arg\underset{\pi}{\max}(\boldsymbol{r}_\pi + \gamma \boldsymbol{P}_\pi \boldsymbol{v}^*)$.
+其中, $\pi^\ast= \arg\underset{\pi}{\max}(\boldsymbol{r}_\pi + \gamma \boldsymbol{P}_\pi \boldsymbol{v}^\ast)$.

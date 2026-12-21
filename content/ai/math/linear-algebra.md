@@ -145,8 +145,8 @@ $$
 ## Eigenvalue and Eigenvector
 
 $A=\begin{bmatrix}
-  a & b \\
-  c & d
+a & b \\
+c & d
 \end{bmatrix}$
 eigenvalue $A\vec{v}=\lambda\vec{v}$ [quick calculation](https://www.3blue1brown.com/lessons/quick-eigen):
 
