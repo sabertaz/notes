@@ -30,21 +30,9 @@ import LibraryGallery from '@site/src/components/library-gallery'
 
 - [Expo](https://github.com/expo/expo):
   Create React Native app.
-- [T3](https://github.com/t3-oss/create-t3-app):
-  Create fullstack and type-safe Next.js app.
 - [Vue](https://github.com/vuejs/create-vue):
   Create Vue app.
-- [Modern](https://github.com/modern-js-dev/modern.js):
-  Meta-framework suite designed for frontend-focused modern web development.
-- [Projen](https://github.com/projen/projen):
-  New generation of project generators.
-- [Hygen](https://github.com/jondot/hygen):
-  Component generator.
-- [Plop](https://github.com/plopjs/plop):
-  Micro-generator framework to create files with uniformity.
-- [UnBuild](https://github.com/unjs/unbuild):
-  Unified JavaScript build system.
-- [UniBest](https://github.com/unibest-tech/unibest):
+- [UniBest](https://github.com/skiyee/unibest):
   Out-of-box uni-app boilerplate.
 - [Uni](https://github.com/uni-helper/create-uni):
   Create uni-app project.
@@ -57,8 +45,6 @@ import LibraryGallery from '@site/src/components/library-gallery'
   React fullstack app boilerplate.
 - [Start](https://github.com/BearStudio/start-ui-web):
   TanStack boilerplate.
-- [Plasmo](https://github.com/PlasmoHQ/plasmo):
-  Browser extension framework.
 - [WXT](https://github.com/wxt-dev/wxt):
   Next-gen web extension framework.
 - [Extension.js](https://github.com/extension-js/extension.js):
@@ -70,47 +56,17 @@ import LibraryGallery from '@site/src/components/library-gallery'
 
 - [Next](https://github.com/vercel/next.js).
 - [Nuxt](https://github.com/nuxt/nuxt.js).
-- [Remix](https://github.com/remix-run/remix):
-  Fullstack web framework.
-- [Gatsby](https://github.com/gatsbyjs/gatsby).
-- [UMI](https://github.com/umijs/umi).
-- [IceWorks](https://github.com/alibaba/ice).
-- [Blitz](https://github.com/blitz-js/blitz):
-  Fullstack React framework.
 - [Hydrogen](https://github.com/Shopify/hydrogen):
   React-based framework for building Shopify-powered custom storefronts.
-
-### Micro Frontends Solution
-
-- [QianKun](https://github.com/umijs/qiankun):
-  Blazing fast, simple and complete solution for micro frontends.
-- [IceStark](https://github.com/ice-lab/icestark):
-  Micro frontends solution for large application.
-- [Garfish](https://github.com/bytedance/garfish):
-  ByteDance micro frontends framework.
 
 ### Backend Solution
 
 - [Nest](https://github.com/nestjs/nest):
   Enterprise-grade server-side applications on top of TypeScript.
-- [Fastify](https://github.com/fastify/fastify):
-  Fast and low overhead web framework.
 - [HoNo](https://github.com/honojs/hono):
   Web framework built on web standards.
-- [Feathers.js](https://github.com/feathersjs/feathers):
-  Real-time applications framework based on Socket.io.
-- [RedWood](https://github.com/redwoodjs/redwood):
-  App framework for startups.
-- [Amplication](https://github.com/amplication/amplication):
-  Low-code but high quality applications.
-- [LoopBack](https://github.com/loopbackio/loopback-next):
-  Build modern API applications.
-- [Adonis](https://github.com/adonisjs/core):
-  TypeScript-first web framework with support for testing and modern tooling.
 - [ElySia](https://github.com/elysiajs/elysia):
   Ergonomic framework for humans supercharged by Bun.
-- [Oak](https://github.com/oakserver/oak):
-  Middleware framework for handling HTTP with Deno, Bun and Cloudflare Workers.
 - [Wasp](https://github.com/wasp-lang/wasp):
   Fastest way to develop fullstack web apps with React and Node.js.
 
@@ -122,17 +78,13 @@ import LibraryGallery from '@site/src/components/library-gallery'
   Modern publishing, memberships, subscriptions and newsletters.
 - [Payload](https://github.com/payloadcms/payload):
   Fullstack Next.js framework.
-- [Tina](https://github.com/tinacms/tinacms):
-  Markdown and visual editing.
-- [Keystone](https://github.com/keystonejs/keystone):
-  GraphQL headless CMS.
 
 ### Desktop Solution
 
-- [Electron](https://github.com/electron/forge):
-  Build and publish Electron applications.
 - [Tauri](https://github.com/tauri-apps/tauri):
   Smaller, faster and more secure Rust application.
+- [Electron](https://github.com/electron/forge):
+  Build and publish Electron applications.
 - [Neutralino](https://github.com/neutralinojs/neutralinojs):
   Portable and lightweight cross-platform C++ application.
 - [WasmER](https://github.com/wasmerio/wasmer):
@@ -151,61 +103,35 @@ import LibraryGallery from '@site/src/components/library-gallery'
 
 ## State Management
 
-### Atom State Management
+### Client State Management
 
 - [Zustand](https://github.com/pmndrs/zustand):
   Small, fast and scalable bear-bones state-management solution.
-- [JoTai](https://github.com/pmndrs/jotai):
-  Primitive and flexible state management library.
-- [Valtio](https://github.com/pmndrs/valtio):
-  Proxy-state simple for React and VanillaJS.
 - [NanoStores](https://github.com/nanostores/nanostores):
   Atomic tree-shakable stores.
 - [Signals](https://github.com/preactjs/signals):
   Vue-style and performant state management library.
+- [XState](https://github.com/statelyai/xstate):
+  State machines and state charts for modern web.
 - [Pinia](https://github.com/vuejs/pinia):
   Next generation Vue store.
 
-### Redux State Management
-
-- [ReduxToolkit](https://github.com/reduxjs/redux-toolkit):
-  Official core set for efficient Redux development.
-- [Rematch](https://github.com/rematch/rematch):
-  Redux framework.
-- [Reselect](https://github.com/reduxjs/reselect):
-  Selector library for Redux.
-- [Immer](https://github.com/immerjs/immer):
-  Create next immutable state by mutating current one.
-
-### Reactive State Management
-
-- [XState](https://github.com/statelyai/xstate):
-  State machines and state charts for modern web.
-- [ReduxObservable](https://github.com/redux-observable/redux-observable):
-  RxJS middleware for Redux.
-
 ### Server State Management
 
-- [RTKQuery](https://redux-toolkit.js.org/rtk-query/overview):
-  Redux toolkit server state solution.
-- [TanStackQuery](https://github.com/TanStack/query):
+- [Query](https://github.com/TanStack/query):
   Fetching, caching, synchronizing and updating server state.
 - [SWR](https://github.com/vercel/swr):
   React hooks for remote data fetching.
 - [Apollo](https://github.com/apollographql/apollo-client):
   Fully-featured, production ready caching GraphQL client.
-- [URQL](https://github.com/urql-graphql/urql):
-  Highly customizable and versatile GraphQL client.
-- [Evolution](https://github.com/evoluhq/evolu):
-  Local-first platform for privacy and ease of use.
 
 ### Router State Management
 
 - [URLQueryState](https://github.com/47ng/nuqs):
   Type-safe search params state manager, `useState` but stored in URL query string.
-- [TanStackRouter](https://github.com/TanStack/router):
+- [Router](https://github.com/TanStack/router):
   Fully type-safe router for React built-in caching with 1st class search-param APIs.
-- [Router](https://github.com/molefrog/wouter):
+- [Wouter](https://github.com/molefrog/wouter):
   Minimalist-friendly router for React and Preact.
 
 ## Hooks
@@ -213,30 +139,7 @@ import LibraryGallery from '@site/src/components/library-gallery'
 - [ReactUse](https://github.com/streamich/react-use).
 - [AHooks](https://github.com/alibaba/hooks):
   Alibaba hooks.
-- [UseHooks](https://github.com/uidotdev/usehooks):
-  JavaScript hooks.
-- [UseHooksTS](https://github.com/juliencrn/useHooks-ts):
-  TypeScript hooks.
 - [VueUse](https://github.com/vueuse/vueuse).
-
-### State Hooks
-
-- [Optimistic](https://github.com/perceived-dev/optimistic-state):
-  Optimistic state with rollbacks and race condition handling.
-
-### Sensor Hooks
-
-- [Responsive](https://github.com/yocontra/react-responsive):
-  Media query hook.
-
-### Timer Hooks
-
-- [IdleTimer](https://github.com/SupremeTechnopriest/react-idle-timer):
-  User activity timer component.
-
-### AI Hooks
-
-- [UseMCP](https://github.com/modelcontextprotocol/use-mcp).
 
 ## JavaScript
 
@@ -244,8 +147,6 @@ import LibraryGallery from '@site/src/components/library-gallery'
   jQuery lite.
 - [HappyDOM](https://github.com/capricorn86/happy-dom):
   Browser native API.
-- [Construct](https://github.com/francisrstokes/construct-js):
-  Byte-level data structures.
 - [Toolbox](https://github.com/Maximization/nodejs-toolbox-catalog):
   Catalog of categories and libraries for Node.js.
 
@@ -885,37 +786,25 @@ import LibraryGallery from '@site/src/components/library-gallery'
   Bring data to life with SVG, canvas and HTML.
 - [ECharts](https://github.com/apache/echarts):
   Powerful, interactive charting and data visualization.
-- [AntV](https://github.com/ant-design/ant-design-charts):
-  React chart library based on G2Plot, G6, X6, L7.
 - [ReCharts](https://github.com/recharts/recharts):
   Redefined chart library built with React and D3.
-- [HighCharts](https://github.com/highcharts/highcharts):
-  TypeScript charting framework.
 - [VisX](https://github.com/airbnb/visx):
   Collection of expressive, low-level visualization primitives for React.
 - [Sigma](https://github.com/jacomyal/sigma.js):
   Dedicated to graph drawing.
 - [Perspective](https://github.com/finos/perspective):
   Data visualization and analytics component for large streaming datasets.
-- [Ripple](https://github.com/andrewcourtice/ripl):
-  Unified API for high performance 2D graphics rendering and interactive data visualization.
-- [XYFlow](https://github.com/xyflow/xyflow):
-  Building interactive node-based UIs, editors, flow charts and diagrams.
-- [ReaFlow](https://github.com/reaviz/reaflow):
-  Building workflow editors, flow charts and diagrams.
 - [InfoGraphic](http://github.com/antvis/infographic):
   Next-generation infographic generation and rendering framework.
 
 ### Charts Draw
 
-- [TLDraw](https://github.com/tldraw/tldraw):
-  Creating whiteboards and canvas experiences on web.
 - [ExCaliDraw](https://github.com/excalidraw/excalidraw):
   Virtual whiteboard for sketching hand-drawn.
-- [iDraw](https://github.com/idrawjs/idraw):
-  Simple JavaScript framework for drawing on web.
-- [ISOFlow](https://github.com/markmanx/isoflow):
-  React components for drawing network diagrams
+- [TLDraw](https://github.com/tldraw/tldraw):
+  Creating whiteboards and canvas experiences on web.
+- [XYFlow](https://github.com/xyflow/xyflow):
+  Building interactive node-based UIs, editors, flow charts and diagrams.
 
 ### Math
 
@@ -964,10 +853,6 @@ import LibraryGallery from '@site/src/components/library-gallery'
 - [Color](https://github.com/argyleink/css-color-component):
   Modern color picker.
 
-### Clipboard
-
-- [Clipboard.js](https://github.com/zenorocha/clipboard.js).
-
 ### Keyboard
 
 - [CommandK](https://github.com/dip/cmdk):
@@ -976,46 +861,19 @@ import LibraryGallery from '@site/src/components/library-gallery'
   Fast, portable and extensible command-K interface.
 - [HotKey](https://github.com/github/hotkey):
   Trigger action on element with keyboard shortcut.
-- [KMenu](https://github.com/harshhhdev/kmenu):
-  Animated and accessible command palette menu.
-
-### iFrame
-
-- [ReactEmbed](https://github.com/streamich/react-embed):
-  Embed 3rd-party widgets.
-- [Postmate](https://github.com/dollarshaveclub/postmate).
 
 ### Mouse and Touch
 
-- [DnD](https://github.com/react-dnd/react-dnd):
-  Drag and drop for React.
-- [Draggable](https://github.com/Shopify/draggable):
-  JavaScript drag and drop library.
 - [DnDKit](https://github.com/clauderic/dnd-kit):
   Modern, lightweight, performant, accessible and extensible drag and drop toolkit.
 - [PragmaticDnD](https://github.com/atlassian/pragmatic-drag-and-drop):
   Fast drag and drop for any experience on any tech stack.
-- [UseGesture](https://github.com/pmndrs/use-gesture):
-  Component-tied mouse and touch gestures.
 - [Interact.js](https://github.com/taye/interact.js):
   Drag and drop, resizing and multi-touch gestures.
-- [Moveable](https://github.com/daybrush/moveable):
-  Drag, resize, scala, rotate, warp, pinch, group, snap.
-- [Craft.js](https://github.com/prevwong/craft.js):
-  Building extensible drag and drop page editors.
-- [DFlex](https://github.com/dflex-js/dflex):
-  Sophisticated drag and drop library.
 - [AnyTouch](https://github.com/any86/any-touch):
   Small touch gesture library compatible with PC and mobile.
-- [Zoom](https://github.com/retyui/react-quick-pinch-zoom):
-  Multi-touch gestures for zooming and dragging for React.
 - [Haptics](https://github.com/lochie/web-haptics):
   Haptic feedback for mobile web.
-
-### Cursor
-
-- [Blobity](https://github.com/gmrchk/blobity):
-  Next level cursor style library.
 
 ## Time
 
