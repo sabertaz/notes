@@ -1,6 +1,6 @@
 ---
 sidebar_position: 22
-tags: [Programming, OS, Linux, Toolchain, Package, Yum, Rpm]
+tags: [Programming, OS, Linux, Toolchain, Package]
 ---
 
 # Toolchain
@@ -83,7 +83,8 @@ git clone --depth=1 https://github.com/Bash-it/bash-it.git ~/.bash_it && ~/.bash
 ```
 
 ```bash
-winget install OpenJS.NodeJS pnpm.pnpm astral-sh.uv Rustlang.Rustup GoLang.Go BellSoft.LibericaJDK.11
+winget install OpenJS.NodeJS pnpm.pnpm astral-sh.uv Rustlang.Rustup GoLang.Go
+winget install BellSoft.LibericaJDK.11 BrechtSanders.WinLibs.POSIX.UCRT
 ```
 
 ```bash
