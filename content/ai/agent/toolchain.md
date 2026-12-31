@@ -233,6 +233,15 @@ tags: [AI, Generative AI, LLM, Agent, Toolchain, Library]
 - [Scientific](https://github.com/K-Dense-AI/claude-scientific-skills):
   Comprehensive scientific collection.
 
+## Writing
+
+- [Humanizer](https://github.com/blader/humanizer):
+  Remove signs of AI-generated writing from text.
+- [Immersive](https://github.com/immersive-translate/immersive-translate):
+  Translate web pages instantly.
+- [`GrammarLy`](https://github.com/grammarly):
+  Writing and grammar checker.
+
 ## Client
 
 - [`LobeChat`](https://github.com/lobehub/lobe-chat):
@@ -243,16 +252,3 @@ tags: [AI, Generative AI, LLM, Agent, Toolchain, Library]
   All-in-One desktop copilot.
 - [`ChatHub`](https://github.com/chathub-dev/chathub):
   All-in-one chatbot client.
-
-## Copilot
-
-- [Everywhere](https://github.com/DearVa/Everywhere):
-  Context-aware assistant.
-- [Immersive](https://github.com/immersive-translate/immersive-translate):
-  Translate web pages instantly.
-- [`GrammarLy`](https://github.com/grammarly):
-  Writing and grammar checker.
-- [Life](https://github.com/lout33/claude_life_assistant):
-  Personal coach that remembers, notices patterns, and holds accountable.
-- [Health](https://github.com/huifer/Claude-Ally-Health):
-  Intelligent healthcare assistant.
