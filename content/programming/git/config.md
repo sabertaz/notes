@@ -18,6 +18,7 @@ git config --global user.name "sabertaz"
 git config --global user.email sabertazimi@gmail.com
 git config --global core.autocrlf input
 git config --global core.editor nvim
+git config --global core.symlinks true
 git config --global credential.helper store
 git config --global color.ui true
 git config --global commit.template ~/.gitmsg.md
