@@ -106,12 +106,14 @@ tags: [AI, Generative AI, LLM, Agent, Toolchain, Library]
 
 ## Workflow
 
-- [Superpowers](https://github.com/obra/superpowers):
-  Complete software development workflow.
-- [Lifecycle](https://github.com/addyosmani/agent-skills):
-  Production-grade engineering skills across the development lifecycle.
 - [Engineering](https://github.com/mattpocock/skills):
   Shared language engineering fundamentals.
+- [Superpowers](https://github.com/obra/superpowers):
+  Complete software development workflow.
+- [Ponytail](https://github.com/DietrichGebert/ponytail):
+  Write minimal code via minimalism ladder.
+- [Lifecycle](https://github.com/addyosmani/agent-skills):
+  Production-grade engineering skills across the development lifecycle.
 - [Agency](https://github.com/msitarzewski/agency-agents):
   AI specialists ready to transform workflow.
 - [Spec](https://github.com/github/spec-kit):
@@ -122,12 +124,6 @@ tags: [AI, Generative AI, LLM, Agent, Toolchain, Library]
   Autonomous development loop.
 - [Compound](https://github.com/EveryInc/compound-engineering-plugin):
   Compound engineering plugin.
-- [Ponytail](https://github.com/DietrichGebert/ponytail):
-  Write minimal code via minimalism ladder.
-- [`n8n`](https://github.com/Zie619/n8n-workflows):
-  `n8n` workflows.
-- [`Dify`](https://github.com/langgenius/dify):
-  LLM app development platform combines workflow, RAG pipeline, agent capabilities.
 - [GitHub](https://github.com/github/gh-aw):
   GitHub agentic workflows.
 

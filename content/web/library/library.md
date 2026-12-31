@@ -780,7 +780,7 @@ import LibraryGallery from '@site/src/components/library-gallery'
 - [ComplexTree](https://github.com/lukasbach/react-complex-tree):
   Accessible tree component with multi-select and drag-and-drop.
 
-### Chart Visualization
+### Visualization
 
 - [D3](https://github.com/d3/d3):
   Bring data to life with SVG, canvas and HTML.
@@ -797,7 +797,7 @@ import LibraryGallery from '@site/src/components/library-gallery'
 - [InfoGraphic](http://github.com/antvis/infographic):
   Next-generation infographic generation and rendering framework.
 
-### Charts Draw
+### Draw
 
 - [ExCaliDraw](https://github.com/excalidraw/excalidraw):
   Virtual whiteboard for sketching hand-drawn.
@@ -805,6 +805,8 @@ import LibraryGallery from '@site/src/components/library-gallery'
   Creating whiteboards and canvas experiences on web.
 - [XYFlow](https://github.com/xyflow/xyflow):
   Building interactive node-based UIs, editors, flow charts and diagrams.
+- [Mermaid](https://github.com/mermaid-js/mermaid):
+  Generation of diagram and flowchart from text or Markdown.
 
 ### Math
 
@@ -2065,18 +2067,6 @@ import LibraryGallery from '@site/src/components/library-gallery'
   NPM dependencies updater.
 - [AllStar](https://github.com/ossf/allstar):
   Set and enforce security policies.
-
-### UML
-
-- [Mermaid](https://github.com/mermaid-js/mermaid):
-  Generation of diagram and flowchart from text or Markdown.
-- [Draw.io](https://github.com/jgraph/drawio).
-- [FlowChart](https://github.com/adrai/flowchart.js):
-  Draws simple SVG flow chart diagrams from textual representation of diagram.
-- [PlantUML](https://github.com/plantuml/plantuml):
-  Generate UML diagram from textual description.
-- [DrawDB](https://github.com/drawdb-io/drawdb):
-  Simple and intuitive online database design and SQL generator.
 
 ## DevOps
 
