@@ -4,7 +4,7 @@
   flex: 1;
   align-items: center;
   justify-content: center;
-  padding: 4rem 0;
+  padding: clamp(0.5rem, 2vh, 4rem) 0;
   overflow: hidden;
   text-align: center;
   background-color: var(--background);

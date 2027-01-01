@@ -18,27 +18,25 @@ export function meta(_args: Route.MetaArgs) {
 
 export default function Home() {
   return (
-    <>
-      <HomeLayout {...baseOptions()}>
-        <div className={styles.banner}>
-          <div className="container mx-auto px-4">
-            <h1 className="mb-4 text-4xl font-bold md:text-6xl">
-              Personal
-              <LineShadowText className="italic ml-2">Notes</LineShadowText>
-            </h1>
-            <p className="mb-6 text-lg text-fd-muted-foreground md:text-xl">
-              {tagline}
-            </p>
-            <div className="flex items-center justify-center">
-              <RainbowButton asChild size="lg">
-                <Link to="/intro">Start to Read 🎉</Link>
-              </RainbowButton>
-            </div>
-            <NotesMarquee />
+    <HomeLayout {...baseOptions()}>
+      <div className={styles.banner}>
+        <div className="container mx-auto px-4">
+          <h1 className="mb-4 text-4xl font-bold md:text-6xl">
+            Personal
+            <LineShadowText className="italic ml-2">Notes</LineShadowText>
+          </h1>
+          <p className="mb-6 text-lg text-fd-muted-foreground md:text-xl">
+            {tagline}
+          </p>
+          <div className="flex items-center justify-center">
+            <RainbowButton asChild size="lg">
+              <Link to="/intro">Start to Read 🎉</Link>
+            </RainbowButton>
           </div>
+          <NotesMarquee />
         </div>
-      </HomeLayout>
+      </div>
       <SiteFooter />
-    </>
+    </HomeLayout>
   )
 }

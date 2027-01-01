@@ -12,7 +12,6 @@ import {
 } from 'fumadocs-ui/layouts/docs/page'
 import { use } from 'react'
 import { useMDXComponents } from '@/components/mdx'
-import { SiteFooter } from '@/components/site-footer'
 import { baseOptions } from '@/lib/layout.shared'
 import { appName, getPageImageUrl, gitConfig } from '@/lib/shared'
 import { docsClient, source } from '@/lib/source'
@@ -84,11 +83,8 @@ export default function Page({ loaderData }: Route.ComponentProps) {
   const { pageTree, ...page } = useFumadocsLoader(loaderData)
 
   return (
-    <>
-      <DocsLayout {...baseOptions()} tree={pageTree}>
-        <Content {...page} />
-      </DocsLayout>
-      <SiteFooter />
-    </>
+    <DocsLayout {...baseOptions()} tree={pageTree}>
+      <Content {...page} />
+    </DocsLayout>
   )
 }

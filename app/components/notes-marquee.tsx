@@ -58,7 +58,7 @@ function NoteCard({ note, className }: { note: Note, className?: string }) {
   return (
     <Link to={note.href} className={cn('block no-underline!', className)}>
       <Card className="group w-56 h-full truncate border-none p-0 shadow-none">
-        <MagicCard className="py-6">
+        <MagicCard className="py-6 md:py-[clamp(0.5rem,1.5vh,1.5rem)]">
           <CardHeader>
             <Badge className="mb-2">{note.category}</Badge>
             <CardTitle className="text-left">{note.title}</CardTitle>
@@ -76,13 +76,13 @@ interface NotesMarqueeProps {
 export function NotesMarquee({ notes = DefaultNotes }: NotesMarqueeProps) {
   return (
     <div className="relative flex container flex-col items-center justify-center overflow-hidden">
-      <ScrollVelocityContainer className="w-full mt-8">
+      <ScrollVelocityContainer className="w-full mt-8 md:mt-[clamp(0.5rem,2vh,2rem)]">
         {notes.map((row, index) => (
           <ScrollVelocityRow
             key={row[0]?.href}
             baseVelocity={0.5}
             direction={index % 2 === 0 ? 1 : -1}
-            className="py-4"
+            className="py-4 md:py-[clamp(0.25rem,0.75vh,1rem)]"
           >
             {row.map(note => (
               <NoteCard key={note.href} note={note} className="mx-3" />

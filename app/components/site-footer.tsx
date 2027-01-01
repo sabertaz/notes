@@ -52,12 +52,12 @@ const copyrightYear = new Date().getFullYear()
 export function SiteFooter() {
   return (
     <footer className="border-t border-fd-border bg-fd-background">
-      <div className="container mx-auto px-4 py-10">
+      <div className="container mx-auto px-4 py-10 md:py-[clamp(0.5rem,1.5vh,2.5rem)]">
         <div className="grid grid-cols-1 gap-8 text-center sm:grid-cols-3 md:text-left">
           {columns.map(column => (
             <div key={column.title}>
-              <h2 className="mb-3 font-semibold text-fd-foreground">{column.title}</h2>
-              <ul className="space-y-2">
+              <h2 className="mb-3 font-semibold text-fd-foreground md:mb-1">{column.title}</h2>
+              <ul className="space-y-2 md:space-y-0.5">
                 {column.items.map(item => (
                   <li key={item.label}>
                     {item.to != null
@@ -69,7 +69,7 @@ export function SiteFooter() {
             </div>
           ))}
         </div>
-        <div className="mt-8 text-center text-sm text-fd-muted-foreground">
+        <div className="mt-8 text-center text-sm text-fd-muted-foreground md:mt-2">
           Copyright ©
           {' '}
           {copyrightYear}
