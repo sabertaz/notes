@@ -7,10 +7,12 @@ import {
   DocsPage,
   DocsTitle,
   MarkdownCopyButton,
+  PageLastUpdate,
   ViewOptionsPopover,
 } from 'fumadocs-ui/layouts/docs/page'
 import { use } from 'react'
 import { useMDXComponents } from '@/components/mdx'
+import { SiteFooter } from '@/components/site-footer'
 import { baseOptions } from '@/lib/layout.shared'
 import { appName, getPageImageUrl, gitConfig } from '@/lib/shared'
 import { docsClient, source } from '@/lib/source'
@@ -25,6 +27,7 @@ export async function loader({ params }: Route.LoaderArgs) {
     path: page.path,
     title: page.data.title,
     description: page.data.description,
+    lastModified: page.data.lastModified?.toISOString(),
     markdownUrl: `/llms.mdx${page.url}.md`,
     pageTree: await source.serializePageTree(source.getPageTree()),
     imagePath: getPageImageUrl(page).url,
@@ -35,12 +38,14 @@ function Content({
   path,
   title,
   description,
+  lastModified,
   markdownUrl,
   imagePath,
 }: {
   path: string
   title: string
   description?: string
+  lastModified?: string
   markdownUrl: string
   imagePath: string
 }) {
@@ -54,7 +59,13 @@ function Content({
   const ogImageUrl = `${import.meta.env.BASE_URL}${imagePath.replace(/^\//, '')}`
 
   return (
-    <DocsPage toc={toc}>
+    <DocsPage
+      toc={toc}
+      footer={{
+        children: lastModified != null
+          && <PageLastUpdate className="mt-4" date={new Date(lastModified)} />,
+      }}
+    >
       <title>{`${title} | ${appName}`}</title>
       {description != null && <meta name="description" content={description} />}
       <meta property="og:image" content={ogImageUrl} />
@@ -78,8 +89,11 @@ export default function Page({ loaderData }: Route.ComponentProps) {
   const { pageTree, ...page } = useFumadocsLoader(loaderData)
 
   return (
-    <DocsLayout {...baseOptions()} tree={pageTree}>
-      <Content {...page} />
-    </DocsLayout>
+    <>
+      <DocsLayout {...baseOptions()} tree={pageTree}>
+        <Content {...page} />
+      </DocsLayout>
+      <SiteFooter />
+    </>
   )
 }

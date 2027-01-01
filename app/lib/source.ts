@@ -7,6 +7,7 @@ import { docsRoute } from './shared'
 const docs = defineDocs({
   dir: 'content',
   docs: {
+    lastModified: true,
     schema: pageSchema.extend({
       tags: z.array(z.string()).optional(),
     }),
