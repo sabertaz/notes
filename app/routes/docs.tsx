@@ -59,13 +59,7 @@ function Content({
   const ogImageUrl = `${import.meta.env.BASE_URL}${imagePath.replace(/^\//, '')}`
 
   return (
-    <DocsPage
-      toc={toc}
-      footer={{
-        children: lastModified != null
-          && <PageLastUpdate className="mt-4" date={new Date(lastModified)} />,
-      }}
-    >
+    <DocsPage toc={toc}>
       <title>{`${title} | ${appName}`}</title>
       {description != null && <meta name="description" content={description} />}
       <meta property="og:image" content={ogImageUrl} />
@@ -81,6 +75,7 @@ function Content({
       <DocsBody>
         <Mdx components={useMDXComponents()} />
       </DocsBody>
+      {lastModified != null && <PageLastUpdate date={new Date(lastModified)} />}
     </DocsPage>
   )
 }
