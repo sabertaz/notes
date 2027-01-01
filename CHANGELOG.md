@@ -2,6 +2,31 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.6.0](https://github.com/sabertaz/notes/compare/v1.5.4...v1.6.0) (2027-01-01)
+
+### :sparkles: Features
+
+* **website:** migrate from Docusaurus to Fumadocs ([#767](https://github.com/sabertaz/notes/issues/767)) ([aa963b6](https://github.com/sabertaz/notes/commit/aa963b6e7e024e9ab27a110117778063209e3ee3))
+* **website:** site footer and last modified date ([4bf4c57](https://github.com/sabertaz/notes/commit/4bf4c57a67a223b0d16c2f68b40aece36d1c51a0))
+
+### :sparkles: Today I Learned
+
+* **agent-claude:** context7 find-docs skill setup ([a26e247](https://github.com/sabertaz/notes/commit/a26e24757232990a658b03afe0338961d2c92880))
+* **agent-claude:** harness plugins and skills setup ([db063bd](https://github.com/sabertaz/notes/commit/db063bd98431194a754605d763f8e0b0727f37e5))
+* **agent-claude:** setup claude code ([52f0cb1](https://github.com/sabertaz/notes/commit/52f0cb1c8526b1940b4d826c6b29e2653f4ab487))
+* **agent-skills:** writing skills ([11f43ad](https://github.com/sabertaz/notes/commit/11f43ad3d52173bb288b87c8d2a8600b5de2e975))
+* **deps:** update dependencies (non-major) ([#758](https://github.com/sabertaz/notes/issues/758)) ([72db0cf](https://github.com/sabertaz/notes/commit/72db0cfe196430c9891af15c25f78ecef4f89bd8))
+* **deps:** update dependency motion to v15 ([#766](https://github.com/sabertaz/notes/issues/766)) ([b71ca91](https://github.com/sabertaz/notes/commit/b71ca9194e96a5f8bdf626d196b10be81f5b8e36))
+* **git-config:** set `core.symlinks` to true ([352fcc3](https://github.com/sabertaz/notes/commit/352fcc369d9e33249899e541c7b52b6eaee00988))
+* **git-config:** Windows symlink developer mode and `MSYS=winsymlinks:nativestrict` ([adf6c8f](https://github.com/sabertaz/notes/commit/adf6c8fa966a706a2c05511832f226b9b968b52b))
+* **library:** remove legacy library ([a5da473](https://github.com/sabertaz/notes/commit/a5da47336d87f05367897b0a6462029cf2f82763))
+* **linux-toolchain:** setup mingw GCC ([ba4beab](https://github.com/sabertaz/notes/commit/ba4beab95e1fee6e1c0734a83193844949537874))
+* **web-library:** documentation tooling ([5f56918](https://github.com/sabertaz/notes/commit/5f5691823ecbc4c52abbf90ab63af749e92454fd))
+* **web-library:** remove deprecated and legacy libs ([37df9e2](https://github.com/sabertaz/notes/commit/37df9e24e0341e336c76533115c7e9f35daf15c7))
+* **website:** landing page footer and viewport fit ([c75f00e](https://github.com/sabertaz/notes/commit/c75f00e4aa4f5bdffe53cbbcdb11a1a39c96191c))
+* **website:** last updated placement above pagination ([a60a1c1](https://github.com/sabertaz/notes/commit/a60a1c1264a8f6380604fb10e87a23028508e0bc))
+* **website:** vercel config in GitHub Pages artifact ([948e1b2](https://github.com/sabertaz/notes/commit/948e1b229d1f84ffe000ce2d55f49a34aef917aa))
+
 ## [1.5.4](https://github.com/sabertaz/notes/compare/v1.5.3...v1.5.4) (2026-12-15)
 
 ### :sparkles: Today I Learned
