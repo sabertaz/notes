@@ -56,6 +56,20 @@ git config --global commit.gpgsign true
 git config --global gpg.program gpg
 ```
 
+:::tip[Windows Symlink]
+
+Windows 下 `core.symlinks` 需要管理员权限或开发者模式才能创建真正的符号链接,
+可用以下命令开启开发者模式 (重启终端后生效):
+
+```powershell
+reg add "HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\AppModelUnlock" /t REG_DWORD /f /v AllowDevelopmentWithoutDevLicense /d 1
+```
+
+Git Bash 中需设置 `export MSYS=winsymlinks:nativestrict`,
+`ln -s` 才会创建原生符号链接 (否则会退化为普通文件副本或目录联接).
+
+:::
+
 ## GPG
 
 [Generate new GPG key](https://docs.github.com/authentication/managing-commit-signature-verification/generating-a-new-gpg-key):
