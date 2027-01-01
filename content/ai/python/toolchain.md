@@ -23,8 +23,10 @@ rm ~/.local/bin/uv ~/.local/bin/uvx
 Install Python:
 
 ```bash
-uv python install --default # Global
-uv python install 3.14      # Virtual environment
+uv python install --default      # Global
+uv python install 3.14           # Virtual environment
+uv python install 3.14 --default # Link python and python3
+uv python update-shell           # Add Python executable directory to PATH
 uv python list
 uv run --python 3.14 script.py
 uvx python@3.14 -c "print('hello world')"
