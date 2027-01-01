@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Patterns"
 tags: [AI, Generative AI, LLM, Agent, Pattern]
 ---
-
-# Patterns
 
 Agent design [patterns](https://rlancemartin.github.io/2026/01/09/agent_design):
 

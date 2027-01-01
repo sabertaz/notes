@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Monte Carlo"
 tags: [AI, ML, RL, MC]
 ---
-
-# Monte Carlo
 
 ## Estimation
 

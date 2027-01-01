@@ -1,0 +1,16 @@
+{
+  "title": "HTML",
+  "pages": [
+    "emmet",
+    "layout",
+    "head",
+    "attributes",
+    "content",
+    "media",
+    "form",
+    "table",
+    "iframe",
+    "a11y",
+    "..."
+  ]
+}

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 9
+title: "Literal"
 tags: [Web, TypeScript, Literal, String, Template Literal]
 ---
-
-# Literal
 
 ```ts
 type CardinalDirection = 'North' | 'East' | 'South' | 'West'

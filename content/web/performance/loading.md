@@ -1,9 +1,7 @@
 ---
-sidebar_position: 6
+title: "Loading"
 tags: [Web, Performance, Loading]
 ---
-
-# Loading
 
 ## Critical Path
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 28
+title: "Functional JavaScript"
 tags: [Web, JavaScript, ECMAScript, Functional Programming]
 ---
-
-# Functional JavaScript
 
 - Avoid mutation.
 - First class functions.
@@ -42,7 +40,7 @@ to advance the state of a program in a pure manner:
 
 :::
 
-:::caution[Cons]:
+:::caution[Cons]
 
 - Verbose.
 - More object creation.

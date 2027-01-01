@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "PNPM"
 tags: [Web, Node.js, Package Manager, PNPM]
 ---
-
-# PNPM
 
 ## Installation
 

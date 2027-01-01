@@ -1,9 +1,7 @@
 ---
-sidebar_position: 6
+title: "Context"
 tags: [Web, React, Hook, Context]
 ---
-
-# Context
 
 - Create custom `XXXContextProvider`:
   一般都不会裸露地使用 Context.Provider, 而是封装为独立的 Provider 组件,

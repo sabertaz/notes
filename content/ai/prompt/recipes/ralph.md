@@ -1,4 +1,6 @@
-# Ralph Loop
+---
+title: "Ralph Loop"
+---
 
 ## Paradigm
 

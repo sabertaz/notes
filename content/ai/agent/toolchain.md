@@ -1,9 +1,7 @@
 ---
-sidebar_position: 50
+title: "Toolchain"
 tags: [AI, Generative AI, LLM, Agent, Toolchain, Library]
 ---
-
-# Toolchain
 
 ## Collections
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 50
+title: "Best Practices"
 tags: [Web, DevOps, Security, Best Practice]
 ---
-
-# Best Practices
 
 ## Principles
 

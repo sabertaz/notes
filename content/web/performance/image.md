@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Images"
 tags: [Web, Performance, Image]
 ---
-
-# Images
 
 - Responsive images with `srcset` (LCP):
   - Modern format: WebP/SVG.

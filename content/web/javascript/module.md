@@ -1,9 +1,7 @@
 ---
-sidebar_position: 23
+title: "Module"
 tags: [Web, JavaScript, ECMAScript, Module, CJS, AMD, UMD, ESM]
 ---
-
-# Module
 
 ## Principles
 

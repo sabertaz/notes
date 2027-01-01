@@ -1,9 +1,7 @@
 ---
-sidebar_position: 15
+title: "Inheritance"
 tags: [Web, JavaScript, ECMAScript, Object]
 ---
-
-# Inheritance
 
 ## Prototype Proxy
 

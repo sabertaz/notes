@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Box Model"
 tags: [Web, CSS, Layout, Box]
 ---
-
-# Box Model
 
 [Box model](https://learn.shayhowe.com/html-css/opening-the-box-model):
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Code Generation"
 tags: [CS, Compiler, CodeGen, Stack, Register]
 ---
-
-# Code Generation
 
 为数据分配计算资源:
 

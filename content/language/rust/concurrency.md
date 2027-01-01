@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "Concurrency"
 tags: [Language, Rust, Concurrency, Asynchronous, Thread, Await, Mutex, Semaphore]
 ---
-
-# Concurrency
 
 ## Model
 

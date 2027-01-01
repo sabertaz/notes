@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Buffer"
 tags: [Programming, Vim]
 ---
-
-# Buffer
 
 | 命令                           | 作用             |
 | :----------------------------- | :--------------- |

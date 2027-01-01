@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Intermediate Representation"
 tags: [CS, Compiler, IR, Optimization]
 ---
-
-# Intermediate Representation
 
 IR:
 

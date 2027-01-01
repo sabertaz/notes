@@ -1,9 +1,7 @@
 ---
-sidebar_position: 40
+title: "Transform"
 tags: [Web, CSS, Animation, Transform]
 ---
-
-# Transform
 
 `transform`:
 

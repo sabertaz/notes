@@ -1,9 +1,7 @@
 ---
+title: "Directives"
 tags: [Web, Vue, Directive]
-sidebar_position: 10
 ---
-
-# Directives
 
 ## Control Flow
 

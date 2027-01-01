@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Gate"
 tags: [Language, Verilog, Gate]
 ---
-
-# Gate
 
 - `and`
 - `nand`: 与非

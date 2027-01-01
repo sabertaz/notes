@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Values"
 tags: [Web, CSS, Value]
 ---
-
-# Values
 
 ## Data Types
 

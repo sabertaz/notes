@@ -1,9 +1,7 @@
 ---
-sidebar_position: 22
+title: "Gradient"
 tags: [Web, CSS, Gradient]
 ---
-
-# Gradient
 
 ## Color Stop List
 

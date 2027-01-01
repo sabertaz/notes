@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Remote"
 tags: [Programming, Git, Remote]
 ---
-
-# Remote
 
 添加与删除远程仓库源:
 

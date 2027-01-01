@@ -1,9 +1,7 @@
 ---
-sidebar_position: 7
+title: "Memory"
 tags: [CS, System, OS, Memory]
 ---
-
-# Memory
 
 ## Boot Loader
 

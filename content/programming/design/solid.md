@@ -1,8 +1,7 @@
 ---
+title: "SOLID"
 tags: [Programming, DevOps, Design Pattern, SOLID]
 ---
-
-# SOLID
 
 - Single Responsibility Principle: 单一功能原则.
 - Open-closed Principle: 开闭原则.

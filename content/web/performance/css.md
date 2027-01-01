@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Effective CSS"
 tags: [Web, Performance, CSS]
 ---
-
-# Effective CSS
 
 ## Will Change
 

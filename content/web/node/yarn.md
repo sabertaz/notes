@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Yarn"
 tags: [Web, Node.js, Package Manager, Yarn]
 ---
-
-# Yarn
 
 ## Berry
 

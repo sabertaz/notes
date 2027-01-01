@@ -1,9 +1,7 @@
 ---
-sidebar_position: 13
+title: "Mapped"
 tags: [Web, TypeScript, Mapped, Gymnastics]
 ---
-
-# Mapped
 
 ```ts
 type Readonly<T> = { readonly [P in keyof T]: T[P] }

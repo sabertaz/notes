@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Cascading"
 tags: [Web, CSS, Cascading, Layer, Scope, Specificity, Inheritance]
 ---
-
-# Cascading
 
 ## CSS Working Group
 

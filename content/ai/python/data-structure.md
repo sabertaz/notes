@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Data Structure"
 tags: [AI, Language, Python, String, List, Tuple, Dictionary]
 ---
-
-# Data Structure
 
 ## String
 

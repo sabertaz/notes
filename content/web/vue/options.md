@@ -1,9 +1,7 @@
 ---
+title: "Options"
 tags: [Web, Vue, Internals, Options]
-sidebar_position: 22
 ---
-
-# Options
 
 Parent component options:
 

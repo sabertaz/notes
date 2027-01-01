@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "Background"
 tags: [Web, CSS, Background, Parallax]
 ---
-
-# Background
 
 ## Color
 

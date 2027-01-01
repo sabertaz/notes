@@ -1,9 +1,7 @@
 ---
-sidebar_position: 28
+title: "SVG"
 tags: [Web, CSS, SVG]
 ---
-
-# SVG
 
 ## Size
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 22
+title: "Toolchain"
 tags: [Programming, OS, Linux, Toolchain, Package]
 ---
-
-# Toolchain
 
 ## Mirrors
 

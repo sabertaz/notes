@@ -1,9 +1,7 @@
 ---
-sidebar_position: 42
+title: "Animation"
 tags: [Web, CSS, Animation]
 ---
-
-# Animation
 
 ## Properties
 

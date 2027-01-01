@@ -1,9 +1,7 @@
 ---
-sidebar_position: 22
+title: "Visitor"
 tags: [Programming, Design, Design Pattern, Behavioral Pattern]
 ---
-
-# Visitor
 
 Separating an algorithm from an object structure on which it operates.
 

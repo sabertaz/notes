@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "HTTP 2"
 tags: [Web, Network, HTTP]
 ---
-
-# HTTP 2
 
 在 HTTP/1.x 中, 每次请求都会建立一次 HTTP 连接:
 

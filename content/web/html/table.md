@@ -1,9 +1,7 @@
 ---
-sidebar_position: 13
+title: "Table"
 tags: [Web, HTML, Table]
 ---
-
-# Table
 
 `<table>` 元素添加了以下属性和方法:
 

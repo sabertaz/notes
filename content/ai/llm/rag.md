@@ -1,9 +1,7 @@
 ---
-sidebar_position: 30
+title: "Retrieval-Augmented Generation"
 tags: [AI, Generative AI, LLM, RAG]
 ---
-
-# Retrieval-Augmented Generation
 
 检索增强生成, 通常称为 RAG (Retrieval-Augmented Generation),
 是一种强大的聊天机器人的设计模式.

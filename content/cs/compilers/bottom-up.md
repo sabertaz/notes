@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Bottom-Up Parsing"
 tags: [CS, Compiler, Syntax, LR0, SLR, LALR]
 ---
-
-# Bottom-Up Parsing
 
 :::tip
 

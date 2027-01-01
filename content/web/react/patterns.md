@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Patterns"
 tags: [Web, React, Pattern]
 ---
-
-# Patterns
 
 ## Higher Order Components
 

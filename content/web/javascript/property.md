@@ -1,9 +1,7 @@
 ---
-sidebar_position: 14
+title: "Property"
 tags: [Web, JavaScript, ECMAScript, Object]
 ---
-
-# Property
 
 ## Descriptor
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 23
+title: "Create React App"
 tags: [Web, React, Toolchain]
 ---
-
-# Create React App
 
 ```bash
 npx create-react-app app-name --scripts-version @sabertazimi/react-scripts --use-npm

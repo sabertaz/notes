@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Function"
 tags: [Language, C++, Function]
 ---
-
-# Function
 
 ## Default Parameters
 

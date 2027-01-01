@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Authentication"
 tags: [Web, DevOps, Authentication]
 ---
-
-# Authentication
 
 ## Cookie
 

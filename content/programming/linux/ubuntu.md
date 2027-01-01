@@ -1,9 +1,7 @@
 ---
-sidebar_position: 31
+title: "Ubuntu"
 tags: [Programming, OS, Linux, Distribution, Ubuntu]
 ---
-
-# Ubuntu
 
 ## APT Key
 

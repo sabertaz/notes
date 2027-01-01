@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Bellman Optimality Equation"
 tags: [AI, ML, RL, Bellman, Optimal]
 ---
-
-# Bellman Optimality Equation
 
 ## Policy
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 35
+title: "Update"
 tags: [Web, React, Internals, Reconciler]
 ---
-
-# Update
 
 [Update and Update Queue](https://github.com/facebook/react/blob/main/packages/react-reconciler/src/ReactUpdateQueue.js):
 

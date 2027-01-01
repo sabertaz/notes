@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Process"
 tags: [Programming, OS, Linux, System, Process]
 ---
-
-# Process
 
 ## `uptime`
 

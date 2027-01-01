@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Media"
 tags: [Web, HTML, Media]
 ---
-
-# Media
 
 ## Figure
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 13
+title: "Bundlers"
 tags: [Web, DevOps, Bundler, Rollup, Vite, ESBuild]
 ---
-
-# Bundlers
 
 ## Rollup
 

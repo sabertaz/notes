@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Callback"
 tags: [Web, React, Hook, Callback]
 ---
-
-# Callback
 
 - Returns a memoized callback.
 - 对事件句柄进行缓存, `useState` 的第二个返回值是 `dispatch`,

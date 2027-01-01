@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Bellman Equation"
 tags: [AI, ML, RL, Bellman]
 ---
-
-# Bellman Equation
 
 ## State Value
 

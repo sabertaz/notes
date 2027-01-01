@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Error"
 tags: [Language, Rust, Error]
 ---
-
-# Error
 
 ## Result
 

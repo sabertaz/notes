@@ -1,8 +1,7 @@
 ---
+title: "UI Design"
 description: UI 设计规范文档
 ---
-
-# UI Design
 
 ## 1. 设计原则
 

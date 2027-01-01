@@ -1,9 +1,7 @@
 ---
-sidebar_position: 24
+title: "System"
 tags: [Language, Rust, System]
 ---
-
-# System
 
 ## Process
 

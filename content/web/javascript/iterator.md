@@ -1,9 +1,7 @@
 ---
-sidebar_position: 18
+title: "Iterator"
 tags: [Web, JavaScript, ECMAScript, Iterator]
 ---
-
-# Iterator
 
 ## Protocol
 

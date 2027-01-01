@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Abstract Syntax Tree"
 tags: [CS, Compiler, Syntax, AST]
 ---
-
-# Abstract Syntax Tree
 
 :::tip
 

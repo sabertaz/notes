@@ -1,9 +1,7 @@
 ---
-sidebar_position: 6
+title: "Performance"
 tags: [Web, React, Redux, State Management]
 ---
-
-# Performance
 
 - Normal React performance tips: `React.memo`, `useMemo`, `useCallback` etc.
 - Normalize large array state via `createEntityAdapter` API:

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 30
+title: "Style Guide"
 tags: [Language, Java, Style Guide]
 ---
-
-# Style Guide
 
 - 由于 Java 面向对象编程的特性, 在命名时应尽量选择名词
 - 驼峰命名法 (Camel-Case)

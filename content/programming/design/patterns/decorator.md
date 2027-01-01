@@ -1,9 +1,7 @@
 ---
-sidebar_position: 9
+title: "Decorator"
 tags: [Programming, Design, Design Pattern, Structural Pattern]
 ---
-
-# Decorator
 
 - 重写/重载/扩展对象原有的行为 (Methods), 但不改变对象原有属性.
 - 可以添加新属性, 并围绕新属性扩展对象的原行为 e.g. 原对象只会说中文, 装饰后同时说中文与英文.

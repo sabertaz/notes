@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Class"
 tags: [Language, Haskell, Class]
 ---
-
-# Class
 
 ```haskell
 ghci> :t (==)

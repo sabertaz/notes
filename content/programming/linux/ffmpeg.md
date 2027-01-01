@@ -1,9 +1,7 @@
 ---
-sidebar_position: 24
+title: "FFmpeg"
 tags: [Programming, Linux, Media, Video, FFmpeg]
 ---
-
-# FFmpeg
 
 ```bash
 sudo pacman -S ffmpeg

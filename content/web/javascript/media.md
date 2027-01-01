@@ -1,9 +1,7 @@
 ---
-sidebar_position: 55
+title: "Media"
 tags: [Web, JavaScript, ECMAScript, Media]
 ---
-
-# Media
 
 ## Oscillator
 

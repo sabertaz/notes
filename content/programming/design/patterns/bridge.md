@@ -1,9 +1,7 @@
 ---
-sidebar_position: 7
+title: "Bridge"
 tags: [Programming, Design, Design Pattern, Structural Pattern]
 ---
-
-# Bridge
 
 Split large class or set of closely related classes into two separate hierarchies:
 

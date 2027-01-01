@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Concepts"
 tags: [CS, System, OS, Concepts]
 ---
-
-# Concepts
 
 ## Definition
 

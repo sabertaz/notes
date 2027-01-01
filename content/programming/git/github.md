@@ -1,9 +1,7 @@
 ---
-sidebar_position: 9
+title: "GitHub"
 tags: [Programming, Git, GitHub]
 ---
-
-# GitHub
 
 ## LICENSE
 

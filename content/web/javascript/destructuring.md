@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Destructuring"
 tags: [Web, JavaScript, ECMAScript]
 ---
-
-# Destructuring
 
 - **建议只要有可能, 就不要在模式中放置圆括号**.
 - 赋值语句的非模式部分, 可以使用圆括号.

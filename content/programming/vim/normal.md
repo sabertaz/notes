@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Normal"
 tags: [Programming, Vim]
 ---
-
-# Normal
 
 ## Redo
 

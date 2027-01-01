@@ -1,9 +1,7 @@
 ---
-sidebar_position: 7
+title: "Effects"
 tags: [Web, React, Hook, Effect]
 ---
-
-# Effects
 
 ## Dispatcher
 

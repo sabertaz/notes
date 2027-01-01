@@ -1,9 +1,7 @@
 ---
-sidebar_position: 17
+title: "Function"
 tags: [Web, JavaScript, ECMAScript, Function]
 ---
-
-# Function
 
 - 函数是对象.
 - 函数提供局部作用域.

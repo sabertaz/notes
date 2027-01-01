@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "BigInt"
 tags: [Web, JavaScript, ECMAScript, BigInt]
 ---
-
-# BigInt
 
 - Decimal: `123n`.
 - Binary: `0b1101n`.

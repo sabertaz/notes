@@ -1,9 +1,7 @@
 ---
-sidebar_position: 50
+title: "Fetch"
 tags: [Web, JavaScript, ECMAScript, Network, Fetch]
 ---
-
-# Fetch
 
 - GET: read resources.
 - POST: create resources.

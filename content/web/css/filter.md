@@ -1,9 +1,7 @@
 ---
-sidebar_position: 27
+title: "Filter"
 tags: [Web, CSS, Filter, Blend]
 ---
-
-# Filter
 
 [`filter`](https://developer.mozilla.org/docs/Web/CSS/filter):
 

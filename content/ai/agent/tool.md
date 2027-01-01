@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Tool"
 tags: [AI, Generative AI, LLM, Agent, Tool]
 ---
-
-# Tool
 
 ## Taxonomy
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 30
+title: "Architecture"
 tags: [Web, React, Internals, Architecture]
 ---
-
-# Architecture
 
 ## Virtual DOM
 

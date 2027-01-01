@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Head"
 tags: [Web, HTML, Head]
 ---
-
-# Head
 
 ## Favicon
 

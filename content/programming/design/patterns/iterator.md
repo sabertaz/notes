@@ -1,9 +1,7 @@
 ---
-sidebar_position: 15
+title: "Iterator"
 tags: [Programming, Design, Design Pattern, Behavioral Pattern]
 ---
-
-# Iterator
 
 一个 Iterator 对象封装访问和遍历一个聚集对象中的各个构件的方法:
 

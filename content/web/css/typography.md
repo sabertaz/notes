@@ -1,9 +1,7 @@
 ---
-sidebar_position: 7
+title: "Typography"
 tags: [Web, CSS, Typography]
 ---
-
-# Typography
 
 - The typeface (font-family).
 - Type (modular) scale.

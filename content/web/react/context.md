@@ -1,9 +1,7 @@
 ---
-sidebar_position: 7
+title: "Context"
 tags: [Web, React, Context]
 ---
-
-# Context
 
 Context provide a Dependency Injection style method,
 to provide values to children components.

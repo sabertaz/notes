@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Symbol"
 tags: [Web, JavaScript, ECMAScript, Symbol]
 ---
-
-# Symbol
 
 - A Symbol is a **unique** and **immutable** primitive value
   and may be used as the key of an Object property.

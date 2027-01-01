@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "Greedy"
 tags: [CS, Algorithm, Greedy]
 ---
-
-# Greedy
 
 - 最优解结构特征: 一个选择 + 子问题的最优解 - 所有(可**重复求解**)子问题的最优解可**独立求解**(不互相影响)
 - 递归定义最优解: 列出递归表达式

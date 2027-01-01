@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "Template Method"
 tags: [Programming, Design, Design Pattern, Behavioral Pattern]
 ---
-
-# Template Method
 
 - Abstract superclass defines the skeleton of an operation
   in terms of a number of high-level steps.

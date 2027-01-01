@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Promise"
 tags: [Web, JavaScript, ECMAScript, Asynchronous, Promise]
 ---
-
-# Promise
 
 Callback style asynchronous programming:
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "Device"
 tags: [Programming, Android, Device, Map, Sensor]
 ---
-
-# Device
 
 ## Map
 

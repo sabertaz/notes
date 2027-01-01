@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Flyweight"
 tags: [Programming, Design, Design Pattern, Structural Pattern]
 ---
-
-# Flyweight
 
 减小内存开销 (**Performance Optimization**):
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Process"
 tags: [CS, System, OS, Process, Schedule]
 ---
-
-# Process
 
 资源分配单位:
 

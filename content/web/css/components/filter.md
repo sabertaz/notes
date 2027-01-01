@@ -1,9 +1,7 @@
 ---
-sidebar_position: 41
+title: "Filter"
 tags: [Web, CSS, Component, Filter]
 ---
-
-# Filter
 
 ## Dark Mode
 

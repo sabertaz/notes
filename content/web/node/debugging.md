@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Debugging"
 tags: [Web, Node.js, Debugging]
 ---
-
-# Debugging
 
 ## Inspector
 

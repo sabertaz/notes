@@ -1,9 +1,7 @@
 ---
-sidebar_position: 40
+title: "Toolchain"
 tags: [AI, Generative AI, LLM, Toolchain, Library]
 ---
-
-# Toolchain
 
 ## Embeddings and Vector Stores
 

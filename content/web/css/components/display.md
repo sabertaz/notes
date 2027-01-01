@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "Display"
 tags: [Web, CSS, Component, Display, Table, TreeView, Slide, Gallery, Timeline, Step]
 ---
-
-# Display
 
 ## Table
 

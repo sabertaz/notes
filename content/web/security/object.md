@@ -1,9 +1,7 @@
 ---
-sidebar_position: 15
+title: "Object Injection"
 tags: [Web, Security, Object, Injection, Vulnerability]
 ---
-
-# Object Injection
 
 ## Attack
 

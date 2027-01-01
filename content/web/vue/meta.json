@@ -1,0 +1,22 @@
+{
+  "title": "Vue",
+  "pages": [
+    "directives",
+    "components",
+    "composition",
+    "animation",
+    "concurrent",
+    "keep-alive-teleport",
+    "router",
+    "vuex",
+    "toolchain",
+    "architecture",
+    "options",
+    "lifecycle",
+    "virtual-dom",
+    "template-compiler",
+    "legacy-reactivity",
+    "modern-reactivity",
+    "..."
+  ]
+}

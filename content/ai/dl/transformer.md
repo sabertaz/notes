@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Transformer"
 tags: [AI, DeepLearning, Transformer, Attention]
 ---
-
-# Transformer
 
 [![Illustrated Transformer](./figures/transformer-architecture.webp)](https://jalammar.github.io/illustrated-transformer)
 

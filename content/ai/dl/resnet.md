@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Residual Connection"
 tags: [AI, DeepLearning, ResNet, Residual]
 ---
-
-# Residual Connection
 
 ResNet 通过残差学习解决了深度网络的退化问题 (深度网络的训练问题),
 最短的路, 决定容易优化的程度: 残差连接 (Residual Connection) 可以认为层数是 0.

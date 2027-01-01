@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "TLS"
 tags: [Web, Network, TLS]
 ---
-
-# TLS
 
 ![Transport Layer Security](./figures/tls.png 'Transport Layer Security')
 

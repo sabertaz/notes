@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Testing"
 tags: [Web, Node.js, Testing]
 ---
-
-# Testing
 
 ## Assertions
 

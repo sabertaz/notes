@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Cypress"
 tags: [Web, Testing, Cypress]
 ---
-
-# Cypress
 
 When it comes to test heavy visual features,
 (e.g. fixed navigation based on window scroll event),

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Proxy"
 tags: [Programming, Design, Design Pattern, Structural Pattern]
 ---
-
-# Proxy
 
 通过一个代理对象:
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 15
+title: "Exceptions"
 tags: [Language, Java, Exception]
 ---
-
-# Exceptions
 
 ## 分类
 

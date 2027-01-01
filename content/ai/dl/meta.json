@@ -1,0 +1,12 @@
+{
+  "title": "Deep Learning",
+  "pages": [
+    "mlp",
+    "cnn",
+    "rnn",
+    "resnet",
+    "transformer",
+    "explainable-ai",
+    "..."
+  ]
+}

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Ref"
 tags: [Web, React, Ref]
 ---
-
-# Ref
 
 Refs 用于返回对元素的引用.
 但在大多数情况下, 应该避免使用它们.

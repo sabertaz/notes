@@ -1,9 +1,7 @@
 ---
-sidebar_position: 32
+title: "WSL"
 tags: [Programming, OS, Linux, Distribution, WSL]
 ---
-
-# WSL
 
 ## Installation
 

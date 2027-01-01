@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Query"
 tags: [Web, React, Redux, State Management]
 ---
-
-# Query
 
 ## Server State
 

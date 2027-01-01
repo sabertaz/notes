@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "XSS"
 tags: [Web, Security, XSS, Vulnerability]
 ---
-
-# XSS
 
 ## Attack
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 60
+title: "Animation"
 tags: [Web, CSS, Component, Animation]
 ---
-
-# Animation
 
 ## Dots
 

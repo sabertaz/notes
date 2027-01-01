@@ -1,9 +1,7 @@
 ---
-sidebar_position: 31
+title: "Scheduler"
 tags: [Web, React, Internals, Scheduler]
 ---
-
-# Scheduler
 
 Work loop in scheduler focus on **Task Scheduling**,
 not only including `Reconciler.performSyncWorkOnRoot`/`Reconciler.performConcurrentWorkOnRoot`,

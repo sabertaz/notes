@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Media"
 tags: [Programming, Android, Media, Notification]
 ---
-
-# Media
 
 ## Notification
 

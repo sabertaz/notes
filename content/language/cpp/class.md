@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Class"
 tags: [Language, C++, Class]
 ---
-
-# Class
 
 ## 初始化与回收
 

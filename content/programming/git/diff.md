@@ -1,9 +1,7 @@
 ---
-sidebar_position: 7
+title: "Diff"
 tags: [Programming, Git, Diff]
 ---
-
-# Diff
 
 ```bash
 git diff

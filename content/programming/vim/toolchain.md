@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Toolchain"
 tags: [Programming, Vim, Toolchain]
 ---
-
-# Toolchain
 
 ## Configuration
 

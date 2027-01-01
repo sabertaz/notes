@@ -1,0 +1,16 @@
+{
+  "title": "Android",
+  "pages": [
+    "toolchain",
+    "lifecycle",
+    "ui",
+    "broadcast",
+    "storage",
+    "service",
+    "media",
+    "device",
+    "network",
+    "best-practices",
+    "..."
+  ]
+}

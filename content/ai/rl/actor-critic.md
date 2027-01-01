@@ -1,9 +1,7 @@
 ---
-sidebar_position: 15
+title: "Actor-Critic"
 tags: [AI, ML, RL, Actor-Critic]
 ---
-
-# Actor-Critic
 
 ![Actor-Critic Model](./figures/actor-critic-model.png 'Actor-Critic Model')
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Layout"
 tags: [Web, HTML]
 ---
-
-# Layout
 
 ## Section
 

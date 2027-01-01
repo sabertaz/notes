@@ -1,9 +1,7 @@
 ---
-sidebar_position: 50
+title: "Sass"
 tags: [Web, CSS, Sass]
 ---
-
-# Sass
 
 ## Variable
 

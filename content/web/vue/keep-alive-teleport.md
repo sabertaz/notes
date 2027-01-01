@@ -1,9 +1,7 @@
 ---
+title: "Keep Alive and Teleport"
 tags: [Web, Vue]
-sidebar_position: 15
 ---
-
-# Keep Alive and Teleport
 
 ## Keep Alive
 

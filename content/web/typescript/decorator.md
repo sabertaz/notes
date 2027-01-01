@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Decorators"
 tags: [Web, TypeScript, Decorator]
 ---
-
-# Decorators
 
 - Attaching to a class:
   access to the class prototype and its member properties.

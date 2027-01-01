@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Reference"
 tags: [Language, C++, Reference, Pointer]
 ---
-
-# Reference
 
 ## 性质
 

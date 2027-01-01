@@ -1,9 +1,7 @@
 ---
-sidebar_position: 17
+title: "Alignment"
 tags: [Web, CSS, Layout, Alignment, Centering]
 ---
-
-# Alignment
 
 [![Centering](./figures/centering.png)](https://www.joshwcomeau.com/css/center-a-div)
 

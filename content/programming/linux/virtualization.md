@@ -1,9 +1,7 @@
 ---
-sidebar_position: 13
+title: "Virtualization"
 tags: [Programming, OS, Linux, Virtualization, QEMU, KVM]
 ---
-
-# Virtualization
 
 ## Windows Virtual Machine
 

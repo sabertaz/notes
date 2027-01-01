@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Quantum Mechanics"
 tags: [AI, Math, Physics, Quantum]
 ---
-
-# Quantum Mechanics
 
 薛定谔方程:
 $i\hbar\frac{\partial\psi}{\partial t} = -\frac{\hbar^2}{2m}\nabla^2\psi + V\psi$

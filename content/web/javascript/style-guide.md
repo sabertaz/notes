@@ -1,9 +1,7 @@
 ---
-sidebar_position: 29
+title: "Style Guide"
 tags: [Web, JavaScript, ECMAScript, Style Guide, ESLint]
 ---
-
-# Style Guide
 
 ## ESLint
 

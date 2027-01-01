@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Fine-Tuning"
 tags: [AI, Generative AI, LLM, Fine-Tuning]
 ---
-
-# Fine-Tuning
 
 $$
 \mathcal{L}_{\text{SFT}} = - \sum\limits_{i=1}^{N} \log P(y_i | x_i; \theta)

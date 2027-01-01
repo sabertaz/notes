@@ -1,9 +1,7 @@
 ---
-sidebar_position: 7
+title: "Monad"
 tags: [Language, Haskell, Monad]
 ---
-
-# Monad
 
 ## Writer
 

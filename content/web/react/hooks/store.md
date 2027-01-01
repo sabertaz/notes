@@ -1,9 +1,7 @@
 ---
-sidebar_position: 27
+title: "Store"
 tags: [Web, React, Hook, Store]
 ---
-
-# Store
 
 ```ts
 import { useState } from 'react'

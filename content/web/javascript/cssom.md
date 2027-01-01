@@ -1,9 +1,7 @@
 ---
-sidebar_position: 33
+title: "CSSOM"
 tags: [Web, JavaScript, ECMAScript, DOM, CSSOM]
 ---
-
-# CSSOM
 
 [CSS Object Model](https://developer.mozilla.org/docs/Web/API/CSS_Object_Model)
 is a set of APIs allowing the manipulation of CSS from JavaScript.

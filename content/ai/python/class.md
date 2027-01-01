@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Class"
 tags: [AI, Language, Python, Class]
 ---
-
-# Class
 
 ## Basic Syntax
 

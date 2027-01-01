@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Basics"
 tags: [Language, Haskell, Toolchain, Type, Generic]
 ---
-
-# Basics
 
 ## Toolchain
 

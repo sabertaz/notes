@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Effective JavaScript"
 tags: [Web, Performance, JavaScript]
 ---
-
-# Effective JavaScript
 
 ## Memory Leak
 

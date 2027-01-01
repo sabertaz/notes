@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Zero Trust"
 tags: [Web, Security, Zero Trust, Access Control]
 ---
-
-# Zero Trust
 
 从防御的角度来讲, 内部风险是外部风险的超集:
 当攻击者攻陷任何一个内部人员 (合法用户或员工) 的设备后,

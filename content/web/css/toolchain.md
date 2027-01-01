@@ -1,9 +1,7 @@
 ---
-sidebar_position: 52
+title: "Toolchain"
 tags: [Web, CSS, Toolchain, PostCSS, StyleLint, Tailwind]
 ---
-
-# Toolchain
 
 ## PostCSS
 

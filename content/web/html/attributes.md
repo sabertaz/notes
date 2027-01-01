@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Attributes"
 tags: [Web, HTML, DOM, Attribute, Property]
 ---
-
-# Attributes
 
 ## Dataset
 

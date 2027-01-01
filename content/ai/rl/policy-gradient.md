@@ -1,9 +1,7 @@
 ---
-sidebar_position: 14
+title: "Policy Gradient"
 tags: [AI, ML, RL, Policy Gradient]
 ---
-
-# Policy Gradient
 
 ## Gradient Metrics
 

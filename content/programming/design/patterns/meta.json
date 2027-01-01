@@ -1,0 +1,30 @@
+{
+  "title": "Patterns",
+  "pages": [
+    "factory-method",
+    "abstract-factory",
+    "builder",
+    "prototype",
+    "singleton",
+    "adapter",
+    "bridge",
+    "composite",
+    "decorator",
+    "facade",
+    "flyweight",
+    "proxy",
+    "chain-of-responsibility",
+    "command",
+    "iterator",
+    "mediator",
+    "observer",
+    "pub-sub",
+    "state",
+    "strategy",
+    "template-method",
+    "visitor",
+    "ioc-di",
+    "mixin",
+    "..."
+  ]
+}

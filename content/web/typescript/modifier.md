@@ -1,9 +1,7 @@
 ---
-sidebar_position: 7
+title: "Modifiers"
 tags: [Web, TypeScript, Modifier, Public, Protected, Private, Readonly]
 ---
-
-# Modifiers
 
 ## Member Access
 

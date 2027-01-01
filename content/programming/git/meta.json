@@ -1,0 +1,17 @@
+{
+  "title": "Git",
+  "pages": [
+    "config",
+    "commands",
+    "commit",
+    "branch",
+    "remote",
+    "log",
+    "diff",
+    "gui",
+    "github",
+    "internals",
+    "slim",
+    "..."
+  ]
+}

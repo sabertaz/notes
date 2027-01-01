@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Boot"
 tags: [CS, System, OS, Boot]
 ---
-
-# Boot
 
 ## GCC Inline Assembly
 

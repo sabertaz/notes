@@ -1,9 +1,7 @@
 ---
-sidebar_position: 32
+title: "Components"
 tags: [Language, Verilog, Component]
 ---
-
-# Components
 
 ## Binary Multiplier
 

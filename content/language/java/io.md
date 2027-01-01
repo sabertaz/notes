@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "I/O"
 tags: [Language, Java, I/O]
 ---
-
-# I/O
 
 ## Scanner
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 51
+title: "WebSocket"
 tags: [Web, JavaScript, ECMAScript, Network, WebSocket]
 ---
-
-# WebSocket
 
 通信功能:
 

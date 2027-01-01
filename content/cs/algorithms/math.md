@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Math"
 tags: [CS, Algorithm, Math]
 ---
-
-# Math
 
 ## Radix
 

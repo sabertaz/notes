@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Hero"
 tags: [Web, CSS, Component, Hero]
 ---
-
-# Hero
 
 ## Jumbotron
 

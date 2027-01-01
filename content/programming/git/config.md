@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Configuration"
 tags: [Programming, Linux, Git]
 ---
-
-# Configuration
 
 ## Setup
 

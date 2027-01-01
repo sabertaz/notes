@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Facade"
 tags: [Programming, Design, Design Pattern, Structural Pattern]
 ---
-
-# Facade
 
 封装复杂逻辑:
 

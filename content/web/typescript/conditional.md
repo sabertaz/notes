@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Conditional"
 tags: [Web, TypeScript, Conditional, Gymnastics]
 ---
-
-# Conditional
 
 - Basic conditional types
   just like `if else` statement.

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 37
+title: "Commit"
 tags: [Web, React, Internals, Reconciler]
 ---
-
-# Commit
 
 ## Renderer
 

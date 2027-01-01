@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Iteration"
 tags: [AI, ML, RL, DP, Iteration]
 ---
-
-# Iteration
 
 | 方法         | 策略评估   | 策略改进 | 特点         |
 | ------------ | ---------- | -------- | ------------ |

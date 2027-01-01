@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Sandbox"
 tags: [Web, Security, Sandbox]
 ---
-
-# Sandbox
 
 [`Sandbox`](https://developer.51cto.com/article/710911.html):
 

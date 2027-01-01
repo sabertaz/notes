@@ -1,9 +1,7 @@
 ---
-sidebar_position: 31
+title: "Link"
 tags: [Web, CSS, Component, Link]
 ---
-
-# Link
 
 Styling [links](https://developer.mozilla.org/docs/Learn/CSS/Styling_text/Styling_links):
 

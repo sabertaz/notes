@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Data Types"
 tags: [Language, Java, Types, Primitive]
 ---
-
-# Data Types
 
 ## 整型
 

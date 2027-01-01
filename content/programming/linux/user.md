@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "User"
 tags: [Programming, OS, Linux, Security, User, Group]
 ---
-
-# User
 
 - `w/who`: 查看用户详细信息
 - `last`: 显示所有用户登陆信息(/var/log/wtmp)

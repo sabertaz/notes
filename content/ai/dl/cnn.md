@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Convolutional Neural Networks"
 tags: [AI, DeepLearning, CNN, Convolution]
 ---
-
-# Convolutional Neural Networks
 
 CNNs are a class of deep neural networks,
 most commonly applied to analyzing visual imagery.

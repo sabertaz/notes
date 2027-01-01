@@ -1,9 +1,7 @@
 ---
-sidebar_position: 16
+title: "Class"
 tags: [Web, JavaScript, ECMAScript, Class]
 ---
-
-# Class
 
 ## Prototype
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Border"
 tags: [Web, CSS, Border, Outline]
 ---
-
-# Border
 
 ## Radius
 

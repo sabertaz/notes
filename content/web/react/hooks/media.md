@@ -1,9 +1,7 @@
 ---
-sidebar_position: 23
+title: "Media"
 tags: [Web, React, Hook, Media]
 ---
-
-# Media
 
 ## Media Query
 

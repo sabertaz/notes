@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Navigation"
 tags: [Web, CSS, Component, Navigation]
 ---
-
-# Navigation
 
 ## Float
 

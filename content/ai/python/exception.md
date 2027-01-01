@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Exception"
 tags: [AI, Language, Python, Exception]
 ---
-
-# Exception
 
 ```python
 try:

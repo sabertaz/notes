@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Network"
 tags: [Programming, OS, Linux, Network]
 ---
-
-# Network
 
 ## Certificate
 

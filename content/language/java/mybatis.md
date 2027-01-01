@@ -1,9 +1,7 @@
 ---
-sidebar_position: 32
+title: "MyBatis"
 tags: [Language, Java, MyBatis, Internals]
 ---
-
-# MyBatis
 
 ## Proxy and Interceptor
 

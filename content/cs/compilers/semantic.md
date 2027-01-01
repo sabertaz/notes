@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Semantic Analysis"
 tags: [CS, Compiler, Semantic, TypeChecking, SymbolTable]
 ---
-
-# Semantic Analysis
 
 :::tip
 

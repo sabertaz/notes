@@ -1,9 +1,7 @@
 ---
-sidebar_position: 7
+title: "Structs"
 tags: [Language, Rust, Struct, Generic, Trait]
 ---
-
-# Structs
 
 ## Struct
 

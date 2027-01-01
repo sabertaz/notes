@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Supervised Learning"
 tags: [AI, ML, Supervised, Regression, Classification, Ensemble]
 ---
-
-# Supervised Learning
 
 ## Regression
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 14
+title: "Command"
 tags: [Programming, Design, Design Pattern, Behavioral Pattern]
 ---
-
-# Command
 
 需要向某些对象发送请求:
 

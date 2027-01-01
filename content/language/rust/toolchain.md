@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Toolchain"
 tags: [Language, Rust, Toolchain]
 ---
-
-# Toolchain
 
 ## Installation
 

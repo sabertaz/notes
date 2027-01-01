@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Commands"
 tags: [Programming, OS, Linux, Commands]
 ---
-
-# Commands
 
 ## Priority
 

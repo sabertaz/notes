@@ -1,9 +1,7 @@
 ---
-sidebar_position: 51
+title: "Bootstrap"
 tags: [Web, CSS, Bootstrap]
 ---
-
-# Bootstrap
 
 ## Custom Theme
 

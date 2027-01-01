@@ -1,9 +1,7 @@
 ---
-sidebar_position: 29
+title: "Interaction"
 tags: [Web, CSS, Interaction, Cursor, Pointer, Scroll, Parallax]
 ---
-
-# Interaction
 
 ## Cursor
 

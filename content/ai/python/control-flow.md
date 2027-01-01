@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Control Flow"
 tags: [AI, Language, Python, Control Flow, Condition]
 ---
-
-# Control Flow
 
 ## Condition
 

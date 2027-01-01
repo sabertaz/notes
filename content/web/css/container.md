@@ -1,9 +1,7 @@
 ---
-sidebar_position: 32
+title: "Container Query"
 tags: [Web, CSS, Responsive, Container]
 ---
-
-# Container Query
 
 ## Size
 

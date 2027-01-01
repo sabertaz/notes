@@ -1,8 +1,7 @@
 ---
+title: "Economics"
 tags: [CS, Math, Economics]
 ---
-
-# Economics
 
 ## 事权划分三大原则
 

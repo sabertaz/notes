@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Commit"
 tags: [Programming, Git, Commit]
 ---
-
-# Commit
 
 - -a: 跳过暂存阶段(git add)
 - -v: 显示详细 diff 信息

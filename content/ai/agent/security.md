@@ -1,9 +1,7 @@
 ---
-sidebar_position: 22
+title: "Security"
 tags: [AI, Generative AI, LLM, Agent, Security, Guardrail, Injection, Vulnerability]
 ---
-
-# Security
 
 ## Principles
 

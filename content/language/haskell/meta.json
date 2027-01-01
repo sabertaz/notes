@@ -1,0 +1,15 @@
+{
+  "title": "Haskell",
+  "pages": [
+    "basics",
+    "class",
+    "data",
+    "pattern-matching",
+    "function",
+    "module",
+    "monad",
+    "io",
+    "exception",
+    "..."
+  ]
+}

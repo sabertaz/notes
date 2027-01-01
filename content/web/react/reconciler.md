@@ -1,9 +1,7 @@
 ---
-sidebar_position: 33
+title: "Reconciler"
 tags: [Web, React, Internals, Reconciler]
 ---
-
-# Reconciler
 
 ```ts
 function performWork(deadline) {

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 16
+title: "Mediator"
 tags: [Programming, Design, Design Pattern, Behavioral Pattern]
 ---
-
-# Mediator
 
 一个 Mediator 对象封装对象间的协议 (中央集权的控制中心):
 

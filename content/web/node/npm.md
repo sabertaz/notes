@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "NPM"
 tags: [Web, Node.js, Package Manager, NPM]
 ---
-
-# NPM
 
 ## Mirrors
 

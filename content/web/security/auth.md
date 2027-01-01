@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Authentication"
 tags: [Web, Security, Authentication, Vulnerability]
 ---
-
-# Authentication
 
 ## Password
 

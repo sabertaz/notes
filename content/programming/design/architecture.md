@@ -1,8 +1,7 @@
 ---
+title: "Architecture"
 tags: [Programming, DevOps, Design Pattern, Architecture]
 ---
-
-# Architecture
 
 ![Clean Architecture](./figures/clean-architecture.png 'Clean Architecture')
 

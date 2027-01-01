@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "SEO"
 tags: [Web, DevOps, SEO, JamStack]
 ---
-
-# SEO
 
 ## Metadata
 

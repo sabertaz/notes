@@ -1,9 +1,7 @@
 ---
-sidebar_position: 15
+title: "I/O"
 tags: [Language, C++, I/O]
 ---
-
-# I/O
 
 Output format:
 

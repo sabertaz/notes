@@ -1,9 +1,7 @@
 ---
+title: "Components"
 tags: [Web, Vue, Component, Slot]
-sidebar_position: 11
 ---
-
-# Components
 
 ## Computed Properties
 

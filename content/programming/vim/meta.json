@@ -1,0 +1,15 @@
+{
+  "title": "Vim",
+  "pages": [
+    "normal",
+    "insert",
+    "visual",
+    "command",
+    "buffer",
+    "macro",
+    "toolchain",
+    "error",
+    "neovim",
+    "..."
+  ]
+}

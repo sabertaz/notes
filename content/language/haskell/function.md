@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Function"
 tags: [Language, Haskell, Function]
 ---
-
-# Function
 
 - 单个参数
 

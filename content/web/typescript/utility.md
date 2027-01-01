@@ -1,9 +1,7 @@
 ---
-sidebar_position: 15
+title: "Utility"
 tags: [Web, TypeScript, Utility]
 ---
-
-# Utility
 
 ## Null
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Operators"
 tags: [Language, Java, Operator, Expression]
 ---
-
-# Operators
 
 ## 短路与或
 

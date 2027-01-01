@@ -1,9 +1,7 @@
 ---
-sidebar_position: 13
+title: "Error"
 tags: [Programming, Vim]
 ---
-
-# Error
 
 ## Swap Backup
 

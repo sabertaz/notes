@@ -1,9 +1,7 @@
 ---
-sidebar_position: 6
+title: "Module"
 tags: [Language, Haskell, Module]
 ---
-
-# Module
 
 ## Import
 

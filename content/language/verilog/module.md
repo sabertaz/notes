@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Module"
 tags: [Language, Verilog, Module, Function, Task]
 ---
-
-# Module
 
 - Inout(Net) -> (Net)Module(Net) -> Inout(Net)
 - Input(Net/Register) -> (Net)Module(Net/Register) -> Output(Net)

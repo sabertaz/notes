@@ -1,9 +1,7 @@
 ---
-sidebar_position: 35
+title: "Observer"
 tags: [Web, JavaScript, ECMAScript, DOM, Observer]
 ---
-
-# Observer
 
 ## Intersection
 

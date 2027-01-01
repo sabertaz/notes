@@ -1,9 +1,7 @@
 ---
-sidebar_position: 9
+title: "Filesystem"
 tags: [CS, System, OS, Filesystem]
 ---
-
-# Filesystem
 
 File System:
 

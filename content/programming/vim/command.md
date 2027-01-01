@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Command"
 tags: [Programming, Vim]
 ---
-
-# Command
 
 底行模式:
 

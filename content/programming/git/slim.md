@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Repo Slimming"
 tags: [Programming, Git]
 ---
-
-# Repo Slimming
 
 ## Status
 

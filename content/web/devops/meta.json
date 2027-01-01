@@ -1,0 +1,15 @@
+{
+  "title": "DevOps",
+  "pages": [
+    "service-worker",
+    "render",
+    "seo",
+    "auth",
+    "deploy",
+    "lint",
+    "babel",
+    "webpack",
+    "bundler",
+    "..."
+  ]
+}

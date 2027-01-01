@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Iterator"
 tags: [Language, Rust, Iterator]
 ---
-
-# Iterator
 
 ```rust
 let arr = [1, 2, 3];

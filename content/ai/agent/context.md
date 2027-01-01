@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Context"
 tags: [AI, Generative AI, LLM, Agent, Context]
 ---
-
-# Context
 
 注意力计算复杂度是 $O(n^2)$, 且是稀疏的 (模型不会均匀地关注所有输入):
 

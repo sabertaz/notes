@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "System"
 tags: [Programming, OS, Linux, System, Boot, Grub, SSH, Administration, Monitoring, Crontab, Power]
 ---
-
-# System
 
 ## Information
 

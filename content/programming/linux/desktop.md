@@ -1,9 +1,7 @@
 ---
-sidebar_position: 33
+title: "Desktop"
 tags: [Programming, OS, Linux, Distribution, Desktop Environment, Compositor, X11, Wayland, GNOME, KDE, GTK, QT]
 ---
-
-# Desktop
 
 ## Dotfiles
 

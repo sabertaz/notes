@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Prompts"
 tags: [AI, Generative AI, LLM, Prompt Engineering, Prompt, Agent, Workflow, Vibe Coding, Agentic Coding]
 ---
-
-# Prompts
 
 ## Design
 

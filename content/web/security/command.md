@@ -1,9 +1,7 @@
 ---
-sidebar_position: 13
+title: "Command Injection"
 tags: [Web, Security, Command, Injection, Vulnerability]
 ---
-
-# Command Injection
 
 ## Attack
 

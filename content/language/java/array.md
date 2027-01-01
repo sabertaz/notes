@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Array"
 tags: [Language, Java, Array]
 ---
-
-# Array
 
 ## Declaration
 

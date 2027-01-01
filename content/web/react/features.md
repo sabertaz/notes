@@ -1,9 +1,7 @@
 ---
-sidebar_position: 6
+title: "Features"
 tags: [Web, React, Error, Fragment, Portal]
 ---
-
-# Features
 
 ## Error Boundary
 

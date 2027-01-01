@@ -1,9 +1,7 @@
 ---
-sidebar_position: 15
+title: "Router"
 tags: [Web, React, Router, Internals]
 ---
-
-# Router
 
 ```tsx
 import {

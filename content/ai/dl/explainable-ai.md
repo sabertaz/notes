@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Explainable AI"
 tags: [AI, XAI, Explainable]
 ---
-
-# Explainable AI
 
 ## Local Explanation
 

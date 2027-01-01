@@ -1,9 +1,7 @@
 ---
-sidebar_position: 18
+title: "Testing"
 tags: [Web, React, Testing]
 ---
-
-# Testing
 
 ## Mindset
 

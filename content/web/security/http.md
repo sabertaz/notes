@@ -1,9 +1,7 @@
 ---
-sidebar_position: 14
+title: "HTTP Injection"
 tags: [Web, Security, HTTP, Injection, Vulnerability]
 ---
-
-# HTTP Injection
 
 ## Malicious Redirect
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Data Structure"
 tags: [CS, Algorithm, DataStructure]
 ---
-
-# Data Structure
 
 ## Array
 

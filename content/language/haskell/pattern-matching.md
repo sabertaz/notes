@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Pattern Matching"
 tags: [Language, Haskell]
 ---
-
-# Pattern Matching
 
 当函数拥有多个函数体(模式)时,会从上至下进行匹配各模式,一旦匹配则只应用这一函数体.
 

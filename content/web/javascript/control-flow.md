@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Control Flow"
 tags: [Web, JavaScript, ECMAScript]
 ---
-
-# Control Flow
 
 ## Switch Case
 

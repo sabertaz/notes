@@ -1,9 +1,7 @@
 ---
-sidebar_position: 8
+title: "Lifetime"
 tags: [Language, Rust, Lifetime]
 ---
-
-# Lifetime
 
 显式地使用生命周期, 可以让编译器正确地认识到多个**引用**之间的关系.
 

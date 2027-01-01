@@ -1,9 +1,7 @@
 ---
-sidebar_position: 24
+title: "Garbage Collection"
 tags: [Language, Java, GC, Performance, Optimization]
 ---
-
-# Garbage Collection
 
 ## Optimization
 

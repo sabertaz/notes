@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Deployment"
 tags: [Web, DevOps, Deployment]
 ---
-
-# Deployment
 
 ## Static Assets
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 9
+title: "Network"
 tags: [Web, Node.js, Network, Fetch, HTTP, Socket, DNS, URL, Best Practice]
 ---
-
-# Network
 
 ## Fetch
 

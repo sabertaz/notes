@@ -1,9 +1,7 @@
 ---
-sidebar_position: 23
+title: "File Upload Injection"
 tags: [Web, Security, FileUpload, Injection, Vulnerability]
 ---
-
-# File Upload Injection
 
 ## Attack
 

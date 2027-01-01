@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Mathematical Statistics"
 tags: [AI, Math, Theory, Statistics]
 ---
-
-# Mathematical Statistics
 
 ## Normal Distribution
 

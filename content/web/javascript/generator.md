@@ -1,9 +1,7 @@
 ---
-sidebar_position: 19
+title: "Generator"
 tags: [Web, JavaScript, ECMAScript, Generator, Iterator]
 ---
-
-# Generator
 
 - 函数名称前面加一个星号 (`*`) 表示它是一个生成器函数.
 - 箭头函数不能用来定义生成器函数.

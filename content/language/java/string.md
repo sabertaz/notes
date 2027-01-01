@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "String"
 tags: [Language, Java, String]
 ---
-
-# String
 
 ## Equals
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "Evaluation"
 tags: [AI, Generative AI, LLM, Agent, Evaluation]
 ---
-
-# Evaluation
 
 ## Principles
 

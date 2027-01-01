@@ -1,9 +1,7 @@
 ---
-sidebar_position: 40
+title: "Background"
 tags: [Web, CSS, Component, Background]
 ---
-
-# Background
 
 ## Gradient Border
 

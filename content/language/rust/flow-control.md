@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Flow Control"
 tags: [Language, Rust]
 ---
-
-# Flow Control
 
 ## If
 

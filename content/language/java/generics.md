@@ -1,9 +1,7 @@
 ---
-sidebar_position: 13
+title: "Generics"
 tags: [Language, Java, Generic]
 ---
-
-# Generics
 
 ## 类
 

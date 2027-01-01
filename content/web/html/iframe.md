@@ -1,9 +1,7 @@
 ---
-sidebar_position: 14
+title: "Iframe"
 tags: [Web, HTML, Iframe]
 ---
-
-# Iframe
 
 | Attribute                      |                                             |
 | ------------------------------ | ------------------------------------------- |

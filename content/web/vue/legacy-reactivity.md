@@ -1,9 +1,7 @@
 ---
+title: "Legacy Reactivity"
 tags: [Web, Vue, Internals, Reactivity]
-sidebar_position: 28
 ---
-
-# Legacy Reactivity
 
 ![Reactive](./figures/proxy.png 'Reactive')
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Memo"
 tags: [Web, React, Hook, Memo]
 ---
-
-# Memo
 
 - Returns a memoized value.
 - Only recompute the memoized value when one of the dependencies has changed.

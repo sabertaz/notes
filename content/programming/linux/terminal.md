@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "Terminal"
 tags: [Programming, OS, Linux, Terminal, Tmux]
 ---
-
-# Terminal
 
 - 电传打字机 (Teletypewriter, `TTY`) 是物理设备,
   最初是为电报设计, 后来被连接到计算机上, 发送输入和获取输出.

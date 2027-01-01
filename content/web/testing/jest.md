@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Jest"
 tags: [Web, Testing, Jest]
 ---
-
-# Jest
 
 ## Installation
 

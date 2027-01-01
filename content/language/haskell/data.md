@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Data"
 tags: [Language, Haskell, Type]
 ---
-
-# Data
 
 `data` type:
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Abstract Factory"
 tags: [Programming, Design, Design Pattern, Creation Pattern]
 ---
-
-# Abstract Factory
 
 Encapsulate **a group of individual factories**
 that have a common theme without

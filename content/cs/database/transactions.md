@@ -1,9 +1,7 @@
 ---
-sidebar_position: 6
+title: "Transactions"
 tags: [CS, Database, ACID, Transaction, Integrity, Trigger]
 ---
-
-# Transactions
 
 - A sequence of one or more SQL operations treated as a unit
 - Target: concurrency and failures recovery

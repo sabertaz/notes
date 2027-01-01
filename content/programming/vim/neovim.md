@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Neovim"
 tags: [Programming, Vim, Neovim]
 ---
-
-# Neovim
 
 ```bash
 sudo pacman -S neovim

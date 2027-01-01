@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "State"
 tags: [Web, React, Hook, State]
 ---
-
-# State
 
 - Read rendered props/state.
 - Return value of `useState` is `ref` to `hooks[idx]`:

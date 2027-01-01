@@ -1,9 +1,7 @@
 ---
-sidebar_position: 60
+title: "Style Guide"
 tags: [Web, CSS, Style Guide]
 ---
-
-# Style Guide
 
 ## Order
 

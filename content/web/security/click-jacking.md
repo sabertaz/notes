@@ -1,9 +1,7 @@
 ---
-sidebar_position: 22
+title: "Click Jacking"
 tags: [Web, Security, ClickJacking, Vulnerability]
 ---
-
-# Click Jacking
 
 ## Attack
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Webpack"
 tags: [Web, DevOps, Webpack]
 ---
-
-# Webpack
 
 ## Workflow
 

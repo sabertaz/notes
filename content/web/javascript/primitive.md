@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Primitives"
 tags: [Web, JavaScript, ECMAScript, Primitive]
 ---
-
-# Primitives
 
 ## TC39
 

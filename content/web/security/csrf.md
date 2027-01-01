@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "CSRF"
 tags: [Web, Security, CSRF, Vulnerability]
 ---
-
-# CSRF
 
 ## Attack
 

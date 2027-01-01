@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Ownership"
 tags: [Language, Rust]
 ---
-
-# Ownership
 
 ## Memory Model
 

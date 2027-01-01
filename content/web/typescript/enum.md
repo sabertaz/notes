@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Enum"
 tags: [Web, TypeScript, Enum]
 ---
-
-# Enum
 
 ## Number
 

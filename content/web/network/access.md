@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Access Network"
 tags: [Web, Network, Access]
 ---
-
-# Access Network
 
 ## ADSL
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 9
+title: "Servers"
 tags: [Web, React, Hook, Server, Form]
 ---
-
-# Servers
 
 ## `useOptimistic`
 

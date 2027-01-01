@@ -1,9 +1,7 @@
 ---
-sidebar_position: 30
+title: "Toolchain"
 tags: [Web, Network, Toolchain, Linux]
 ---
-
-# Toolchain
 
 - `ifconfig` + `egrep`.
 - `netstat` + `egrep`.

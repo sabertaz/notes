@@ -1,9 +1,7 @@
 ---
-sidebar_position: 6
+title: "Interface"
 tags: [Web, TypeScript, Interface]
 ---
-
-# Interface
 
 ```ts
 interface Name {

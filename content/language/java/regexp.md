@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Regular Expression"
 tags: [Language, Java, Regular Expression]
 ---
-
-# Regular Expression
 
 `([字符]){数量}\位置`.
 

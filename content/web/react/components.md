@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Components"
 tags: [Web, React, Component]
 ---
-
-# Components
 
 React Element 实际上是纯对象,
 可由 `React.createElement()`/`JSX`/`Element Factory Helper` 创建,

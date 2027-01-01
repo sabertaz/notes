@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "HTTP"
 tags: [Web, Network, HTTP]
 ---
-
-# HTTP
 
 Application layer protocol defines:
 

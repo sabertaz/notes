@@ -1,9 +1,7 @@
 ---
-sidebar_position: 7
+title: "Comments"
 tags: [Language, Java, Style Guide, Comments]
 ---
-
-# Comments
 
 ## Javadoc
 

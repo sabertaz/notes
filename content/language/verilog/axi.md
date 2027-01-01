@@ -1,9 +1,7 @@
 ---
-sidebar_position: 31
+title: "AXI Protocol"
 tags: [Language, Verilog, AXI]
 ---
-
-# AXI Protocol
 
 Advanced eXtensible Interface Protocol:
 

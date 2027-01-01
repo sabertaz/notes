@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Sort"
 tags: [CS, Algorithm, Sort]
 ---
-
-# Sort
 
 ![Sorting Algorithms](./figures/sorting/sorting-algorithms.png 'Sorting Algorithms')
 

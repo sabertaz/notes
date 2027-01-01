@@ -1,9 +1,7 @@
 ---
-sidebar_position: 8
+title: "Concurrent"
 tags: [Web, React, Hook, Concurrent, Asynchronous]
 ---
-
-# Concurrent
 
 ## useDeferredValue
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 22
+title: "Performance"
 tags: [Web, TypeScript, Performance]
 ---
-
-# Performance
 
 ## Diagnose
 

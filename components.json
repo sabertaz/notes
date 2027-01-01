@@ -5,18 +5,18 @@
   "tsx": true,
   "tailwind": {
     "config": "",
-    "css": "src/css/custom.css",
+    "css": "app/app.css",
     "baseColor": "neutral",
     "cssVariables": true,
     "prefix": ""
   },
   "iconLibrary": "lucide",
   "aliases": {
-    "components": "@site/src/components",
-    "utils": "@site/src/lib/utils",
-    "ui": "@site/src/components/ui",
-    "lib": "@site/src/lib",
-    "hooks": "@site/src/hooks"
+    "components": "@/components",
+    "utils": "@/lib/utils",
+    "ui": "@/components/ui",
+    "lib": "@/lib",
+    "hooks": "@/hooks"
   },
   "registries": {
     "@magicui": "https://magicui.design/r/{name}.json"

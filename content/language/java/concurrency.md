@@ -1,9 +1,7 @@
 ---
-sidebar_position: 23
+title: "Concurrency"
 tags: [Language, Java, Concurrency]
 ---
-
-# Concurrency
 
 ## Thread
 

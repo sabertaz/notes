@@ -1,9 +1,7 @@
 ---
-sidebar_position: 8
+title: "Concurrent"
 tags: [Web, React, Concurrent, Asynchronous, Suspense]
 ---
-
-# Concurrent
 
 ## Features
 

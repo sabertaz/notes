@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Ref"
 tags: [Web, React, Hook, Ref]
 ---
-
-# Ref
 
 [ref](https://jser.dev/react/2021/12/05/how-does-useRef-work):
 

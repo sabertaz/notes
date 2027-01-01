@@ -1,9 +1,7 @@
 ---
-sidebar_position: 22
+title: "Form"
 tags: [Web, React, Hook, Form]
 ---
-
-# Form
 
 ## State
 

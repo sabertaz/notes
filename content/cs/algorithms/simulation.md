@@ -1,9 +1,7 @@
 ---
-sidebar_position: 23
+title: "Simulation"
 tags: [CS, Algorithm, Simulation]
 ---
-
-# Simulation
 
 ## Zig Zag
 

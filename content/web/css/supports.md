@@ -1,9 +1,7 @@
 ---
-sidebar_position: 33
+title: "Supports"
 tags: [Web, CSS, Responsive, Supports]
 ---
-
-# Supports
 
 ## Feature Query
 

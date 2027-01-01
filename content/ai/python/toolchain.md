@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Toolchain"
 tags: [AI, Language, Python, Toolchain, UV]
 ---
-
-# Toolchain
 
 ## Installation
 

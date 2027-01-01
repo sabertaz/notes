@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Core"
 tags: [Web, React, Redux, State Management]
 ---
-
-# Core
 
 ## Concepts
 

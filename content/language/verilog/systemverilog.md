@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "SystemVerilog"
 tags: [Language, Verilog, SystemVerilog]
 ---
-
-# SystemVerilog
 
 ## Enum
 

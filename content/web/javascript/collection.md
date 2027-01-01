@@ -1,9 +1,7 @@
 ---
-sidebar_position: 7
+title: "Collection"
 tags: [Web, JavaScript, ECMAScript, Collection, Map, Set]
 ---
-
-# Collection
 
 ## Map
 

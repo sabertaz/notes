@@ -1,9 +1,7 @@
 ---
-sidebar_position: 31
+title: "Testing"
 tags: [Language, Java, Testing, JUnit, Logging]
 ---
-
-# Testing
 
 ## JUnit
 

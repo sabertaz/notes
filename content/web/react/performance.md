@@ -1,9 +1,7 @@
 ---
-sidebar_position: 17
+title: "Performance"
 tags: [Web, React, Performance]
 ---
-
-# Performance
 
 ## Mental Model
 

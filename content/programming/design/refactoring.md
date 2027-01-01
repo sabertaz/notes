@@ -1,8 +1,7 @@
 ---
+title: "Refactoring"
 tags: [Programming, DevOps, Design Pattern, Refactoring]
 ---
-
-# Refactoring
 
 - Extract function: 复用代码.
 - Inline function: 简化代码.

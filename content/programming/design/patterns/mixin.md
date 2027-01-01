@@ -1,9 +1,7 @@
 ---
-sidebar_position: 24
+title: "Mixin"
 tags: [Programming, Design, Design Pattern, Dependency Pattern]
 ---
-
-# Mixin
 
 将多个对象的属性混入同一个对象, 达到继承/扩展/组合的效果.
 React and Vue drop `Mixin`:

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "UI"
 tags: [Programming, Android, UI, Layout, Component]
 ---
-
-# UI
 
 :::tip
 

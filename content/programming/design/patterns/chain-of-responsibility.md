@@ -1,9 +1,7 @@
 ---
-sidebar_position: 13
+title: "Chain of Responsibility"
 tags: [Programming, Design, Design Pattern, Behavioral Pattern]
 ---
-
-# Chain of Responsibility
 
 一种将请求在一串对象中传递的方式, 寻找可以处理这个请求的对象:
 

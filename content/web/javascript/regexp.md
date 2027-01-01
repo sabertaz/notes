@@ -1,9 +1,7 @@
 ---
-sidebar_position: 26
+title: "Regular Expression"
 tags: [Web, JavaScript, ECMAScript, RegExp]
 ---
-
-# Regular Expression
 
 ```ts
 const re = /pattern/gi

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Stochastic Approximation"
 tags: [AI, ML, RL, SGD]
 ---
-
-# Stochastic Approximation
 
 ## Mean Estimation
 

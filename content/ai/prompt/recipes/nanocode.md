@@ -1,4 +1,6 @@
-# NanoCode
+---
+title: "NanoCode"
+---
 
 200 lines of claude code [implementation](https://github.com/1rgs/nanocode):
 

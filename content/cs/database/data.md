@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Data"
 tags: [CS, Database, Data, XML, JSON]
 ---
-
-# Data
 
 ## XML
 

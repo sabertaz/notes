@@ -1,9 +1,7 @@
 ---
-sidebar_position: 13
+title: "Prototype"
 tags: [Web, JavaScript, ECMAScript, Object]
 ---
-
-# Prototype
 
 ## Object Oriented Programming
 

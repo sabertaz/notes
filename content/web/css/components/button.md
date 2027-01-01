@@ -1,9 +1,7 @@
 ---
-sidebar_position: 30
+title: "Button"
 tags: [Web, CSS, Component, Button]
 ---
-
-# Button
 
 ## Link
 

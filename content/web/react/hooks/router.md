@@ -1,9 +1,7 @@
 ---
-sidebar_position: 24
+title: "Router"
 tags: [Web, React, Hook, Router]
 ---
-
-# Router
 
 ```ts
 import { use, useEffect } from 'react'

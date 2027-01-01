@@ -1,9 +1,7 @@
 ---
-sidebar_position: 30
+title: "Engine"
 tags: [Web, JavaScript, ECMAScript, Engine]
 ---
-
-# Engine
 
 ## Variables Lifecycle
 

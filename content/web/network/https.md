@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "HTTPS"
 tags: [Web, Network, HTTPS]
 ---
-
-# HTTPS
 
 HyperText Transfer Protocol (HTTP) + Transport Layer Security (TLS):
 

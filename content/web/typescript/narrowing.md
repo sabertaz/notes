@@ -1,9 +1,7 @@
 ---
-sidebar_position: 16
+title: "Narrowing"
 tags: [Web, TypeScript, Narrowing, Inference, Infer, Guard]
 ---
-
-# Narrowing
 
 ## Type Inference
 

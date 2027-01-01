@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Markov Decision Process"
 tags: [AI, ML, RL, MDP]
 ---
-
-# Markov Decision Process
 
 智能体 (Agent) 与环境 (Environment) 的交互模型:
 
@@ -77,7 +75,7 @@ Cumulative reward of trajectory:
 - 无折扣回报 (Undiscounted Return): $G_t = \sum\limits_{k=0}^{\infty} r_{t+k+1}$
 - 折扣回报 (Discounted Return): $G_t = \sum\limits_{k=0}^{\infty} \gamma^k r_{t+k+1}$
 
-:::[Discount Rate]
+:::note[Discount Rate]
 
 $\gamma \in [0, 1)$:
 

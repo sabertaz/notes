@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "TCP"
 tags: [Web, Network, TCP]
 ---
-
-# TCP
 
 ## Protocol
 

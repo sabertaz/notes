@@ -1,9 +1,7 @@
 ---
-sidebar_position: 8
+title: "Web Vitals"
 tags: [Web, Performance, Vitals]
 ---
-
-# Web Vitals
 
 ## APIs
 

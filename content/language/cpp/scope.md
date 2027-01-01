@@ -1,9 +1,7 @@
 ---
-sidebar_position: 13
+title: "Scope"
 tags: [Language, C++, Scope]
 ---
-
-# Scope
 
 - 标识符的作用域越小,访问的优先级别越高
 - 单目运算符 `::` 可访问全局符号 e.g. `::process++ // 自加全局变量 process`

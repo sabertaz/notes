@@ -1,9 +1,7 @@
 ---
-sidebar_position: 16
+title: "XML"
 tags: [Web, Security, XML, Vulnerability]
 ---
-
-# XML
 
 ## Attack
 
