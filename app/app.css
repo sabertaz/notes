@@ -139,6 +139,12 @@
   --color-3: oklch(69.6% 0.165 251deg);
   --color-4: oklch(80.2% 0.134 225deg);
   --color-5: oklch(90.7% 0.231 133deg);
+
+  /* Fumadocs UI surfaces (buttons, tabs, search/theme controls) use
+     `--color-fd-secondary`; the palette's dark `--secondary` is a light accent,
+     so use a dark surface and readable foreground in dark mode. */
+  --color-fd-secondary: var(--popover);
+  --color-fd-secondary-foreground: var(--foreground);
 }
 
 @theme inline {
