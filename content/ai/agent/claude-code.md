@@ -34,11 +34,10 @@ claude plugin install sabertaz
 
 ```bash
 pnpm dlx skills add mattpocock/skills -s "*" -a claude-code codex opencode -g -y
-pnpm dlx skills add vercel-labs/skills -s "*" -a claude-code codex opencode -g -y
-pnpm dlx skills add vercel-labs/agent-skills -s "*" -a claude-code codex opencode -g -y
 pnpm dlx skills add multica-ai/andrej-karpathy-skills -s "*" -a claude-code codex opencode -g -y
+pnpm dlx skills add vercel-labs/agent-skills -s "*" -a claude-code codex opencode -g -y
 pnpm dlx skills add nextlevelbuilder/ui-ux-pro-max-skill -s "*" -a claude-code codex opencode -g -y
-pnpm dlx ctx7 setup
+pnpm dlx skills add upstash/context7 -s find-docs -a claude-code codex opencode -g -y
 ```
 
 :::tip[Update]
