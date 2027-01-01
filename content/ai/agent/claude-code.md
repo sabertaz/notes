@@ -11,6 +11,7 @@ tags: [AI, Generative AI, LLM, Agent, Claude]
 
 ```bash
 sqlite3 ~/.cc-switch/cc-switch.db "DELETE FROM session_log_sync;"
+sqlite3 ~/.cc-switch/cc-switch.db "DELETE FROM settings;"
 sqlite3 ~/.cc-switch/cc-switch.db "DELETE FROM skill_repos;"
 sqlite3 ~/.cc-switch/cc-switch.db "DELETE FROM skills;"
 ```
@@ -24,33 +25,29 @@ sed -i '0,/{/s/{/{\n  "hasCompletedOnboarding": true,/' ~/.claude.json
 3. Set up harness:
 
 ```bash
-claude plugin marketplace add anthropics/claude-plugins-official
-claude plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill
 claude plugin marketplace add jarrodwatts/claude-hud
 claude plugin marketplace add sabertaz/skills
-claude plugin install ralph-loop@claude-plugins-official
-claude plugin install mattpocock-skills@claude-plugins-official
-claude plugin install ui-ux-pro-max@ui-ux-pro-max-skill
-claude plugin install claude-hud@claude-hud
-claude plugin install sabertaz@sabertaz
+claude plugin install ralph-loop
+claude plugin install claude-hud
+claude plugin install sabertaz
 ```
 
 ```bash
-pnpm dlx skills add vercel-labs/skills -s find-skills -a claude-code codex opencode -g -y
+pnpm dlx skills add mattpocock/skills -s "*" -a claude-code codex opencode -g -y
+pnpm dlx skills add vercel-labs/skills -s "*" -a claude-code codex opencode -g -y
 pnpm dlx skills add vercel-labs/agent-skills -s "*" -a claude-code codex opencode -g -y
 pnpm dlx skills add multica-ai/andrej-karpathy-skills -s "*" -a claude-code codex opencode -g -y
+pnpm dlx skills add nextlevelbuilder/ui-ux-pro-max-skill -s "*" -a claude-code codex opencode -g -y
 pnpm dlx ctx7 setup
 ```
 
 :::tip[Update]
 
 ```bash
-claude plugin update ralph-loop@claude-plugins-official
-claude plugin update mattpocock-skills@claude-plugins-official
-claude plugin update ui-ux-pro-max@ui-ux-pro-max-skill
-claude plugin update claude-hud@claude-hud
-claude plugin update sabertaz@sabertaz
-pnpm dlx skills update
+claude plugin update ralph-loop
+claude plugin update claude-hud
+claude plugin update sabertaz
+pnpm dlx skills update -g
 ```
 
 :::
