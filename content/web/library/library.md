@@ -2210,18 +2210,12 @@ import LibraryGallery from '@site/src/components/library-gallery'
 
 ## Documentation
 
-### Changelog
-
-- [ConventionalChangelog](https://github.com/conventional-changelog/conventional-changelog).
-
 ### Markdown Documentation
 
 - [FumaDocs](https://github.com/fuma-nama/fumadocs):
   Beautiful & flexible React.js docs framework.
 - [Docusaurus](https://github.com/facebook/docusaurus):
   Easy to maintain documentation websites with React stack.
-- [Nextra](https://github.com/shuding/nextra):
-  Next.js MDX documentation static site generator.
 - [VitePress](https://github.com/vuejs/vitepress):
   Vite powered static site generator.
 - [Wiki.js](https://github.com/Requarks/wiki):
@@ -2235,22 +2229,14 @@ import LibraryGallery from '@site/src/components/library-gallery'
   JavaScript documentation generator.
 - [TypeDoc](https://github.com/TypeStrong/typedoc):
   TypeScript documentation generator.
-- [Documentation.js](https://github.com/documentationjs/documentation):
-  Modern JavaScript documentation.
 
 ### React Documentation
 
 - [Storybook](https://github.com/storybooks/storybook):
   Live component documentation.
-- [Docz](https://github.com/pedronauck/docz):
-  React component documentation built on Gatsby.
-- [StyleGuidist](https://github.com/styleguidist/react-styleguidist):
-  Isolated React component development environment with living style guide.
-- [DUmi](https://github.com/umijs/dumi):
-  Documentation generator of React component.
 - [Ladle](https://github.com/tajo/ladle):
   Faster Storybook.
-- [ReactDocGen](https://github.com/reactjs/react-docgen):
+- [DocGen](https://github.com/reactjs/react-docgen):
   Extract React component information for documentation generation purposes.
 
 " />
