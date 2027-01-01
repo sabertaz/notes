@@ -1,5 +1,6 @@
 /**
- * Flatten prerendered files for GitHub Pages project-site deployments.
+ * Flatten prerendered files for GitHub Pages project-site deployments and
+ * ship `vercel.json` with the artifact.
  *
  * When `basename` is `/notes/`, React Router writes prerendered pages under
  * `build/client/notes/` while assets stay at `build/client/assets`. GitHub
@@ -12,8 +13,9 @@ import path from 'node:path'
 import process from 'node:process'
 import ci from 'ci-info'
 
+const clientDir = path.resolve(process.cwd(), 'build/client')
+
 if (ci.GITHUB_ACTIONS) {
-  const clientDir = path.resolve(process.cwd(), 'build/client')
   const baseDir = path.join(clientDir, 'notes')
 
   if (fs.existsSync(baseDir)) {
@@ -33,3 +35,10 @@ if (ci.GITHUB_ACTIONS) {
     fs.rmSync(baseDir, { recursive: true, force: true })
   }
 }
+
+// Vercel reads `vercel.json` from the deployed branch root, so ship it in the
+// GitHub Pages artifact to keep previews disabled on the `gh-pages` branch.
+fs.copyFileSync(
+  path.resolve(process.cwd(), 'vercel.json'),
+  path.join(clientDir, 'vercel.json'),
+)
