@@ -1,9 +1,7 @@
 ---
-sidebar_position: 50
+title: "Best Practices"
 tags: [Programming, Android, Best Practice]
 ---
-
-# Best Practices
 
 ## Global Context
 

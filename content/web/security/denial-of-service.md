@@ -1,9 +1,7 @@
 ---
-sidebar_position: 26
+title: "Denial of Service"
 tags: [Web, Security, DoS, DDoS, ReDoS, Vulnerability]
 ---
-
-# Denial of Service
 
 ## DoS
 

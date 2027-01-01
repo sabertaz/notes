@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Broadcast"
 tags: [Programming, Android, Broadcast]
 ---
-
-# Broadcast
 
 - Normal broadcasts : asynchronous
 - Ordered broadcasts : synchronous

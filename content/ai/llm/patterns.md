@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Patterns"
 tags: [AI, Generative AI, LLM, Pattern]
 ---
-
-# Patterns
 
 ## Scaling Law
 

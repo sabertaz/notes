@@ -1,9 +1,7 @@
 ---
-sidebar_position: 30
+title: "Supply Chain"
 tags: [Web, Security, Supply Chain, Vulnerability]
 ---
-
-# Supply Chain
 
 [![Supply Chain Threats](./figures/supply-chain-threats.svg)](https://slsa.dev/spec)
 

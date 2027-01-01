@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "Type Gymnastics"
 tags: [Web, TypeScript, Gymnastics]
 ---
-
-# Type Gymnastics
 
 [Type programming](https://exploringjs.com/tackling-ts/ch_computing-with-types-overview.html):
 

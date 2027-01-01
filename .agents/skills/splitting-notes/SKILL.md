@@ -68,7 +68,7 @@ content/topic/large-file.md (1500+ lines)
 
 ```text
 content/topic/
-├── topic.md (index, ~50 lines)
+├── index.md (index, ~50 lines)
 ├── chapter-1.md (~200 lines)
 ├── chapter-2.md (~150 lines)
 ├── chapter-3.md (~180 lines)
@@ -87,7 +87,7 @@ content/topic/
 | --------------- | ----------------------------------------------- |
 | **File size**   | Target ~500 lines, max 1000                     |
 | **H2 chapters** | Split by topic, merge if <100 lines             |
-| **Index files** | Same name as directory, Map of Content only     |
+| **Index files** | `index.md` in the directory, Map of Content only |
 | **Structure**   | Progressive: Getting Started → Core → Advanced  |
 | **Links**       | `- [Name](./path.md) - Description` (no period) |
 
@@ -114,9 +114,10 @@ content/topic/
 - Short chapters (<100 lines) → merge
 - Long chapters → separate file
 - Single H2 > 1000 lines → keep independent
-- Add `sidebar_position` and adjusted `tags` frontmatter to each split file
+- Add `title` and adjusted `tags` frontmatter to each split file
+- Update the folder `meta.json` `pages` order to match the new structure
 
-**Create index file** (same name as directory):
+**Create folder index file** (`index.md`):
 
 - Progressive grouping (Getting Started → Core → Advanced)
 - Every link MUST have description
@@ -126,10 +127,10 @@ See [examples.md](./examples.md) for complete index file templates.
 
 ### 3. Verification Checklist
 
-- [ ] Frontmatter added to split files (`sidebar_position` + `tags`)
+- [ ] Frontmatter added to split files (`title` + `tags`)
 - [ ] Internal links updated (use `Grep`)
 - [ ] Image paths corrected (`./figures/subdirectory/file.ext`)
-- [ ] Index order matches `sidebar_position`
+- [ ] `meta.json` `pages` order updated
 - [ ] Build succeeds: `pnpm build`
 - [ ] Lint passes: `pnpm lint:content`
 - [ ] Line count verified: `wc -l original new/*`

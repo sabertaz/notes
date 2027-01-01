@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Number"
 tags: [Web, JavaScript, ECMAScript, Number]
 ---
-
-# Number
 
 - Binary: `0b10`/`0B10`.
 - Octal: `0o23`/`0O23`.

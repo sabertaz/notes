@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Mathematical Analysis"
 tags: [AI, Math, Theory, Calculus, Analysis]
 ---
-
-# Mathematical Analysis
 
 ## Limit
 

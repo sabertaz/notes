@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Builder"
 tags: [Programming, Design, Design Pattern, Creation Pattern]
 ---
-
-# Builder
 
 Flexible object creation with chain style calls.
 

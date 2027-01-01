@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Style Guide"
 tags: [Web, React, Style Guide]
 ---
-
-# Style Guide
 
 ## Naming Conventions
 

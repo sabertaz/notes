@@ -1,9 +1,7 @@
 ---
-sidebar_position: 31
+title: "BOM"
 tags: [Web, JavaScript, ECMAScript, DOM, BOM]
 ---
-
-# BOM
 
 ## Window
 

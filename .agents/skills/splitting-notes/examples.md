@@ -4,16 +4,15 @@ Complete examples showing how to split large note files into modular structures 
 
 ## Example 1: Simple Split - Python Basics (300 lines)
 
-### Before: `content/language/python/python.md`
+### Before: `content/language/python/index.md`
 
 **Structure** (300 lines total):
 
 ```markdown
 ---
+title: Python
 tags: [Language, Python]
 ---
-
-# Python
 
 ## Installation
 ### Anaconda
@@ -55,21 +54,20 @@ Better to split for discoverability.
 
 ```text
 content/language/python/
-├── python.md          # Index (30 lines)
+├── index.md            # Index (30 lines)
 ├── basics.md          # Installation + String (90 lines)
 ├── list.md            # List operations (60 lines)
 ├── dictionary.md      # Dictionary methods (45 lines)
 └── control-flow.md    # Control structures (55 lines)
 ```
 
-### Index File: `python.md`
+### Index File: `index.md`
 
 ```markdown
 ---
+title: Python
 tags: [Language, Python]
 ---
-
-# Python
 
 ## Getting Started
 - [Basics](./basics.md) - Installation and string operations
@@ -90,16 +88,15 @@ tags: [Language, Python]
 
 ## Example 2: Medium Split - Vue Guide (850 lines)
 
-### Before: `content/web/vue/vue.md`
+### Before: `content/web/vue/index.md`
 
 **Structure** (850 lines total):
 
 ```markdown
 ---
+title: Vue
 tags: [Web, Vue]
 ---
-
-# Vue
 
 ## Toolchain
 ### Vite
@@ -163,7 +160,7 @@ tags: [Web, Vue]
 
 ```text
 content/web/vue/
-├── vue.md          # Index (40 lines)
+├── index.md         # Index (40 lines)
 ├── basics.md       # Toolchain + Directives (200 lines)
 ├── components.md   # Components (180 lines)
 ├── composition.md  # Composition API (150 lines)
@@ -171,14 +168,13 @@ content/web/vue/
 └── advanced.md     # State + Testing (170 lines)
 ```
 
-### Index File: `vue.md`
+### Index File: `index.md`
 
 ```markdown
 ---
+title: Vue
 tags: [Web, Vue]
 ---
-
-# Vue
 
 :::tip[Version Coverage]
 These notes cover both Vue 2 (Options API) and Vue 3 (Composition API).
@@ -207,16 +203,15 @@ These notes cover both Vue 2 (Options API) and Vue 3 (Composition API).
 
 ## Example 3: Complex Split - React Ecosystem (1500 lines)
 
-### Before: `content/web/react/react.md`
+### Before: `content/web/react/index.md`
 
 **Structure** (1500 lines total):
 
 ```markdown
 ---
+title: React
 tags: [Web, React]
 ---
-
-# React
 
 ## Installation
 ### create-react-app
@@ -299,7 +294,7 @@ tags: [Web, React]
 
 ```text
 content/web/react/
-├── react.md           # Index (50 lines)
+├── index.md             # Index (50 lines)
 ├── basics.md          # Installation + JSX (150 lines)
 ├── components.md      # Components (200 lines)
 ├── hooks.md           # Hooks (180 lines)
@@ -309,14 +304,13 @@ content/web/react/
 └── internals.md       # SSR + Internals (200 lines)
 ```
 
-### Index File: `react.md`
+### Index File: `index.md`
 
 ```markdown
 ---
+title: React
 tags: [Web, React]
 ---
-
-# React
 
 ## Getting Started
 - [Basics](./basics.md) - Installation setup and JSX syntax
@@ -348,10 +342,9 @@ tags: [Web, React]
 
 ```markdown
 ---
+title: Topic Name
 tags: [Category, Subcategory]
 ---
-
-# Topic Name
 
 ## Progressive Category 1
 - [File Name](./file-name.md) - Concise description here

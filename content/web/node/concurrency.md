@@ -1,9 +1,7 @@
 ---
-sidebar_position: 7
+title: "Concurrency"
 tags: [Web, Node.js, Concurrency, Asynchronous, Thread, Worker]
 ---
-
-# Concurrency
 
 ## Cluster
 

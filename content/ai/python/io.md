@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "I/O"
 tags: [AI, Language, Python, I/O, File]
 ---
-
-# I/O
 
 ## Text
 

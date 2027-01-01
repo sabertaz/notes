@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Methodology"
 tags: [Web, Testing]
 ---
-
-# Methodology
 
 ## Pyramid
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 32
+title: "Fiber"
 tags: [Web, React, Internals, Fiber]
 ---
-
-# Fiber
 
 [React Fiber](https://tigerabrodi.blog/reacts-evolution-from-hooks-to-concurrent-react#heading-react-fiber)
 的目标是提高其在动画、布局和手势等领域的适用性:

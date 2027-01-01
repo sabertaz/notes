@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Utility"
 tags: [Web, React, Hook]
 ---
-
-# Utility
 
 ## useImperativeHandle
 

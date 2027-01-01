@@ -1,9 +1,7 @@
 ---
-sidebar_position: 31
+title: "Media Query"
 tags: [Web, CSS, Responsive, Media]
 ---
-
-# Media Query
 
 - Logical operators + media types + media features.
 - Only for improving compatibility with older browsers.

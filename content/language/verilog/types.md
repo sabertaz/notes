@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Data Types"
 tags: [Language, Verilog, Data, Type]
 ---
-
-# Data Types
 
 ## Keywords
 

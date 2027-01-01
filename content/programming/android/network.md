@@ -1,9 +1,7 @@
 ---
-sidebar_position: 22
+title: "NetWork"
 tags: [Programming, Android, Network, HTTP, XML, JSON]
 ---
-
-# NetWork
 
 Networked Apps
 

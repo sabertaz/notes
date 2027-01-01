@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Content"
 tags: [Web, HTML]
 ---
-
-# Content
 
 ## Details
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 6
+title: "Math"
 tags: [Web, CSS, Math]
 ---
-
-# Math
 
 ## Calc
 

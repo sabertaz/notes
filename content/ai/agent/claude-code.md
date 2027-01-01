@@ -1,9 +1,7 @@
 ---
-sidebar_position: 51
+title: "Claude Code"
 tags: [AI, Generative AI, LLM, Agent, Claude]
 ---
-
-# Claude Code
 
 ## Setup
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 30
+title: "Xilinx U280"
 tags: [Language, Verilog, FPGA, Xilinx]
 ---
-
-# Xilinx U280
 
 ```bash
 -xp param (clock frequency etc.)

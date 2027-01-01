@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Synthetic Events"
 tags: [Web, React, Event]
 ---
-
-# Synthetic Events
 
 - Events delegation:
   - React 16: delegate events handlers on `document` DOM node.

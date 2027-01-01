@@ -1,0 +1,23 @@
+{
+  "title": "Rust",
+  "pages": [
+    "toolchain",
+    "ownership",
+    "types",
+    "collections",
+    "flow-control",
+    "pattern-matching",
+    "structs",
+    "lifetime",
+    "closure",
+    "iterator",
+    "error",
+    "concurrency",
+    "format",
+    "io",
+    "system",
+    "testing",
+    "macros",
+    "..."
+  ]
+}

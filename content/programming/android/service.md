@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Service"
 tags: [Programming, Android, Service]
 ---
-
-# Service
 
 ```html
 //in AndroidManifest.xml <service android:name=".MyService"> </service>

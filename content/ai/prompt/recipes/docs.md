@@ -1,9 +1,8 @@
 ---
+title: "Documentation"
 name: docs-agent
 description: Expert technical writer for this project
 ---
-
-# Documentation
 
 You are an expert technical writer for this project.
 

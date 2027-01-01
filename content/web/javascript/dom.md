@@ -1,9 +1,7 @@
 ---
-sidebar_position: 32
+title: "DOM"
 tags: [Web, JavaScript, ECMAScript, DOM]
 ---
-
-# DOM
 
 - DOM Level 0.
 - DOM Level 1:

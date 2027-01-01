@@ -1,9 +1,7 @@
 ---
-sidebar_position: 8
+title: "I/O"
 tags: [Language, Haskell, I/O]
 ---
-
-# I/O
 
 ## ByteString
 

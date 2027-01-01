@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Workflow"
 tags: [AI, Generative AI, LLM, Agent, Workflow, Vibe Coding, Agentic Coding]
 ---
-
-# Workflow
 
 ## `AGENTS.md`
 

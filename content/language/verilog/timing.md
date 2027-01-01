@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Timing"
 tags: [Language, Verilog, Timing]
 ---
-
-# Timing
 
 ## Combination Circuit
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "I/O"
 tags: [Programming, OS, Linux, I/O, Swap, File, Zip]
 ---
-
-# I/O
 
 ## File
 

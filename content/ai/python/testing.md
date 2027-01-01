@@ -1,9 +1,7 @@
 ---
-sidebar_position: 14
+title: "Testing"
 tags: [AI, Language, Python, Testing]
 ---
-
-# Testing
 
 ## Configuration
 

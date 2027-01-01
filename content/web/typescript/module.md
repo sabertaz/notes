@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Modules"
 tags: [Web, TypeScript, Module]
 ---
-
-# Modules
 
 [Module types search](https://microsoft.github.io/TypeSearch):
 

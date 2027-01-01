@@ -1,9 +1,7 @@
 ---
-sidebar_position: 52
+title: "WebRTC"
 tags: [Web, JavaScript, ECMAScript, Network, WebRTC]
 ---
-
-# WebRTC
 
 ```ts
 const ice = {

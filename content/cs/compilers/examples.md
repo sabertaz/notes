@@ -1,9 +1,7 @@
 ---
-sidebar_position: 50
+title: "Examples"
 tags: [CS, Compiler, Example, Parser, Interpreter]
 ---
-
-# Examples
 
 ## Parser
 

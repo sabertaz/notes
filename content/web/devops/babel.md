@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Babel"
 tags: [Web, DevOps, Babel]
 ---
-
-# Babel
 
 ```bash
 babel example.js -o compiled.js

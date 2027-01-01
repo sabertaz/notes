@@ -1,9 +1,7 @@
 ---
-sidebar_position: 24
+title: "Directory Traversal"
 tags: [Web, Security, Directory, Vulnerability]
 ---
-
-# Directory Traversal
 
 ## Attack
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Indexing"
 tags: [CS, Database, Indexing]
 ---
-
-# Indexing
 
 - primary mechanism to improve performance of database
 - persist data structures stored in database (hash tables/B trees/B+ trees)

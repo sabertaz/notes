@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Service Worker"
 tags: [Web, DevOps, Service Worker, PWA]
 ---
-
-# Service Worker
 
 Progressive Web Apps:
 

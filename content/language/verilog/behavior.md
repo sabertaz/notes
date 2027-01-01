@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Behavior"
 tags: [Language, Verilog, Behavior]
 ---
-
-# Behavior
 
 - `reg = net/reg`: 左式只能是 `reg`.
 

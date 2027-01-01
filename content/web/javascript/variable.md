@@ -1,9 +1,7 @@
 ---
-sidebar_position: 9
+title: "Variable"
 tags: [Web, JavaScript, ECMAScript]
 ---
-
-# Variable
 
 ## Hoisting
 

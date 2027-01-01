@@ -1,9 +1,7 @@
 ---
-sidebar_position: 25
+title: "Testing"
 tags: [Language, Rust, Testing]
 ---
-
-# Testing
 
 ```rust
 fn greeting(name: &str) -> String {

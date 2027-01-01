@@ -1,9 +1,7 @@
 ---
-sidebar_position: 8
+title: "GUI"
 tags: [Programming, Git]
 ---
-
-# GUI
 
 ## LazyGit
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 22
+title: "Toolchain"
 tags: [Web, React, Toolchain]
 ---
-
-# Toolchain
 
 ## Micro Frontends
 

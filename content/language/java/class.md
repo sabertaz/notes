@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Object and Class"
 tags: [Language, Java, OOP, Object, Class]
 ---
-
-# Object and Class
 
 ## 特征
 

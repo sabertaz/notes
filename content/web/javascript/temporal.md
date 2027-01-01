@@ -1,9 +1,7 @@
 ---
-sidebar_position: 8
+title: "Temporal"
 tags: [Web, JavaScript, ECMAScript, Date, Temporal]
 ---
-
-# Temporal
 
 ## Legacy
 

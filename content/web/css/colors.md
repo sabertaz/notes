@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Colors"
 tags: [Web, CSS, Color]
 ---
-
-# Colors
 
 ## Current
 

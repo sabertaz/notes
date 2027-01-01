@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Prompt Engineering"
 tags: [AI, Generative AI, LLM, Prompt Engineering, Prompt]
 ---
-
-# Prompt Engineering
 
 ## Principles
 

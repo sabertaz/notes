@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "Garbage Collection"
 tags: [CS, Compiler, GC, Memory]
 ---
-
-# Garbage Collection
 
 ## Mark and Sweep
 

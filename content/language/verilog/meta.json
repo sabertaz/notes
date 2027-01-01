@@ -1,0 +1,19 @@
+{
+  "title": "Verilog",
+  "pages": [
+    "workflow",
+    "timing",
+    "module",
+    "types",
+    "gate",
+    "dataflow",
+    "behavior",
+    "state-machine",
+    "systemverilog",
+    "xilinx",
+    "axi",
+    "components",
+    "best-practices",
+    "..."
+  ]
+}

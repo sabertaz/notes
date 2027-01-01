@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Design"
 tags: [CS, Database, Design, UML, ER]
 ---
-
-# Design
 
 ## Database
 

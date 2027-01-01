@@ -1,9 +1,7 @@
 ---
-sidebar_position: 14
+title: "Annotation"
 tags: [Language, Java, Annotation]
 ---
-
-# Annotation
 
 定义 `@Range` 注解用于字段值范围检查:
 

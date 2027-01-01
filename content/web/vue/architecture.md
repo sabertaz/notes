@@ -1,9 +1,7 @@
 ---
+title: "Core"
 tags: [Web, Vue, Internals, Architecture]
-sidebar_position: 20
 ---
-
-# Core
 
 ## Constructor
 

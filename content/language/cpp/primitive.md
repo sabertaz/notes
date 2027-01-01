@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Primitive"
 tags: [Language, C++, Primitive]
 ---
-
-# Primitive
 
 ## Union
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Internals"
 tags: [Programming, Git, Internals]
 ---
-
-# Internals
 
 ## Objects
 

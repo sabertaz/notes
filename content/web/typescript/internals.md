@@ -1,9 +1,7 @@
 ---
-sidebar_position: 23
+title: "Internals"
 tags: [Web, TypeScript, Internals, Compiler, Covariant, Contravariant]
 ---
-
-# Internals
 
 ## Type System
 

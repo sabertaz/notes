@@ -1,9 +1,7 @@
 ---
-sidebar_position: 13
+title: "Value Function"
 tags: [AI, ML, RL, DQN]
 ---
-
-# Value Function
 
 ## Objective Function
 

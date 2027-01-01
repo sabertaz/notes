@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Toolchain"
 tags: [Web, React, Redux, State Management, Toolchain]
 ---
-
-# Toolchain
 
 ## React
 

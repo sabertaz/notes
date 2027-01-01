@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Branch"
 tags: [Programming, Git, Branch]
 ---
-
-# Branch
 
 [Git Flow Extension](https://github.com/nvie/gitflow):
 

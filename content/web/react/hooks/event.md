@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "Event"
 tags: [Web, React, Hook, Event, Debounce, Observer]
 ---
-
-# Event
 
 ## Interval
 

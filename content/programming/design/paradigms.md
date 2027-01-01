@@ -1,8 +1,7 @@
 ---
+title: "Paradigms"
 tags: [Programming, DevOps, Design Pattern, Paradigm]
 ---
-
-# Paradigms
 
 ## Programming
 

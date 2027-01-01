@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Graph"
 tags: [CS, Algorithm, Graph]
 ---
-
-# Graph
 
 ## Representation
 

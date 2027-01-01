@@ -1,9 +1,7 @@
 ---
-sidebar_position: 14
+title: "Error"
 tags: [Language, C++, Error, Exception]
 ---
-
-# Error
 
 - class 体内声明为 friend/static/virtual 方法, class 体外实现时**不加 friend/static/virtual 关键字**
 - const/static 使用错误

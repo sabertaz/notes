@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Footer"
 tags: [Web, CSS, Component, Footer]
 ---
-
-# Footer
 
 - 如果页面内容不足够长时, 页脚固定在浏览器窗口的底部.
 - 如果内容足够长时, 页脚固定在页面的最底部.

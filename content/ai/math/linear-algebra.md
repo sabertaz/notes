@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Linear Algebra"
 tags: [AI, Math, Theory, LinearAlgebra]
 ---
-
-# Linear Algebra
 
 ## Linear Space
 

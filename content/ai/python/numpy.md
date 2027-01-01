@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "NumPy"
 tags: [AI, Language, Python, NumPy]
 ---
-
-# NumPy
 
 ```python
 import numpy as np

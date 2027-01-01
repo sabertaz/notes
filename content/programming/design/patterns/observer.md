@@ -1,9 +1,7 @@
 ---
-sidebar_position: 17
+title: "Observer"
 tags: [Programming, Design, Design Pattern, Behavioral Pattern]
 ---
-
-# Observer
 
 - 被观察者 (`Subject`) 维护一组观察者列表,
   每当被观察者状态改变时,

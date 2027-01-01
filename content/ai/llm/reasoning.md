@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Reasoning"
 tags: [AI, Generative AI, LLM, Reasoning, Inference]
 ---
-
-# Reasoning
 
 ## Chain of Thought
 

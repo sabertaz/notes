@@ -1,9 +1,7 @@
 ---
-sidebar_position: 9
+title: "Closure"
 tags: [Language, Rust, Closure]
 ---
-
-# Closure
 
 ## Function Parameter Closure
 

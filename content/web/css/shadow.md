@@ -1,9 +1,7 @@
 ---
-sidebar_position: 23
+title: "Shadow"
 tags: [Web, CSS, Shadow]
 ---
-
-# Shadow
 
 ## Text Shadow
 

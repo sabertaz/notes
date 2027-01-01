@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Instructions"
 tags: [AI, Generative AI, LLM, Agent, Prompt]
 ---
-
-# Instructions
 
 - Use existing documents:
   使用现有的操作程序、支持脚本或政策文档来创建 LLM 友好的 routines.

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Factory Method"
 tags: [Programming, Design, Design Pattern, Creation Pattern]
 ---
-
-# Factory Method
 
 Creating objects without specify exact object class:
 not calling a constructor directly.

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 15
+title: "Flex"
 tags: [Web, CSS, Layout, Flex]
 ---
-
-# Flex
 
 ## Width
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Toolkit"
 tags: [Web, React, Redux, State Management]
 ---
-
-# Toolkit
 
 ## Action
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 22
+title: "Collections"
 tags: [Language, Java, Collection]
 ---
-
-# Collections
 
 ## Abstract
 

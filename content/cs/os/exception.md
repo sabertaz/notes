@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Exception"
 tags: [CS, System, OS, Exceptions, Interrupts]
 ---
-
-# Exception
 
 ## 异常控制流
 

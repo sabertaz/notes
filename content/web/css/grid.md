@@ -1,9 +1,7 @@
 ---
-sidebar_position: 16
+title: "Grid"
 tags: [Web, CSS, Layout, Grid]
 ---
-
-# Grid
 
 [![Grid Layout](./figures/grid-layout.png)](https://developer.mozilla.org/docs/Web/CSS/CSS_Grid_Layout/Basic_Concepts_of_Grid_Layout)
 

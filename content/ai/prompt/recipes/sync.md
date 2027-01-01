@@ -1,9 +1,8 @@
 ---
+title: "Syncing Repositories"
 name: syncing-repositories
 description: Use when checking sync status between local and remote branches across multiple repositories
 ---
-
-# Syncing Repositories
 
 ## Overview
 

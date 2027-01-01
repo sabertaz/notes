@@ -1,9 +1,7 @@
 ---
-sidebar_position: 7
+title: "Monitoring"
 tags: [Web, Performance, Monitoring]
 ---
-
-# Monitoring
 
 前端性能监控分为两种方式,
 一种叫做合成监控 (Synthetic Monitoring, SYN),

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Toolchain"
 tags: [Language, Java, Toolchain, Gradle, Maven]
 ---
-
-# Toolchain
 
 ## 编译
 

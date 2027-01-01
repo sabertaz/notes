@@ -1,9 +1,7 @@
 ---
-sidebar_position: 41
+title: "Transition"
 tags: [Web, CSS, Animation, Transition, Internals]
 ---
-
-# Transition
 
 ## Property
 

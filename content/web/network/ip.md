@@ -1,9 +1,7 @@
 ---
-sidebar_position: 13
+title: "IP"
 tags: [Web, Network, IP]
 ---
-
-# IP
 
 ## Protocol
 

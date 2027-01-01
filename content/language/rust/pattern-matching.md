@@ -1,9 +1,7 @@
 ---
-sidebar_position: 6
+title: "Pattern Matching"
 tags: [Language, Rust]
 ---
-
-# Pattern Matching
 
 ```rust
 match target {

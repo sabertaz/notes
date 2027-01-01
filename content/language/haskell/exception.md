@@ -1,9 +1,7 @@
 ---
-sidebar_position: 9
+title: "Exception"
 tags: [Language, Haskell, Exception]
 ---
-
-# Exception
 
 System.IO.Error
 

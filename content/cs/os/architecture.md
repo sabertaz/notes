@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Architecture"
 tags: [CS, System, OS, Architecture, Optimization]
 ---
-
-# Architecture
 
 ## 浮点数
 

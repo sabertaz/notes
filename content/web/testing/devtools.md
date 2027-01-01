@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "DevTools"
 tags: [Web, Testing, Debugging, DevTools]
 ---
-
-# DevTools
 
 ## Detection
 

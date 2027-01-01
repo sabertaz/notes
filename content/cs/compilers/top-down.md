@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Top-Down Parsing"
 tags: [CS, Compiler, Syntax]
 ---
-
-# Top-Down Parsing
 
 :::tip
 

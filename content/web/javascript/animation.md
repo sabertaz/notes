@@ -1,9 +1,7 @@
 ---
-sidebar_position: 53
+title: "Animations"
 tags: [Web, JavaScript, ECMAScript, Animation]
 ---
-
-# Animations
 
 ## Keyframe
 

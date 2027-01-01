@@ -1,9 +1,7 @@
 ---
+title: "Virtual DOM"
 tags: [Web, Vue, Internals, Virtual DOM]
-sidebar_position: 26
 ---
-
-# Virtual DOM
 
 VNode Type:
 

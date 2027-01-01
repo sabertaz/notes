@@ -1,9 +1,7 @@
 ---
-sidebar_position: 6
+title: "Control Flow"
 tags: [Language, Java, Control Flow]
 ---
-
-# Control Flow
 
 合法语句: 赋值语句和方法调用语句
 

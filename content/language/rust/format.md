@@ -1,9 +1,7 @@
 ---
-sidebar_position: 22
+title: "Format"
 tags: [Language, Rust]
 ---
-
-# Format
 
 ## Format Print Macros
 

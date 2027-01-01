@@ -1,4 +1,6 @@
-# Workspace
+---
+title: "Workspace"
+---
 
 ## Settings
 

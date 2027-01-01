@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Storage"
 tags: [Programming, Android, Storage, File, Database, Preference]
 ---
-
-# Storage
 
 ## Files
 

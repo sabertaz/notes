@@ -1,9 +1,7 @@
 ---
-sidebar_position: 100
+title: "Internals"
 tags: [Web, React, Hook, Internals]
 ---
-
-# Internals
 
 - Reuse stateful logic between components
   (avoid wrapper hell in render props or HOC)

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Search"
 tags: [CS, Algorithm, Search]
 ---
-
-# Search
 
 ## First
 

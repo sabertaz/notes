@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Visual"
 tags: [Programming, Vim]
 ---
-
-# Visual
 
 可视模式:
 

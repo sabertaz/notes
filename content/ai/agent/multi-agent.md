@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Multi-Agent"
 tags: [AI, Generative AI, LLM, Agent, Multi-agent, Orchestration]
 ---
-
-# Multi-Agent
 
 - Sequential.
 - Parallel.

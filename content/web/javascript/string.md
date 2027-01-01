@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "String"
 tags: [Web, JavaScript, ECMAScript, String]
 ---
-
-# String
 
 ## Primitive
 

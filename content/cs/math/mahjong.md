@@ -1,8 +1,7 @@
 ---
+title: "Mahjong"
 tags: [CS, Math, Mahjong]
 ---
-
-# Mahjong
 
 ## 牌效
 

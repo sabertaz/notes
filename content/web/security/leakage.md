@@ -1,9 +1,7 @@
 ---
-sidebar_position: 25
+title: "Information Leakage"
 tags: [Web, Security, Leakage, Privacy, Vulnerability]
 ---
-
-# Information Leakage
 
 ## Attack
 

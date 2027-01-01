@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Grammar"
 tags: [CS, Compiler, Grammar]
 ---
-
-# Grammar
 
 :::tip
 

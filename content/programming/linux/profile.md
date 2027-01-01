@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Profile"
 tags: [Programming, OS, Linux, Debug, Log, Performance, Profile]
 ---
-
-# Profile
 
 ## `dmesg`
 

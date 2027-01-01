@@ -1,9 +1,7 @@
 ---
-sidebar_position: 8
+title: "Text"
 tags: [Web, CSS, Typography, Text]
 ---
-
-# Text
 
 ## Alignment
 

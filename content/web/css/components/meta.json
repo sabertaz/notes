@@ -1,0 +1,19 @@
+{
+  "title": "Components",
+  "pages": [
+    "utility",
+    "navigation",
+    "footer",
+    "hero",
+    "display",
+    "button",
+    "link",
+    "form",
+    "interaction",
+    "background",
+    "filter",
+    "shape",
+    "animation",
+    "..."
+  ]
+}

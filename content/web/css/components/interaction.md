@@ -1,9 +1,7 @@
 ---
-sidebar_position: 33
+title: "Interaction"
 tags: [Web, CSS, Component, Interaction, Modal, Dialog, Tooltip]
 ---
-
-# Interaction
 
 ## Modal
 

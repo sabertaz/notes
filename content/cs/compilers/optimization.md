@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Optimization"
 tags: [CS, Compiler, Optimization]
 ---
-
-# Optimization
 
 ## Structure
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 26
+title: "Macros"
 tags: [Language, Rust, Macro]
 ---
-
-# Macros
 
 ```rust
 #[macro_export]

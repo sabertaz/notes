@@ -1,9 +1,7 @@
 ---
-sidebar_position: 13
+title: "Command Line"
 tags: [AI, Language, Python, I/O, CLI, Process, Bash]
 ---
-
-# Command Line
 
 ## Input
 

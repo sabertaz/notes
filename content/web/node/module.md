@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Module"
 tags: [Web, Node.js, Module]
 ---
-
-# Module
 
 - CommonJS 模块在执行阶段同步加载子模块文件,
   ES6 模块在预处理阶段加载子模块文件, ES6 模块在执行阶段也会加载子模块文件, 不过会使用预处理阶段的缓存.

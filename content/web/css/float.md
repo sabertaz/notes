@@ -1,9 +1,7 @@
 ---
-sidebar_position: 13
+title: "Float"
 tags: [Web, CSS, Layout, Float]
 ---
-
-# Float
 
 ## Element
 

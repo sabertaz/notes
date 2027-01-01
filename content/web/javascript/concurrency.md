@@ -1,9 +1,7 @@
 ---
-sidebar_position: 22
+title: "Concurrency"
 tags: [Web, JavaScript, ECMAScript, Concurrency, Asynchronous, Thread, Worker]
 ---
-
-# Concurrency
 
 ## Sleep
 

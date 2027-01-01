@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Debugging"
 tags: [Web, Testing, Debugging]
 ---
-
-# Debugging
 
 ## Monkey Patch
 

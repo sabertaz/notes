@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Cache"
 tags: [Web, Performance, Cache]
 ---
-
-# Cache
 
 [Browser caches](https://github.com/ljianshu/Blog/issues/23)
 从缓存位置上来说分为四种, 并且各自有优先级,

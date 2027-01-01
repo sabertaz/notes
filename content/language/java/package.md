@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Package"
 tags: [Language, Java, Package]
 ---
-
-# Package
 
 ## Structure
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 58
+title: "Device"
 tags: [Web, JavaScript, ECMAScript, Device]
 ---
-
-# Device
 
 ## Gamepad
 

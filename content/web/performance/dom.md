@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "DOM"
 tags: [Web, Performance, DOM]
 ---
-
-# DOM
 
 - 局部变量缓存 DOM 元素.
 - 局部变量缓存布局信息.

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 50
+title: "Best Practices"
 tags: [Language, Verilog, Best Practice]
 ---
-
-# Best Practices
 
 ## 不可综合结构
 

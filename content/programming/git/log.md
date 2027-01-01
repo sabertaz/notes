@@ -1,9 +1,7 @@
 ---
-sidebar_position: 6
+title: "Log"
 tags: [Programming, Git, Log]
 ---
-
-# Log
 
 - `-p`: 打印 diff 差异信息
 - `-n`: n 为十进制数字,显示最近 n 次信息

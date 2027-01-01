@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Shell Scripts"
 tags: [Programming, OS, Linux, Shell, Bash, Zsh]
 ---
-
-# Shell Scripts
 
 ## Warnings
 

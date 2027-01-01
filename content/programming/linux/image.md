@@ -1,9 +1,7 @@
 ---
-sidebar_position: 23
+title: "ImageMagick"
 tags: [Programming, Linux, Media, Image, ImageMagick]
 ---
-
-# `ImageMagick`
 
 ```bash
 sudo pacman -S imagemagick

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Function"
 tags: [AI, Language, Python, Function]
 ---
-
-# Function
 
 ## Default Parameter
 

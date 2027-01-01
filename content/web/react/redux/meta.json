@@ -1,0 +1,14 @@
+{
+  "title": "Redux",
+  "pages": [
+    "core",
+    "toolkit",
+    "middleware",
+    "query",
+    "toolchain",
+    "performance",
+    "best-practices",
+    "internals",
+    "..."
+  ]
+}

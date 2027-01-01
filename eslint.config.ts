@@ -51,7 +51,7 @@ export default defineConfig(
   },
   {
     name: 'ui',
-    files: ['src/components/ui/**/*.tsx'],
+    files: ['app/components/ui/**/*.tsx'],
     rules: {
       'react/no-array-index-key': 'off',
       'react/set-state-in-effect': 'off',

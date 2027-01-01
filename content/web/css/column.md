@@ -1,9 +1,7 @@
 ---
-sidebar_position: 14
+title: "Column"
 tags: [Web, CSS, Layout, Column]
 ---
-
-# Column
 
 ## Block
 

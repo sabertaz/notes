@@ -1,9 +1,7 @@
 ---
+title: "Template Compiler"
 tags: [Web, Vue, Internals, Template, Compiler]
-sidebar_position: 27
 ---
-
-# Template Compiler
 
 ## Workflow
 

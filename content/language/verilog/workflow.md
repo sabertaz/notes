@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Workflow"
 tags: [Language, Verilog, FPGA]
 ---
-
-# Workflow
 
 ## Create Project
 

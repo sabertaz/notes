@@ -1,9 +1,7 @@
 ---
-sidebar_position: 8
+title: "Signature"
 tags: [Web, TypeScript, Signature]
 ---
-
-# Signature
 
 ## Call Signature
 

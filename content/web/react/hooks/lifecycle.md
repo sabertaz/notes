@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Lifecycle"
 tags: [Web, React, Hook, Lifecycle]
 ---
-
-# Lifecycle
 
 ## ComponentDidMount
 

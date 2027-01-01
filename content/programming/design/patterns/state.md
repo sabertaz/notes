@@ -1,9 +1,7 @@
 ---
-sidebar_position: 19
+title: "State"
 tags: [Programming, Design, Design Pattern, Behavioral Pattern]
 ---
-
-# State
 
 一个 State 对象封装一个与状态相关的行为,
 运用有限状态机 (Finite State Machines)

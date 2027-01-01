@@ -1,9 +1,7 @@
 ---
-sidebar_position: 30
+title: "Arch Linux"
 tags: [Programming, OS, Linux, Distribution, Arch Linux, Niri]
 ---
-
-# Arch Linux
 
 ## Install
 

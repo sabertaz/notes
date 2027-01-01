@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Inheritance"
 tags: [Language, Java, Inheritance]
 ---
-
-# Inheritance
 
 ## 属性
 

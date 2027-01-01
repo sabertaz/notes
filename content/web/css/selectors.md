@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Selectors"
 tags: [Web, CSS, Selector, Pseudo-class, Pseudo-element]
 ---
-
-# Selectors
 
 [![CSS Selectors](./figures/selectors.png)](https://developer.mozilla.org/docs/Web/CSS/CSS_Selectors)
 

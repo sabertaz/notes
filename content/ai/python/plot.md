@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "Plot"
 tags: [AI, Language, Python, Plot]
 ---
-
-# Plot
 
 ```bash
 pip3 install matplotlib

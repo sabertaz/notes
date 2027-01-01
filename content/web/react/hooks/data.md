@@ -1,9 +1,7 @@
 ---
-sidebar_position: 26
+title: "Data"
 tags: [Web, React, Hook]
 ---
-
-# Data
 
 ## Asynchronous
 

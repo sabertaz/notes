@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "SQL Injection"
 tags: [Web, Security, SQL, Injection, Vulnerability]
 ---
-
-# SQL Injection
 
 ## Attack
 

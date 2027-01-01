@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Web"
 tags: [Web, DevOps, Security, HTTP, Headers, Policy, CSP, Crypto, Privacy, Fingerprint]
 ---
-
-# Web
 
 ## Security Headers
 

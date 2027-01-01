@@ -1,9 +1,7 @@
 ---
-sidebar_position: 6
+title: "Array"
 tags: [Web, JavaScript, ECMAScript, Array]
 ---
-
-# Array
 
 - 与 Object 同源.
 - 关联数组: `arrayName["string"] = value;` 实际为 Array 对象添加属性`{string:value}`.

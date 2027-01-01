@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Internet"
 tags: [Web, Network, Internet]
 ---
-
-# Internet
 
 ## Consist
 

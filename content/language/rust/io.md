@@ -1,9 +1,7 @@
 ---
-sidebar_position: 23
+title: "I/O"
 tags: [Language, Rust, I/O]
 ---
-
-# I/O
 
 ## Path
 

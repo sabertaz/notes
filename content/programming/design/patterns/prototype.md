@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Prototype"
 tags: [Programming, Design, Design Pattern, Creation Pattern]
 ---
-
-# Prototype
 
 可以使用原型模式来减少创建新对象的成本:
 

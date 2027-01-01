@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Combination"
 tags: [Web, TypeScript, Combination, Union, Intersection]
 ---
-
-# Combination
 
 ## Union
 

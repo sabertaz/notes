@@ -1,9 +1,7 @@
 ---
-sidebar_position: 8
+title: "Device I/O"
 tags: [CS, System, OS, Device, I/O, Network]
 ---
-
-# Device I/O
 
 ## 设备管理
 

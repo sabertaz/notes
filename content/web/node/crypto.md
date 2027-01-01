@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Crypto"
 tags: [Web, Node.js, Security, Crypto]
 ---
-
-# Crypto
 
 - Hash algorithm.
 - HMAC algorithm.

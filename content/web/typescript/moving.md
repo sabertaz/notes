@@ -1,9 +1,7 @@
 ---
-sidebar_position: 14
+title: "Moving"
 tags: [Web, TypeScript, Moving, Typeof, Keyof]
 ---
-
-# Moving
 
 ## Typeof
 

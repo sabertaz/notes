@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "SQL"
 tags: [CS, Database, SQL]
 ---
-
-# SQL
 
 :::note
 

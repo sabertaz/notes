@@ -1,9 +1,7 @@
 ---
-sidebar_position: 25
+title: "Shape"
 tags: [Web, CSS, Shape]
 ---
-
-# Shape
 
 [CSS shapes](https://css-tricks.com/the-shapes-of-css):
 

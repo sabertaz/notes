@@ -1,9 +1,7 @@
 ---
-sidebar_position: 52
+title: "LangGraph"
 tags: [AI, Generative AI, LLM, Agent, Toolchain, LangChain, LangGraph]
 ---
-
-# LangGraph
 
 ## Prompt Template
 

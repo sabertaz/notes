@@ -1,9 +1,7 @@
 ---
-sidebar_position: 8
+title: "Composite"
 tags: [Programming, Design, Design Pattern, Structural Pattern]
 ---
-
-# Composite
 
 - 封装: 组合模式将对象组合成树形结构, 以表示 `部分+整体` 的层次结构.
 - 多态: 组合模式通过对象的多态性表现, 使得用户对单个对象和组合对象的使用具有一致性.

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Modern Node.js"
 tags: [Web, Node.js, Deno]
 ---
-
-# Modern Node.js
 
 ## Structure
 

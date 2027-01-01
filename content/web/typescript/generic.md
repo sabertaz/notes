@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Generics"
 tags: [Web, TypeScript, Generic]
 ---
-
-# Generics
 
 ## Function
 

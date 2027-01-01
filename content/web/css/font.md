@@ -1,9 +1,7 @@
 ---
-sidebar_position: 9
+title: "Font"
 tags: [Web, CSS, Typography, Font]
 ---
-
-# Font
 
 ## Family
 

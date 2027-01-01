@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Inline Element"
 tags: [Web, CSS, Layout, Inline]
 ---
-
-# Inline Element
 
 ## Height
 

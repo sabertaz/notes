@@ -32,6 +32,6 @@ User provides:  nginx.conf gzip settings
 
 1. **Identify concept** — commands → the command; config → the tool; errors → the pattern; code → the feature
 2. **Locate target** — `Grep`/`Glob` for the concept in `content/{ai,cs,language,programming,web}/`. Prefer existing section > existing file new subsection > new file (last resort, ask user)
-3. **Insert** — match surrounding language/style density. New files need frontmatter: `tags: [Domain, Topic]` + `sidebar_position`. Available formats: KaTeX, Mermaid, `:::tip`, `./figures/*.webp`
+3. **Insert** — match surrounding language/style density. New files need frontmatter: `title` + `tags: [Domain, Topic]`; add the page to its folder's `meta.json` `pages` when order matters. Available formats: KaTeX, Mermaid, `:::tip`, `./figures/*.webp`
 4. **Deduplicate** — same concept better info → update; different angle → supplement; truly new → add
 5. **Verify** — concept not example ✓ no duplicates ✓ matching style ✓ frontmatter if new file ✓

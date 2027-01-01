@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Middleware"
 tags: [Web, React, Redux, State Management]
 ---
-
-# Middleware
 
 Redux middleware were designed to enable writing side effects logic:
 

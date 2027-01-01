@@ -1,9 +1,7 @@
 ---
-sidebar_position: 25
+title: "Resource"
 tags: [Web, React, Hook, Resource, Storage]
 ---
-
-# Resource
 
 ## Script Loading
 

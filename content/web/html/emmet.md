@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Emmet"
 tags: [Web, HTML, Emmet]
 ---
-
-# Emmet
 
 ## 嵌套
 

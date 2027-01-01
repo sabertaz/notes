@@ -1,9 +1,7 @@
 ---
+title: "Toolchain"
 tags: [Web, Vue, Toolchain, Vite]
-sidebar_position: 18
 ---
-
-# Toolchain
 
 ## Vite
 

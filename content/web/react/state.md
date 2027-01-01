@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "State"
 tags: [Web, React, State]
 ---
-
-# State
 
 ## SetState
 

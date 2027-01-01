@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Function"
 tags: [Web, TypeScript, Function]
 ---
-
-# Function
 
 ## Interface
 

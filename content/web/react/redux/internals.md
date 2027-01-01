@@ -1,9 +1,7 @@
 ---
-sidebar_position: 8
+title: "Internals"
 tags: [Web, React, Redux, State Management, Internals]
 ---
-
-# Internals
 
 ## Constructor
 

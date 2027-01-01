@@ -1,9 +1,7 @@
 ---
-sidebar_position: 24
+title: "Object"
 tags: [Web, CSS, Object]
 ---
-
-# Object
 
 ## Fit
 

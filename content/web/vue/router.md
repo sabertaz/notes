@@ -1,9 +1,7 @@
 ---
+title: "Router"
 tags: [Web, Vue, Router]
-sidebar_position: 16
 ---
-
-# Router
 
 ## Routes
 

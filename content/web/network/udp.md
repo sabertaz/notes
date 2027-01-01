@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "UDP"
 tags: [Web, Network, UDP]
 ---
-
-# UDP
 
 ## Protocol
 

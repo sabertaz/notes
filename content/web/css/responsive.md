@@ -1,9 +1,7 @@
 ---
-sidebar_position: 30
+title: "Responsive Design"
 tags: [Web, CSS, Responsive]
 ---
-
-# Responsive Design
 
 [Responsive web design](https://alistapart.com/article/responsive-web-design):
 

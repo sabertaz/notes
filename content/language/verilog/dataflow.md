@@ -1,9 +1,7 @@
 ---
-sidebar_position: 11
+title: "Dataflow"
 tags: [Language, Verilog, Dataflow]
 ---
-
-# Dataflow
 
 - assign net = net/reg: **左式只能是 net**
 

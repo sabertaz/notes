@@ -83,9 +83,9 @@ yarn-error.log
 .vscode/*
 !.vscode/settings.json
 
-# Docusaurus generated files
-.docusaurus
-.cache-loader
+# React Router / Fumadocs generated files
+.react-router
+.source
 
 # Agent files
 **/.claude/*.local.json

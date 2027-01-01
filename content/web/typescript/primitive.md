@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Primitives"
 tags: [Web, TypeScript, Primitive]
 ---
-
-# Primitives
 
 - `boolean`.
 - `number`.

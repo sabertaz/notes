@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "String"
 tags: [CS, Algorithm, String]
 ---
-
-# String
 
 ## Manipulation
 

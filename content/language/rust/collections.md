@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Collections"
 tags: [Language, Rust, Collection]
 ---
-
-# Collections
 
 ## Vector
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 18
+title: "Pub-Sub"
 tags: [Programming, Design, Design Pattern, Behavioral Pattern]
 ---
-
-# Pub-Sub
 
 - 发布-订阅模式是借助第三方来实现调度, 发布者和订阅者之间互不感知.
 - 观察者模式中主体和观察者是互相感知.

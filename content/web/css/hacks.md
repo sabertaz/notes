@@ -1,9 +1,7 @@
 ---
-sidebar_position: 62
+title: "Hacks"
 tags: [Web, CSS, Internals]
 ---
-
-# Hacks
 
 ## Property
 

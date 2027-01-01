@@ -1,9 +1,7 @@
 ---
+title: "Composition"
 tags: [Web, Vue, Composition]
-sidebar_position: 12
 ---
-
-# Composition
 
 :::tip
 

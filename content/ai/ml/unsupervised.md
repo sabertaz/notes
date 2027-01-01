@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Unsupervised Learning"
 tags: [AI, ML, Unsupervised, Clustering, PCA, GAN, VAE]
 ---
-
-# Unsupervised Learning
 
 ## Clustering
 

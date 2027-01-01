@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Types"
 tags: [Language, Rust, Type]
 ---
-
-# Types
 
 ## String
 

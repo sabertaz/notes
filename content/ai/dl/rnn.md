@@ -1,9 +1,7 @@
 ---
-sidebar_position: 3
+title: "Recurrent Neural Networks"
 tags: [AI, DeepLearning, RNN, LSTM, Sequence]
 ---
-
-# Recurrent Neural Networks
 
 循环神经网络 (RNNs) 是一种具有循环结构的神经网络,
 可以处理序列数据, 例如时间序列数据, 自然语言文本等.

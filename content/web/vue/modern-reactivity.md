@@ -1,9 +1,7 @@
 ---
+title: "Modern Reactivity"
 tags: [Web, Vue, Internals, Reactivity]
-sidebar_position: 29
 ---
-
-# Modern Reactivity
 
 ## System
 

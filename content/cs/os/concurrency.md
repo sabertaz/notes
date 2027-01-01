@@ -1,9 +1,7 @@
 ---
-sidebar_position: 6
+title: "Concurrency"
 tags: [CS, System, OS, Concurrency, Synchronization, Thread, Mutex, Semaphore]
 ---
-
-# Concurrency
 
 ## 同步互斥
 

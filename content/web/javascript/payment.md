@@ -1,9 +1,7 @@
 ---
-sidebar_position: 57
+title: "Payment"
 tags: [Web, JavaScript, ECMAScript, Payment]
 ---
-
-# Payment
 
 [Payment API](https://web.dev/life-of-a-payment-transaction):
 

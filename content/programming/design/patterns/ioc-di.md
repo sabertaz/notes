@@ -1,9 +1,7 @@
 ---
-sidebar_position: 23
+title: "IoC and DI"
 tags: [Programming, Design, Design Pattern, Dependency Pattern]
 ---
-
-# IoC and DI
 
 - IoC (Inversion of Control) 控制反转模式: 将组件间的依赖关系从程序内部提到外部来管理.
 - DI (Dependency Injection) 依赖注入模式: 将组件的依赖通过外部以参数或其他形式注入.

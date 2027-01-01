@@ -1,9 +1,7 @@
 ---
-sidebar_position: 36
+title: "Diff"
 tags: [Web, React, Internals, Reconciler]
 ---
-
-# Diff
 
 Reconciler:
 

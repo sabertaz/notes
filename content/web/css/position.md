@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Position"
 tags: [Web, CSS, Layout, Position, Static, Relative, Absolute, Fixed, Sticky, Anchor]
 ---
-
-# Position
 
 ## Static
 

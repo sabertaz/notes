@@ -1,0 +1,15 @@
+{
+  "title": "Large Language Model",
+  "pages": [
+    "generative-model",
+    "patterns",
+    "pre-training",
+    "fine-tuning",
+    "post-training",
+    "reasoning",
+    "evaluation",
+    "rag",
+    "toolchain",
+    "..."
+  ]
+}

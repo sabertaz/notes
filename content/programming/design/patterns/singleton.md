@@ -1,9 +1,7 @@
 ---
-sidebar_position: 5
+title: "Singleton"
 tags: [Programming, Design, Design Pattern, Creation Pattern]
 ---
-
-# Singleton
 
 :::tip[Singleton Use Case]
 

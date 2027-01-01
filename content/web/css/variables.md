@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Variables"
 tags: [Web, CSS, Variable]
 ---
-
-# Variables
 
 ## Inherited
 

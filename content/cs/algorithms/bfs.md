@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Breadth-First Search"
 tags: [CS, Algorithm, Graph, Search, BFS]
 ---
-
-# Breadth-First Search
 
 ## Color
 

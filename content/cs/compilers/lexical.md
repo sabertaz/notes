@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Lexical Analysis"
 tags: [CS, Compiler, Lexical, Tokenizer, DFA, NFA]
 ---
-
-# Lexical Analysis
 
 :::tip
 

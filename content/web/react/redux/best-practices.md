@@ -1,9 +1,7 @@
 ---
-sidebar_position: 7
+title: "Best Practices"
 tags: [Web, React, Redux, State Management, Best Practice]
 ---
-
-# Best Practices
 
 - 区分 Smart Component (know the state) 和 Dump Component (stateless)
 - Component 里不要出现任何 async calls，交给 action creator 来做

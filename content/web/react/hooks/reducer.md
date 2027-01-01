@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Reducer"
 tags: [Web, React, Hook, Reducer]
 ---
-
-# Reducer
 
 - Use useState whenever manage a JS **primitive** (e.g. string, boolean, integer).
 - Use useReducer whenever manage an **object** or **array**.

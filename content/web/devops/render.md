@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Rendering Patterns"
 tags: [Web, DevOps, Rendering, CSR, SSR, SSG, ISR, Infrastructure]
 ---
-
-# Rendering Patterns
 
 - CSR (Client Side Rendering): SPA.
 - SSR (Server Side Rendering): SPA with SEO.

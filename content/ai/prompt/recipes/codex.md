@@ -1,4 +1,6 @@
-# Codex
+---
+title: "Codex"
+---
 
 ## Instructions
 

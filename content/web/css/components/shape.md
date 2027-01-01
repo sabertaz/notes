@@ -1,9 +1,7 @@
 ---
-sidebar_position: 42
+title: "Shape"
 tags: [Web, CSS, Component, Shape]
 ---
-
-# Shape
 
 ## Pseudo Element
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Search"
 tags: [Programming, OS, Linux, Search]
 ---
-
-# Search
 
 ## Locate
 

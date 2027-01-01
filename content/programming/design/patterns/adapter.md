@@ -1,9 +1,7 @@
 ---
-sidebar_position: 6
+title: "Adapter"
 tags: [Programming, Design, Design Pattern, Structural Pattern]
 ---
-
-# Adapter
 
 适配器通过内部使用新接口规定的属性/方法, 创建一个外观与旧接口一致的方法
 (兼容旧代码):

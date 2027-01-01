@@ -1,8 +1,7 @@
 ---
+title: "Code Review"
 tags: [Programming, DevOps, Design Pattern, Code Review]
 ---
-
-# Code Review
 
 - 逻辑正确.
 - 简单易懂.

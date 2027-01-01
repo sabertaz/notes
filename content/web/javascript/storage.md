@@ -1,9 +1,7 @@
 ---
-sidebar_position: 56
+title: "Storage"
 tags: [Web, JavaScript, ECMAScript, Storage]
 ---
-
-# Storage
 
 - Cookie for session state.
 - DOM storage for Web Component state.

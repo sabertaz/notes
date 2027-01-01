@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Form"
 tags: [Web, HTML, Form]
 ---
-
-# Form
 
 [Form](https://adamsilver.io/articles/form-design-from-zero-to-hero-all-in-one-blog-post):
 

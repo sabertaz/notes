@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Linters"
 tags: [Web, DevOps, Linter, ESLint, Commit]
 ---
-
-# Linters
 
 ## ESLint
 

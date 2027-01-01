@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "Wireless Network"
 tags: [Web, Network, Wireless]
 ---
-
-# Wireless Network
 
 影响数据传输速度因素:
 

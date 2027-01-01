@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Tree"
 tags: [CS, Algorithm, Tree]
 ---
-
-# Tree
 
 ## BST
 

@@ -1,9 +1,7 @@
 ---
+title: "Vuex"
 tags: [Web, Vue, Vuex]
-sidebar_position: 17
 ---
-
-# Vuex
 
 ## Types
 

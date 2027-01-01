@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Operators"
 tags: [Web, JavaScript, ECMAScript, Operator]
 ---
-
-# Operators
 
 ## Loose Comparison
 

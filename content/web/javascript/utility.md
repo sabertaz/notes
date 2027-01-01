@@ -1,9 +1,7 @@
 ---
-sidebar_position: 27
+title: "Utility"
 tags: [Web, JavaScript, ECMAScript, Timer, Math, Atomic, Signal, Stream, i18n]
 ---
-
-# Utility
 
 ## Strict Mode
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 34
+title: "Render"
 tags: [Web, React, Internals, Reconciler]
 ---
-
-# Render
 
 Reconciler construct Fiber tree:
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 50
+title: "Best Practices"
 tags: [Web, React, Hook, Best Practice]
 ---
-
-# Best Practices
 
 如果将一个函数任意地将其放在 useEffect Deps List 中
 可能会导致重复无意义的 useEffect 执行

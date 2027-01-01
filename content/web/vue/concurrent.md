@@ -1,9 +1,7 @@
 ---
+title: "Concurrent"
 tags: [Web, Vue, Concurrent, Asynchronous, Suspense]
-sidebar_position: 14
 ---
-
-# Concurrent
 
 ## Async Component
 

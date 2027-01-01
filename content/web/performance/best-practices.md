@@ -1,9 +1,7 @@
 ---
-sidebar_position: 50
+title: "Best Practices"
 tags: [Web, Performance, Best Practice]
 ---
-
-# Best Practices
 
 - Code optimization:
   - Fast CSS styles: `CSS Performance`.

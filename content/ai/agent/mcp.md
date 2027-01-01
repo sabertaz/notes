@@ -1,9 +1,7 @@
 ---
-sidebar_position: 4
+title: "Model Context Protocol"
 tags: [AI, Generative AI, LLM, Agent, MCP, Best Practice]
 ---
-
-# Model Context Protocol
 
 [![Model Context Protocol](./figures/model-context-protocol.png)](https://www.kaggle.com/whitepaper-agent-tools-and-interoperability-with-mcp)
 

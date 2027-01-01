@@ -1,9 +1,7 @@
 ---
-sidebar_position: 10
+title: "Module"
 tags: [AI, Language, Python, Module]
 ---
-
-# Module
 
 ```python
 import module_name

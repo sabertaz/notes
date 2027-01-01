@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Temporal-Difference"
 tags: [AI, ML, RL, TD, Sarsa, Q-Learning]
 ---
-
-# Temporal-Difference
 
 ## State Value
 

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 26
+title: "Mask"
 tags: [Web, CSS, Shape, Mask]
 ---
-
-# Mask
 
 [`mask`](https://developer.mozilla.org/docs/Web/CSS/mask):
 

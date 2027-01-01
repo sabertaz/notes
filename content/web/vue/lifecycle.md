@@ -1,9 +1,7 @@
 ---
+title: "Lifecycle"
 tags: [Web, Vue, Internals, Lifecycle]
-sidebar_position: 23
 ---
-
-# Lifecycle
 
 ![Lifecycle](./figures/lifecycle.png 'Lifecycle')
 

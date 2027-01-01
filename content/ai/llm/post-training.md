@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Post-Training"
 tags: [AI, Generative AI, LLM, Post-Training, RL]
 ---
-
-# Post-Training
 
 ## Proximal Policy Optimization
 

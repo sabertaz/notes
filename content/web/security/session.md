@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "Session"
 tags: [Web, Security, Session, Vulnerability]
 ---
-
-# Session
 
 ## Hijacking
 

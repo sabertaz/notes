@@ -1,9 +1,7 @@
 ---
-sidebar_position: 19
+title: "Styled Components"
 tags: [Web, React, Style, CSS, Styled Components, Internals]
 ---
-
-# Styled Components
 
 ## Shared
 

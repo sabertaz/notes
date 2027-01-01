@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Generative Model"
 tags: [AI, Generative AI, LLM]
 ---
-
-# Generative Model
 
 Pre-trained models + fine-tuning (downstream tasks):
 

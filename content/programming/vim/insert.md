@@ -1,9 +1,7 @@
 ---
-sidebar_position: 2
+title: "Insert"
 tags: [Programming, Vim]
 ---
-
-# Insert
 
 ## 模式转换
 

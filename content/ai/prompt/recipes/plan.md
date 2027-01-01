@@ -1,4 +1,6 @@
-# Plan Mode
+---
+title: "Plan Mode"
+---
 
 Plan mode is active.
 The user indicated that they do not want you to execute yet:

@@ -1,9 +1,7 @@
 ---
-sidebar_position: 24
+title: "Proxy and Reflect"
 tags: [Web, JavaScript, ECMAScript, Proxy, Reflect]
 ---
-
-# Proxy and Reflect
 
 Modify default object behavior with `Proxy` and `Reflect`:
 

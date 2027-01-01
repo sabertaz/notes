@@ -1,9 +1,7 @@
 ---
-sidebar_position: 14
+title: "Ethernet"
 tags: [Web, Network, Ethernet]
 ---
-
-# Ethernet
 
 ## Media Access Control
 

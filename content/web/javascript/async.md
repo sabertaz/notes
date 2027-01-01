@@ -1,9 +1,7 @@
 ---
-sidebar_position: 21
+title: "Async and Await"
 tags: [Web, JavaScript, ECMAScript, Asynchronous, Await]
 ---
-
-# Async and Await
 
 ## Features
 

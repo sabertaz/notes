@@ -1,9 +1,7 @@
 ---
-sidebar_position: 13
+title: "Depth-First Search"
 tags: [CS, Algorithm, Graph, Search, DFS]
 ---
-
-# Depth-First Search
 
 Using recursion/stack.
 

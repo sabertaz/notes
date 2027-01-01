@@ -1,9 +1,7 @@
 ---
-sidebar_position: 25
+title: "Error and Exception"
 tags: [Web, JavaScript, ECMAScript, Error, Exception]
 ---
-
-# Error and Exception
 
 ## Error
 

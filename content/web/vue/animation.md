@@ -1,9 +1,7 @@
 ---
+title: "Animation"
 tags: [Web, Vue, Animation, Transition, Internals]
-sidebar_position: 13
 ---
-
-# Animation
 
 - `v-enter-from`.
 - `v-enter-to`: CSS defaults.

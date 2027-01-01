@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "State Machine"
 tags: [Language, Verilog, State]
 ---
-
-# State Machine
 
 ## Finite
 

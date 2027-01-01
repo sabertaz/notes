@@ -1,9 +1,7 @@
 ---
-sidebar_position: 15
+title: "Physical Layer"
 tags: [Web, Network, Physical]
 ---
-
-# Physical Layer
 
 ## Twisted Pair
 

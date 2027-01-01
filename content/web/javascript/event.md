@@ -1,9 +1,7 @@
 ---
-sidebar_position: 34
+title: "Event"
 tags: [Web, JavaScript, ECMAScript, DOM, Event]
 ---
-
-# Event
 
 - `event.preventDefault()`.
 - `event.stopPropagation()`.

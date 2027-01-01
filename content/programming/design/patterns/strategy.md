@@ -1,9 +1,7 @@
 ---
-sidebar_position: 20
+title: "Strategy"
 tags: [Programming, Design, Design Pattern, Behavioral Pattern]
 ---
-
-# Strategy
 
 - 改变对象的内核/算法, 一个 Strategy 对象封装一个算法, 相互可以替换.
 - 利用组合 + 委托 + 多态, 避免复杂的分支语句.

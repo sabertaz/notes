@@ -1,9 +1,7 @@
 ---
-sidebar_position: 1
+title: "Multilayer Perceptron"
 tags: [AI, DeepLearning, NeuralNetwork, Backpropagation]
 ---
-
-# Multilayer Perceptron
 
 ![Multilayer Perceptron](./figures/multilayer-perceptron.avif 'Multilayer Perceptron')
 

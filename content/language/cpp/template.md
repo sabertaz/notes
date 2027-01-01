@@ -1,9 +1,7 @@
 ---
-sidebar_position: 12
+title: "Template"
 tags: [Language, C++, Template]
 ---
-
-# Template
 
 - 函数标签相同的覆盖函数
 - 通过函数模板自动生成可匹配参数的实例函数

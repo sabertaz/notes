@@ -1,9 +1,7 @@
 ---
-sidebar_position: 54
+title: "Canvas"
 tags: [Web, JavaScript, ECMAScript, Canvas]
 ---
-
-# Canvas
 
 - Path2D 对象.
 - 绘制路径: `beginPath()` -> `draw()` -> `closePath()`.
