@@ -188,8 +188,8 @@ tags: [AI, Generative AI, LLM, Agent, Toolchain, Library]
   HTML-based video compositions.
 - [`Remotion`](https://github.com/remotion-dev/skills):
   Create videos programmatically in React.
-- [Banana](https://github.com/Anionex/banana-slides):
-  AI-native PowerPoint generator based on `nano-banana-pro`.
+- [PPT Master](https://github.com/hugohe3/ppt-master):
+  Turn documents or topics into native PowerPoint decks.
 - [`Kami`](https://github.com/tw93/Kami):
   Paper-style slides.
 - [`Xiaohei`](https://github.com/helloianneo/ian-xiaohei-illustrations):
