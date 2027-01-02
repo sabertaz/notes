@@ -14,6 +14,8 @@ tags: [AI, Generative AI, LLM, Toolchain, Library]
 
 ## Text-to-Speech
 
+- [`VoiceStudio`](https://github.com/debpalash/VoiceStudio):
+  Voice cloning, dubbing, dictation, and transcription.
 - [`MiniMax`](https://www.minimax.io/audio/text-to-speech):
   `MiniMax` voice agent.
 - [`ChatTTS`](https://github.com/2noise/ChatTTS):
