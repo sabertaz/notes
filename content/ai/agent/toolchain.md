@@ -216,6 +216,11 @@ tags: [AI, Generative AI, LLM, Agent, Toolchain, Library]
 - [`ZRead`](https://zread.ai):
   AI-powered GitHub repository reader.
 
+## Reverse
+
+- [`REA`](https://github.com/morluto/rea):
+  Reverse engineer software from app behavior down to native binaries.
+
 ## Notes
 
 - [`NotebookLM`](https://github.com/PleasePrompto/notebooklm-skill).
