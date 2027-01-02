@@ -1,7 +1,9 @@
+import { buttonVariants } from 'fumadocs-ui/components/ui/button'
 import { HomeLayout } from 'fumadocs-ui/layouts/home'
 import { Link } from 'react-router'
 import { SiteFooter } from '@/components/site-footer'
 import { baseOptions } from '@/lib/layout.shared'
+import { cn } from '@/lib/utils'
 
 export default function NotFound() {
   return (
@@ -12,7 +14,10 @@ export default function NotFound() {
           This page could not be found.
         </p>
         <Link
-          className="text-sm bg-fd-primary text-fd-primary-foreground rounded-full font-medium px-4 py-2.5"
+          className={cn(
+            buttonVariants({ variant: 'primary' }),
+            'rounded-full px-4 py-2.5',
+          )}
           to="/intro"
         >
           Back to Notes
