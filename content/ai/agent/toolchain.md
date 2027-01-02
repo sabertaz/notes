@@ -176,16 +176,16 @@ tags: [AI, Generative AI, LLM, Agent, Toolchain, Library]
 
 - [UI/UX](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill):
   Professional UI/UX design intelligence.
+- [`DESIGN.md`](https://github.com/VoltAgent/awesome-design-md):
+  Ready-to-use design systems from popular brands.
 - [Design](https://github.com/nexu-io/open-design):
-  Local-first, open-source Claude Design alternative.
+  Local-first Claude Design alternative.
 - [Figma](https://github.com/figma/mcp-server-guide):
   Figma integration.
 - [Stitch](https://github.com/google-labs-code/stitch-skills):
   UI design toolkit.
-- [`DESIGN.md`](https://github.com/VoltAgent/awesome-design-md):
-  Ready-to-use design systems from popular brands.
 - [`HyperFrames`](https://github.com/heygen-com/hyperframes):
-  HTML-based video compositions.
+  Write HTML, render MP4.
 - [`Remotion`](https://github.com/remotion-dev/skills):
   Create videos programmatically in React.
 - [PPT Master](https://github.com/hugohe3/ppt-master):
