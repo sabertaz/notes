@@ -130,10 +130,6 @@ tags: [AI, Generative AI, LLM, Agent, Toolchain, Library]
 - [`Kanban`](http://github.com/BloopAI/vibe-kanban):
   Run coding agents in parallel without conflicts, and perform code review.
 
-## DevOps
-
-- [Cloudflare](https://github.com/cloudflare/skills).
-
 ## Frontend
 
 - [React](https://github.com/vercel-labs/agent-skills):
@@ -220,6 +216,15 @@ tags: [AI, Generative AI, LLM, Agent, Toolchain, Library]
 
 - [`REA`](https://github.com/morluto/rea):
   Reverse engineer software from app behavior down to native binaries.
+
+## DevOps
+
+- [Cloudflare](https://github.com/cloudflare/skills).
+
+## Usage
+
+- [Tokscale](https://github.com/junhoyeo/tokscale):
+  Track token usage and estimated costs with visualization dashboard.
 
 ## Notes
 
