@@ -1,0 +1,3 @@
+# Library (/web/library)
+
+<LibraryGallery />

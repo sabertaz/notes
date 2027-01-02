@@ -1,0 +1,1 @@
+function e(n,r=!1){for(let i in n){if(n[i]===void 0&&delete n[i],!r)continue;let a=n[i];if(t(a))e(a,r);else if(Array.isArray(a))for(let n of a)t(n)&&e(n,r)}return n}function t(e){if(typeof e!=`object`||!e)return!1;let t=Object.getPrototypeOf(e);return t===null||t===Object.prototype||Object.getPrototypeOf(t)===null}export{e as t};

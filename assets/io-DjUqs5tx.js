@@ -1,0 +1,20 @@
+import{t as e}from"./jsx-runtime-Cc41bMZE.js";import{t}from"./server.browser-1vc4CRSt.js";var n=e(),r={title:`I/O`,tags:[`Language`,`Java`,`I/O`]};function i(e){return t()?'## Scanner [#scanner]\n\n监视器, 功能最强大的输入类, new Scanner(System.in)\n\n## Format [#format]\n\n`System.out.printf()`: 静态创建格式化字符串\n\n## File [#file]\n\n### Read [#read]\n\n用 `File` 对象构造一个 `Scanner` 对象: `new Scanner(Paths.get("FileName"))`(反斜杠需双写)\n\n### Write [#write]\n\n用文件名构造一个 `PrintWriter` 对象:\n`new PrintWriter("FileName")`, 之后调用`System.PrintWriter.print`方法.\n\n## Input [#input]\n\n- `InputStream` 类: `read` (字节)\n- `Reader` 类: `read` (char)\n\n## Output [#output]\n\n- `OutputStream` 类: `write`、`flush`、`close`\n- `Writer` 类: `write`(char, String)、`flush`、`close`\n':null}var a=e=>[{content:`Scanner`,id:`scanner`},{content:`监视器, 功能最强大的输入类, new Scanner(System.in)`},{content:`Format`,id:`format`},{content:"`System.out.printf()`: 静态创建格式化字符串"},{content:`File`,id:`file`},{content:`Read`,id:`read`},{content:'用 `File` 对象构造一个 `Scanner` 对象: `new Scanner(Paths.get("FileName"))`(反斜杠需双写)'},{content:`Write`,id:`write`},{content:'用文件名构造一个 `PrintWriter` 对象:\n`new PrintWriter("FileName")`, 之后调用`System.PrintWriter.print`方法.'},{content:`Input`,id:`input`},{content:"`InputStream` 类: `read` (字节)"},{content:"`Reader` 类: `read` (char)"},{content:`Output`,id:`output`},{content:"`OutputStream` 类: `write`、`flush`、`close`"},{content:"`Writer` 类: `write`(char, String)、`flush`、`close`"}],o=e=>[{depth:2,url:`#scanner`,title:n.jsx(n.Fragment,{children:`Scanner`})},{depth:2,url:`#format`,title:n.jsx(n.Fragment,{children:`Format`})},{depth:2,url:`#file`,title:n.jsx(n.Fragment,{children:`File`})},{depth:3,url:`#read`,title:n.jsx(n.Fragment,{children:`Read`})},{depth:3,url:`#write`,title:n.jsx(n.Fragment,{children:`Write`})},{depth:2,url:`#input`,title:n.jsx(n.Fragment,{children:`Input`})},{depth:2,url:`#output`,title:n.jsx(n.Fragment,{children:`Output`})}];function s(e){let t={code:`code`,h2:`h2`,h3:`h3`,li:`li`,p:`p`,ul:`ul`,...e.components};return n.jsxs(n.Fragment,{children:[n.jsx(t.h2,{id:`scanner`,children:`Scanner`}),`
+`,n.jsx(t.p,{children:`监视器, 功能最强大的输入类, new Scanner(System.in)`}),`
+`,n.jsx(t.h2,{id:`format`,children:`Format`}),`
+`,n.jsxs(t.p,{children:[n.jsx(t.code,{children:`System.out.printf()`}),`: 静态创建格式化字符串`]}),`
+`,n.jsx(t.h2,{id:`file`,children:`File`}),`
+`,n.jsx(t.h3,{id:`read`,children:`Read`}),`
+`,n.jsxs(t.p,{children:[`用 `,n.jsx(t.code,{children:`File`}),` 对象构造一个 `,n.jsx(t.code,{children:`Scanner`}),` 对象: `,n.jsx(t.code,{children:`new Scanner(Paths.get("FileName"))`}),`(反斜杠需双写)`]}),`
+`,n.jsx(t.h3,{id:`write`,children:`Write`}),`
+`,n.jsxs(t.p,{children:[`用文件名构造一个 `,n.jsx(t.code,{children:`PrintWriter`}),` 对象:
+`,n.jsx(t.code,{children:`new PrintWriter("FileName")`}),`, 之后调用`,n.jsx(t.code,{children:`System.PrintWriter.print`}),`方法.`]}),`
+`,n.jsx(t.h2,{id:`input`,children:`Input`}),`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`InputStream`}),` 类: `,n.jsx(t.code,{children:`read`}),` (字节)`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`Reader`}),` 类: `,n.jsx(t.code,{children:`read`}),` (char)`]}),`
+`]}),`
+`,n.jsx(t.h2,{id:`output`,children:`Output`}),`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`OutputStream`}),` 类: `,n.jsx(t.code,{children:`write`}),`、`,n.jsx(t.code,{children:`flush`}),`、`,n.jsx(t.code,{children:`close`})]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`Writer`}),` 类: `,n.jsx(t.code,{children:`write`}),`(char, String)、`,n.jsx(t.code,{children:`flush`}),`、`,n.jsx(t.code,{children:`close`})]}),`
+`]})]})}function c(e={}){let{wrapper:t}=e.components||{};return t?n.jsx(t,{...e,children:n.jsx(s,{...e})}):s(e)}var l=new Date(1798796683e3);export{i as _markdown,c as default,r as frontmatter,l as lastModified,a as structuredData,o as toc};

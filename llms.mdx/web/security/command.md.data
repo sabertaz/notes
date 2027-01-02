@@ -1,0 +1,1 @@
+[{"_1":2},"routes/llms.mdx",{"_3":4},"data","# Command Injection (/web/security/command)\n\n## Attack [#attack]\n\n```json\n{\n  \"query\": \"?domain=google.com%3BEcho%20%22Hacked%22\"\n}\n```\n\n## Protection [#protection]\n\n- Escape control characters: `<`/`>`/`?`/`=`/`&&`.\n- Disable code execution during deserialization.\n- 尽量不使用系统执行命令.\n- 保证动态函数为受信任函数, 防止被攻击者替换."]

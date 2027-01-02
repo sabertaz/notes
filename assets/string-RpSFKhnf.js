@@ -1,0 +1,25 @@
+import{t as e}from"./jsx-runtime-Cc41bMZE.js";import{t}from"./server.browser-1vc4CRSt.js";var n=e(),r={title:`String`,tags:[`Language`,`Java`,`String`]};function i(e){return t()?"## Equals [#equals]\n\n- 内容相等: `stringOne.equals(stringTwo)` 方法返回值 `true`/`false`.\n- 不区分大小写 `equalsIgnoreCase`.\n\n## Substring [#substring]\n\n`stringTest.substring(a, b)` 方法返回长度为 `b-a` 的子串,\na (包括)、b (不包括) 为起止位置.\n\n## APIs [#apis]\n\n- `contains()`/`indexOf()`/`lastIndexOf()`/`startsWith()`/`endsWith()`.\n- `trim()`/`strip()`/`stripLeading()`/`stripTrailing()`.\n- `isEmpty()`/`isBlank()`.\n- `replace()`/`replaceAll()`.\n- `split()`/`join()`.\n- `s.formatted()`/`String.format()`.\n- `String.valueOf()`/`Integer.parseInt()`/`Boolean.parseBoolean()`.\n\n:::tip[Unicode]\n\nJava 的 `String` 和 `char` 在内存中总是以 Unicode 编码表示.\n\n:::\n\n## Builder [#builder]\n\nStringBuilder 类:\n\n- StringBuilder 是可变对象, 用来高效拼接字符串.\n- StringBuilder 可以支持链式操作, 实现链式操作的关键是返回实例本身.\n":null}var a=e=>[{content:`Equals`,id:`equals`},{content:"内容相等: `stringOne.equals(stringTwo)` 方法返回值 `true`/`false`."},{content:"不区分大小写 `equalsIgnoreCase`."},{content:`Substring`,id:`substring`},{content:"`stringTest.substring(a, b)` 方法返回长度为 `b-a` 的子串,\na (包括)、b (不包括) 为起止位置."},{content:`APIs`,id:`apis`},{content:"`contains()`/`indexOf()`/`lastIndexOf()`/`startsWith()`/`endsWith()`."},{content:"`trim()`/`strip()`/`stripLeading()`/`stripTrailing()`."},{content:"`isEmpty()`/`isBlank()`."},{content:"`replace()`/`replaceAll()`."},{content:"`split()`/`join()`."},{content:"`s.formatted()`/`String.format()`."},{content:"`String.valueOf()`/`Integer.parseInt()`/`Boolean.parseBoolean()`."},{content:"Java 的 `String` 和 `char` 在内存中总是以 Unicode 编码表示."},{content:`Builder`,id:`builder`},{content:`StringBuilder 类:`},{content:`StringBuilder 是可变对象, 用来高效拼接字符串.`},{content:`StringBuilder 可以支持链式操作, 实现链式操作的关键是返回实例本身.`}],o=e=>[{depth:2,url:`#equals`,title:n.jsx(n.Fragment,{children:`Equals`})},{depth:2,url:`#substring`,title:n.jsx(n.Fragment,{children:`Substring`})},{depth:2,url:`#apis`,title:n.jsx(n.Fragment,{children:`APIs`})},{depth:2,url:`#builder`,title:n.jsx(n.Fragment,{children:`Builder`})}];function s(e){let t={code:`code`,h2:`h2`,li:`li`,p:`p`,ul:`ul`,...e.components},{CalloutContainer:r,CalloutDescription:i,CalloutTitle:a}=t;return r||l(`CalloutContainer`,!0),i||l(`CalloutDescription`,!0),a||l(`CalloutTitle`,!0),n.jsxs(n.Fragment,{children:[n.jsx(t.h2,{id:`equals`,children:`Equals`}),`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[`内容相等: `,n.jsx(t.code,{children:`stringOne.equals(stringTwo)`}),` 方法返回值 `,n.jsx(t.code,{children:`true`}),`/`,n.jsx(t.code,{children:`false`}),`.`]}),`
+`,n.jsxs(t.li,{children:[`不区分大小写 `,n.jsx(t.code,{children:`equalsIgnoreCase`}),`.`]}),`
+`]}),`
+`,n.jsx(t.h2,{id:`substring`,children:`Substring`}),`
+`,n.jsxs(t.p,{children:[n.jsx(t.code,{children:`stringTest.substring(a, b)`}),` 方法返回长度为 `,n.jsx(t.code,{children:`b-a`}),` 的子串,
+a (包括)、b (不包括) 为起止位置.`]}),`
+`,n.jsx(t.h2,{id:`apis`,children:`APIs`}),`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`contains()`}),`/`,n.jsx(t.code,{children:`indexOf()`}),`/`,n.jsx(t.code,{children:`lastIndexOf()`}),`/`,n.jsx(t.code,{children:`startsWith()`}),`/`,n.jsx(t.code,{children:`endsWith()`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`trim()`}),`/`,n.jsx(t.code,{children:`strip()`}),`/`,n.jsx(t.code,{children:`stripLeading()`}),`/`,n.jsx(t.code,{children:`stripTrailing()`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`isEmpty()`}),`/`,n.jsx(t.code,{children:`isBlank()`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`replace()`}),`/`,n.jsx(t.code,{children:`replaceAll()`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`split()`}),`/`,n.jsx(t.code,{children:`join()`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`s.formatted()`}),`/`,n.jsx(t.code,{children:`String.format()`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`String.valueOf()`}),`/`,n.jsx(t.code,{children:`Integer.parseInt()`}),`/`,n.jsx(t.code,{children:`Boolean.parseBoolean()`}),`.`]}),`
+`]}),`
+`,n.jsxs(r,{type:`info`,children:[n.jsx(a,{children:`Unicode`}),n.jsx(i,{children:n.jsxs(t.p,{children:[`Java 的 `,n.jsx(t.code,{children:`String`}),` 和 `,n.jsx(t.code,{children:`char`}),` 在内存中总是以 Unicode 编码表示.`]})})]}),`
+`,n.jsx(t.h2,{id:`builder`,children:`Builder`}),`
+`,n.jsx(t.p,{children:`StringBuilder 类:`}),`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsx(t.li,{children:`StringBuilder 是可变对象, 用来高效拼接字符串.`}),`
+`,n.jsx(t.li,{children:`StringBuilder 可以支持链式操作, 实现链式操作的关键是返回实例本身.`}),`
+`]})]})}function c(e={}){let{wrapper:t}=e.components||{};return t?n.jsx(t,{...e,children:n.jsx(s,{...e})}):s(e)}function l(e,t){throw Error(`Expected `+(t?`component`:`object`)+" `"+e+"` to be defined: you likely forgot to import, pass, or provide it.")}var u=new Date(1798796683e3);export{i as _markdown,c as default,r as frontmatter,u as lastModified,a as structuredData,o as toc};

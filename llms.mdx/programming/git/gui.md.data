@@ -1,0 +1,1 @@
+[{"_1":2},"routes/llms.mdx",{"_3":4},"data","# GUI (/programming/git/gui)\n\n## LazyGit [#lazygit]\n\n[lazygit](https://github.com/jesseduffield/lazygit):\n\n```bash\nbrew install lazygit\nscoop bucket add extras\nscoop install lazygit\nwinget install JesseDuffield.lazygit\n```"]

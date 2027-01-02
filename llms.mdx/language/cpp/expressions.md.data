@@ -1,0 +1,1 @@
+[{"_1":2},"routes/llms.mdx",{"_3":4},"data","# Expressions (/language/cpp/expressions)\n\n左值表达式一定可作(右)值表达式, (右)值表达式不可作左值表达式:\n\n- 左值表达式 : 变量, 赋值表达式, 前缀自操作表达式, 返回值为引用类型的函数调用\n\n```cpp\nbar;\ny = 6;\ni -= 10;\n++i;\n\nint &f(void);\nf() = j;\n```\n\n- (右)值表达式: 常量, 强制类型转换表达式, 后缀自操作表达式, 算数表达式\n\n```cpp\n20;\n(type)x;\ni++;\ny + 2;\n```"]

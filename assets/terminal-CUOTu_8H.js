@@ -1,0 +1,98 @@
+import{t as e}from"./jsx-runtime-Cc41bMZE.js";import{t}from"./server.browser-1vc4CRSt.js";var n=e(),r={title:`Terminal`,tags:[`Programming`,`OS`,`Linux`,`Terminal`,`Tmux`]};function i(e){return t()?'- 电传打字机 (Teletypewriter, `TTY`) 是物理设备,\n  最初是为电报设计, 后来被连接到计算机上, 发送输入和获取输出.\n- 电传打字机 (`TTY`) 现在被运行在内核中的模块所模拟,\n  被称为终端模拟器 (Terminal Emulator).\n- 伪终端 (Pseudo Terminal, `PTY`) 是运行在用户区的终端模拟程序.\n- Shell 由 Terminal fork 出来, 是 Terminal 的子进程.\n  Terminal 处理键盘事件, 负责字符的显示.\n  Shell 负责解释执行用户输入的字符, 返回操作系统底层响应.\n- 可以使用 `stty` 命令对 TTY 设备进行配置.\n- 远程终端 `ssh` 也是一种伪终端 `PTY`:\n  - Local: `PTY` Master is Terminal, `PTY` Slave is `bash` and `ssh client`.\n  - Remote: `PT`Y Master is `ssh server`, `PTY` Slave is `bash`.\n\n## TTY [#tty]\n\n`Ctrl`+`Alt`+`F1` ~ `F6`: 在 `TTY1` ~ `TTY6` 间切换.\n\n## Ghostty [#ghostty]\n\n### Configuration [#configuration]\n\nConfig fonts and shaders [`~/.config/ghostty/config`](https://github.com/sabertaz/dotfiles/blob/main/dot_config/ghostty/config).\n\n### Hotkeys [#hotkeys]\n\n- `Ctrl`+`Shift`+`p`: command palette.\n- `Ctrl`+`Shift`+`,`: reload config.\n\n### Shell Integration [#shell-integration]\n\nSource Ghostty shell integration [manually](https://github.com/sabertaz/dotfiles/blob/main/dot_zshrc)\nfor tmux.\n\n## Tmux [#tmux]\n\n```bash\ntmux ls\ntmux new -s sessionID\ntmux a -t sessionID\ntmux show -g >> current.tmux.conf # export configuration\n```\n\n### Setup [#setup]\n\n- Set up tmux [`~/.config/tmux/tmux.conf`](https://github.com/sabertaz/dotfiles/blob/main/dot_config/tmux/tmux.conf).\n- Set up `Matugen` config [`~/.config/matugen/config.toml`](https://github.com/sabertaz/dotfiles/blob/main/dot_config/matugen/config.toml)\n  and template [`~/.config/matugen/templates/tmux.conf`](https://github.com/sabertaz/dotfiles/blob/main/dot_config/matugen/templates/tmux.conf).\n\n### Session [#session]\n\n- `?`: list key bindings\n- `:new`: 创建新的 Session，其中 : 是进入 Tmux 命令行的快捷键\n- `s`: list sessions\n- `$`: rename the current session\n- `d`: detach from the current session\n- Auto attach tmux session for terminal [`~/.local/bin/ghostty-tmux.sh`](https://github.com/sabertaz/dotfiles/blob/main/dot_local/bin/executable_ghostty-tmux.sh).\n\n### Window [#window]\n\n- `c`: create a new window\n- `,`: rename the current window\n- `w`: list windows\n- `%`: split horizontally\n- `"`: split vertically\n- `n`: change to the next window\n- `p`: change to the previous window\n- `0` ~ `9`: select windows `0` through `9`\n\n### Pane [#pane]\n\n- `%`: create a horizontal pane\n- `"`: create a vertical pane\n- `<space>`: 切换 pane 布局\n- `h`: move to left pane\n- `j`: move to below pane\n- `l`: move to right pane\n- `k`: move to above pane\n- `q`: show pane numbers\n- `o`: toggle between panes\n- `}`: swap with next pane\n- `{`: swap with previous pane\n- `!`: break the pane out of the window\n- `x`: kill current pane\n- `t`: 显示一个时钟\n\n### Scroll [#scroll]\n\n- `C-a`+`[` to into scroll mode, `q` to quit scroll mode\n- Copy mode can scroll too\n- `set -g mouse on` for enabling mouse scrolling\n\n:::tip[Mouse]\n\n使用 Shift 键:\n\n现代终端支持在按下 Shift 键的同时进行鼠标操作,\n以绕过 tmux (TUI 程序) 的鼠标拦截.\n\n:::\n\n## `Zellij` [#zellij]\n\n```kdl\ndefault_mode "locked"\ndefault_shell "C:\\\\Program Files\\\\Git\\\\bin\\\\bash.exe"\npane_frames false\nshow_startup_tips false\ntheme "catppuccin-latte"\ntheme_dark "catppuccin-mocha"\n```\n\n:::tip[Git Bash Flicker]\n\nDisable visual bell:\n\n```bash\nbind \'set bell-style none\'\n```\n\n:::\n':null}var a=e=>[{content:"电传打字机 (Teletypewriter, `TTY`) 是物理设备,\n最初是为电报设计, 后来被连接到计算机上, 发送输入和获取输出."},{content:"电传打字机 (`TTY`) 现在被运行在内核中的模块所模拟,\n被称为终端模拟器 (Terminal Emulator)."},{content:"伪终端 (Pseudo Terminal, `PTY`) 是运行在用户区的终端模拟程序."},{content:`Shell 由 Terminal fork 出来, 是 Terminal 的子进程.
+Terminal 处理键盘事件, 负责字符的显示.
+Shell 负责解释执行用户输入的字符, 返回操作系统底层响应.`},{content:"可以使用 `stty` 命令对 TTY 设备进行配置."},{content:"远程终端 `ssh` 也是一种伪终端 `PTY`:"},{content:"Local: `PTY` Master is Terminal, `PTY` Slave is `bash` and `ssh client`."},{content:"Remote: `PT`Y Master is `ssh server`, `PTY` Slave is `bash`."},{content:`TTY`,id:`tty`},{content:"`Ctrl`+`Alt`+`F1` ~ `F6`: 在 `TTY1` ~ `TTY6` 间切换."},{content:`Ghostty`,id:`ghostty`},{content:`Configuration`,id:`configuration`},{content:"Config fonts and shaders `~/.config/ghostty/config`."},{content:`Hotkeys`,id:`hotkeys`},{content:"`Ctrl`+`Shift`+`p`: command palette."},{content:"`Ctrl`+`Shift`+`,`: reload config."},{content:`Shell Integration`,id:`shell-integration`},{content:`Source Ghostty shell integration manually
+for tmux.`},{content:`Tmux`,id:`tmux`},{content:`Setup`,id:`setup`},{content:"Set up tmux `~/.config/tmux/tmux.conf`."},{content:"Set up `Matugen` config `~/.config/matugen/config.toml`\nand template `~/.config/matugen/templates/tmux.conf`."},{content:`Session`,id:`session`},{content:"`?`: list key bindings"},{content:"`:new`: 创建新的 Session，其中 : 是进入 Tmux 命令行的快捷键"},{content:"`s`: list sessions"},{content:"`$`: rename the current session"},{content:"`d`: detach from the current session"},{content:"Auto attach tmux session for terminal `~/.local/bin/ghostty-tmux.sh`."},{content:`Window`,id:`window`},{content:"`c`: create a new window"},{content:"`,`: rename the current window"},{content:"`w`: list windows"},{content:"`%`: split horizontally"},{content:'`"`: split vertically'},{content:"`n`: change to the next window"},{content:"`p`: change to the previous window"},{content:"`0` ~ `9`: select windows `0` through `9`"},{content:`Pane`,id:`pane`},{content:"`%`: create a horizontal pane"},{content:'`"`: create a vertical pane'},{content:"`<space>`: 切换 pane 布局"},{content:"`h`: move to left pane"},{content:"`j`: move to below pane"},{content:"`l`: move to right pane"},{content:"`k`: move to above pane"},{content:"`q`: show pane numbers"},{content:"`o`: toggle between panes"},{content:"`}`: swap with next pane"},{content:"`{`: swap with previous pane"},{content:"`!`: break the pane out of the window"},{content:"`x`: kill current pane"},{content:"`t`: 显示一个时钟"},{content:`Scroll`,id:`scroll`},{content:"`C-a`+`[` to into scroll mode, `q` to quit scroll mode"},{content:`Copy mode can scroll too`},{content:"`set -g mouse on` for enabling mouse scrolling"},{content:`使用 Shift 键:`},{content:`现代终端支持在按下 Shift 键的同时进行鼠标操作,
+以绕过 tmux (TUI 程序) 的鼠标拦截.`},{content:"`Zellij`",id:`zellij`},{content:`Disable visual bell:`}],o=e=>[{depth:2,url:`#tty`,title:n.jsx(n.Fragment,{children:`TTY`})},{depth:2,url:`#ghostty`,title:n.jsx(n.Fragment,{children:`Ghostty`})},{depth:3,url:`#configuration`,title:n.jsx(n.Fragment,{children:`Configuration`})},{depth:3,url:`#hotkeys`,title:n.jsx(n.Fragment,{children:`Hotkeys`})},{depth:3,url:`#shell-integration`,title:n.jsx(n.Fragment,{children:`Shell Integration`})},{depth:2,url:`#tmux`,title:n.jsx(n.Fragment,{children:`Tmux`})},{depth:3,url:`#setup`,title:n.jsx(n.Fragment,{children:`Setup`})},{depth:3,url:`#session`,title:n.jsx(n.Fragment,{children:`Session`})},{depth:3,url:`#window`,title:n.jsx(n.Fragment,{children:`Window`})},{depth:3,url:`#pane`,title:n.jsx(n.Fragment,{children:`Pane`})},{depth:3,url:`#scroll`,title:n.jsx(n.Fragment,{children:`Scroll`})},{depth:2,url:`#zellij`,title:n.jsx(n.Fragment,{children:n.jsx(`code`,{children:`Zellij`})})}];function s(e){let t={a:`a`,code:`code`,h2:`h2`,h3:`h3`,li:`li`,p:`p`,pre:`pre`,ul:`ul`,...e.components},{CalloutContainer:r,CalloutDescription:i,CalloutTitle:a}=t;return r||l(`CalloutContainer`,!0),i||l(`CalloutDescription`,!0),a||l(`CalloutTitle`,!0),n.jsxs(n.Fragment,{children:[n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[`电传打字机 (Teletypewriter, `,n.jsx(t.code,{children:`TTY`}),`) 是物理设备,
+最初是为电报设计, 后来被连接到计算机上, 发送输入和获取输出.`]}),`
+`,n.jsxs(t.li,{children:[`电传打字机 (`,n.jsx(t.code,{children:`TTY`}),`) 现在被运行在内核中的模块所模拟,
+被称为终端模拟器 (Terminal Emulator).`]}),`
+`,n.jsxs(t.li,{children:[`伪终端 (Pseudo Terminal, `,n.jsx(t.code,{children:`PTY`}),`) 是运行在用户区的终端模拟程序.`]}),`
+`,n.jsx(t.li,{children:`Shell 由 Terminal fork 出来, 是 Terminal 的子进程.
+Terminal 处理键盘事件, 负责字符的显示.
+Shell 负责解释执行用户输入的字符, 返回操作系统底层响应.`}),`
+`,n.jsxs(t.li,{children:[`可以使用 `,n.jsx(t.code,{children:`stty`}),` 命令对 TTY 设备进行配置.`]}),`
+`,n.jsxs(t.li,{children:[`远程终端 `,n.jsx(t.code,{children:`ssh`}),` 也是一种伪终端 `,n.jsx(t.code,{children:`PTY`}),`:`,`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[`Local: `,n.jsx(t.code,{children:`PTY`}),` Master is Terminal, `,n.jsx(t.code,{children:`PTY`}),` Slave is `,n.jsx(t.code,{children:`bash`}),` and `,n.jsx(t.code,{children:`ssh client`}),`.`]}),`
+`,n.jsxs(t.li,{children:[`Remote: `,n.jsx(t.code,{children:`PT`}),`Y Master is `,n.jsx(t.code,{children:`ssh server`}),`, `,n.jsx(t.code,{children:`PTY`}),` Slave is `,n.jsx(t.code,{children:`bash`}),`.`]}),`
+`]}),`
+`]}),`
+`]}),`
+`,n.jsx(t.h2,{id:`tty`,children:`TTY`}),`
+`,n.jsxs(t.p,{children:[n.jsx(t.code,{children:`Ctrl`}),`+`,n.jsx(t.code,{children:`Alt`}),`+`,n.jsx(t.code,{children:`F1`}),` ~ `,n.jsx(t.code,{children:`F6`}),`: 在 `,n.jsx(t.code,{children:`TTY1`}),` ~ `,n.jsx(t.code,{children:`TTY6`}),` 间切换.`]}),`
+`,n.jsx(t.h2,{id:`ghostty`,children:`Ghostty`}),`
+`,n.jsx(t.h3,{id:`configuration`,children:`Configuration`}),`
+`,n.jsxs(t.p,{children:[`Config fonts and shaders `,n.jsx(t.a,{href:`https://github.com/sabertaz/dotfiles/blob/main/dot_config/ghostty/config`,children:n.jsx(t.code,{children:`~/.config/ghostty/config`})}),`.`]}),`
+`,n.jsx(t.h3,{id:`hotkeys`,children:`Hotkeys`}),`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`Ctrl`}),`+`,n.jsx(t.code,{children:`Shift`}),`+`,n.jsx(t.code,{children:`p`}),`: command palette.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`Ctrl`}),`+`,n.jsx(t.code,{children:`Shift`}),`+`,n.jsx(t.code,{children:`,`}),`: reload config.`]}),`
+`]}),`
+`,n.jsx(t.h3,{id:`shell-integration`,children:`Shell Integration`}),`
+`,n.jsxs(t.p,{children:[`Source Ghostty shell integration `,n.jsx(t.a,{href:`https://github.com/sabertaz/dotfiles/blob/main/dot_zshrc`,children:`manually`}),`
+for tmux.`]}),`
+`,n.jsx(t.h2,{id:`tmux`,children:`Tmux`}),`
+`,n.jsx(n.Fragment,{children:n.jsx(t.pre,{className:`shiki shiki-themes github-light github-dark`,style:{"--shiki-dark":`#e1e4e8`,"--shiki-light":`#24292e`,"--shiki-dark-bg":`#24292e`,"--shiki-light-bg":`#ffffff`},tabIndex:`0`,icon:`<svg viewBox="0 0 24 24"><path d="m 4,4 a 1,1 0 0 0 -0.7070312,0.2929687 1,1 0 0 0 0,1.4140625 L 8.5859375,11 3.2929688,16.292969 a 1,1 0 0 0 0,1.414062 1,1 0 0 0 1.4140624,0 l 5.9999998,-6 a 1.0001,1.0001 0 0 0 0,-1.414062 L 4.7070312,4.2929687 A 1,1 0 0 0 4,4 Z m 8,14 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 h 8 a 1,1 0 0 0 1,-1 1,1 0 0 0 -1,-1 z" fill="currentColor" /></svg>`,children:n.jsx(t.code,{dangerouslySetInnerHTML:{__html:`<span class="line"><span style="--shiki-dark:#b392f0;--shiki-light:#6f42c1">tmux </span><span style="--shiki-dark:#e1e4e8;--shiki-light:#24292e">ls</span></span>
+<span class="line"><span style="--shiki-dark:#b392f0;--shiki-light:#6f42c1">tmux </span><span style="--shiki-dark:#e1e4e8;--shiki-light:#24292e">new -s sessionID</span></span>
+<span class="line"><span style="--shiki-dark:#b392f0;--shiki-light:#6f42c1">tmux </span><span style="--shiki-dark:#e1e4e8;--shiki-light:#24292e">a -t sessionID</span></span>
+<span class="line"><span style="--shiki-dark:#b392f0;--shiki-light:#6f42c1">tmux </span><span style="--shiki-dark:#e1e4e8;--shiki-light:#24292e">show -g </span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">&gt;&gt; </span><span style="--shiki-dark:#e1e4e8;--shiki-light:#24292e">current.tmux.conf </span><span style="--shiki-dark:#6a737d;--shiki-light:#6a737d"># export configuration</span></span>`}})})}),`
+`,n.jsx(t.h3,{id:`setup`,children:`Setup`}),`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[`Set up tmux `,n.jsx(t.a,{href:`https://github.com/sabertaz/dotfiles/blob/main/dot_config/tmux/tmux.conf`,children:n.jsx(t.code,{children:`~/.config/tmux/tmux.conf`})}),`.`]}),`
+`,n.jsxs(t.li,{children:[`Set up `,n.jsx(t.code,{children:`Matugen`}),` config `,n.jsx(t.a,{href:`https://github.com/sabertaz/dotfiles/blob/main/dot_config/matugen/config.toml`,children:n.jsx(t.code,{children:`~/.config/matugen/config.toml`})}),`
+and template `,n.jsx(t.a,{href:`https://github.com/sabertaz/dotfiles/blob/main/dot_config/matugen/templates/tmux.conf`,children:n.jsx(t.code,{children:`~/.config/matugen/templates/tmux.conf`})}),`.`]}),`
+`]}),`
+`,n.jsx(t.h3,{id:`session`,children:`Session`}),`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`?`}),`: list key bindings`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`:new`}),`: 创建新的 Session，其中 : 是进入 Tmux 命令行的快捷键`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`s`}),`: list sessions`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`$`}),`: rename the current session`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`d`}),`: detach from the current session`]}),`
+`,n.jsxs(t.li,{children:[`Auto attach tmux session for terminal `,n.jsx(t.a,{href:`https://github.com/sabertaz/dotfiles/blob/main/dot_local/bin/executable_ghostty-tmux.sh`,children:n.jsx(t.code,{children:`~/.local/bin/ghostty-tmux.sh`})}),`.`]}),`
+`]}),`
+`,n.jsx(t.h3,{id:`window`,children:`Window`}),`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`c`}),`: create a new window`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`,`}),`: rename the current window`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`w`}),`: list windows`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`%`}),`: split horizontally`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`"`}),`: split vertically`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`n`}),`: change to the next window`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`p`}),`: change to the previous window`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`0`}),` ~ `,n.jsx(t.code,{children:`9`}),`: select windows `,n.jsx(t.code,{children:`0`}),` through `,n.jsx(t.code,{children:`9`})]}),`
+`]}),`
+`,n.jsx(t.h3,{id:`pane`,children:`Pane`}),`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`%`}),`: create a horizontal pane`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`"`}),`: create a vertical pane`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`<space>`}),`: 切换 pane 布局`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`h`}),`: move to left pane`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`j`}),`: move to below pane`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`l`}),`: move to right pane`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`k`}),`: move to above pane`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`q`}),`: show pane numbers`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`o`}),`: toggle between panes`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`}`}),`: swap with next pane`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`{`}),`: swap with previous pane`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`!`}),`: break the pane out of the window`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`x`}),`: kill current pane`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`t`}),`: 显示一个时钟`]}),`
+`]}),`
+`,n.jsx(t.h3,{id:`scroll`,children:`Scroll`}),`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`C-a`}),`+`,n.jsx(t.code,{children:`[`}),` to into scroll mode, `,n.jsx(t.code,{children:`q`}),` to quit scroll mode`]}),`
+`,n.jsx(t.li,{children:`Copy mode can scroll too`}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`set -g mouse on`}),` for enabling mouse scrolling`]}),`
+`]}),`
+`,n.jsxs(r,{type:`info`,children:[n.jsx(a,{children:`Mouse`}),n.jsxs(i,{children:[n.jsx(t.p,{children:`使用 Shift 键:`}),n.jsx(t.p,{children:`现代终端支持在按下 Shift 键的同时进行鼠标操作,
+以绕过 tmux (TUI 程序) 的鼠标拦截.`})]})]}),`
+`,n.jsx(t.h2,{id:`zellij`,children:n.jsx(t.code,{children:`Zellij`})}),`
+`,n.jsx(n.Fragment,{children:n.jsx(t.pre,{className:`shiki shiki-themes github-light github-dark`,style:{"--shiki-dark":`#e1e4e8`,"--shiki-light":`#24292e`,"--shiki-dark-bg":`#24292e`,"--shiki-light-bg":`#ffffff`},tabIndex:`0`,icon:`<svg viewBox="0 0 24 24"><path d="M 6,1 C 4.354992,1 3,2.354992 3,4 v 16 c 0,1.645008 1.354992,3 3,3 h 12 c 1.645008,0 3,-1.354992 3,-3 V 8 7 A 1.0001,1.0001 0 0 0 20.707031,6.2929687 l -5,-5 A 1.0001,1.0001 0 0 0 15,1 h -1 z m 0,2 h 7 v 3 c 0,1.645008 1.354992,3 3,3 h 3 v 11 c 0,0.564129 -0.435871,1 -1,1 H 6 C 5.4358712,21 5,20.564129 5,20 V 4 C 5,3.4358712 5.4358712,3 6,3 Z M 15,3.4140625 18.585937,7 H 16 C 15.435871,7 15,6.5641288 15,6 Z" fill="currentColor" /></svg>`,children:n.jsx(t.code,{dangerouslySetInnerHTML:{__html:`<span class="line"><span style="--shiki-dark:#85e89d;--shiki-light:#22863a">default_mode </span><span style="--shiki-dark:#9ecbff;--shiki-light:#032f62">&quot;locked&quot;</span></span>
+<span class="line"><span style="--shiki-dark:#85e89d;--shiki-light:#22863a">default_shell </span><span style="--shiki-dark:#9ecbff;--shiki-light:#032f62">&quot;C:</span><span style="--shiki-dark:#9ecbff;--shiki-light:#032f62">\\\\</span><span style="--shiki-dark:#9ecbff;--shiki-light:#032f62">Program Files</span><span style="--shiki-dark:#9ecbff;--shiki-light:#032f62">\\\\</span><span style="--shiki-dark:#9ecbff;--shiki-light:#032f62">Git</span><span style="--shiki-dark:#9ecbff;--shiki-light:#032f62">\\\\</span><span style="--shiki-dark:#9ecbff;--shiki-light:#032f62">bin</span><span style="--shiki-dark:#9ecbff;--shiki-light:#032f62">\\\\</span><span style="--shiki-dark:#9ecbff;--shiki-light:#032f62">bash.exe&quot;</span></span>
+<span class="line"><span style="--shiki-dark:#85e89d;--shiki-light:#22863a">pane_frames </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">false</span></span>
+<span class="line"><span style="--shiki-dark:#85e89d;--shiki-light:#22863a">show_startup_tips </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">false</span></span>
+<span class="line"><span style="--shiki-dark:#85e89d;--shiki-light:#22863a">theme </span><span style="--shiki-dark:#9ecbff;--shiki-light:#032f62">&quot;catppuccin-latte&quot;</span></span>
+<span class="line"><span style="--shiki-dark:#85e89d;--shiki-light:#22863a">theme_dark </span><span style="--shiki-dark:#9ecbff;--shiki-light:#032f62">&quot;catppuccin-mocha&quot;</span></span>`}})})}),`
+`,n.jsxs(r,{type:`info`,children:[n.jsx(a,{children:`Git Bash Flicker`}),n.jsxs(i,{children:[n.jsx(t.p,{children:`Disable visual bell:`}),n.jsx(n.Fragment,{children:n.jsx(t.pre,{className:`shiki shiki-themes github-light github-dark`,style:{"--shiki-dark":`#e1e4e8`,"--shiki-light":`#24292e`,"--shiki-dark-bg":`#24292e`,"--shiki-light-bg":`#ffffff`},tabIndex:`0`,icon:`<svg viewBox="0 0 24 24"><path d="m 4,4 a 1,1 0 0 0 -0.7070312,0.2929687 1,1 0 0 0 0,1.4140625 L 8.5859375,11 3.2929688,16.292969 a 1,1 0 0 0 0,1.414062 1,1 0 0 0 1.4140624,0 l 5.9999998,-6 a 1.0001,1.0001 0 0 0 0,-1.414062 L 4.7070312,4.2929687 A 1,1 0 0 0 4,4 Z m 8,14 a 1,1 0 0 0 -1,1 1,1 0 0 0 1,1 h 8 a 1,1 0 0 0 1,-1 1,1 0 0 0 -1,-1 z" fill="currentColor" /></svg>`,children:n.jsx(t.code,{dangerouslySetInnerHTML:{__html:`<span class="line"><span style="--shiki-dark:#b392f0;--shiki-light:#6f42c1">bind </span><span style="--shiki-dark:#9ecbff;--shiki-light:#032f62">&#x27;set bell-style none&#x27;</span></span>`}})})})]})]})]})}function c(e={}){let{wrapper:t}=e.components||{};return t?n.jsx(t,{...e,children:n.jsx(s,{...e})}):s(e)}function l(e,t){throw Error(`Expected `+(t?`component`:`object`)+" `"+e+"` to be defined: you likely forgot to import, pass, or provide it.")}var u=new Date(1798796683e3);export{i as _markdown,c as default,r as frontmatter,u as lastModified,a as structuredData,o as toc};

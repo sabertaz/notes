@@ -1,0 +1,1 @@
+import{s}from"./dist-SbI_D0Th.js";async function t(t,n,r,i){if(!t.ascii&&!n.loadAscii)return;let a=t[s];a&&!i.has(t)&&i.set(t,await a());let o=t.ascii?.bind(t)??r.hook;if(o||!n.loadAscii)return o;let e=await n.loadAscii();if(typeof e!=`function`)throw TypeError(`The ascii entry of "${n.id}" has no ascii function`);return r.hook=e,e}export{t as loadAscii};

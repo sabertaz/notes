@@ -1,0 +1,449 @@
+# Arch Linux (/programming/linux/arch)
+
+## Install [#install]
+
+:::caution[BIOS]
+
+Disable BIOS secure boot.
+
+:::
+
+```bash
+timedatectl set-ntp true
+reflector -a 12 -c cn -f 10 —sort score —v —save /etc/pacman.d/mirrorlist
+pacman-key —init
+pacman -Sy archinstall
+archinstall
+```
+
+1. Mirrors: China + multilib.
+2. Disk: `1GB` `fat32` `/boot`, `16GB` `linux-swap`, `compress=zstd` `btrfs` with `@` sub-volume mount `/` and `@home` sub-volume mount `/home`, enable `snapper`.
+3. Swap: disable `zram`.
+4. Bootloader: GRUB.
+5. Hostname: `station`.
+6. Authentication: Root and user.
+7. Profile: Niri.
+8. Applications: Bluetooth, audio, print, power.
+9. Network: Network Manager (`iwd`).
+10. Timezone: Asia/Shanghai.
+
+:::tip[TTY Guide]
+
+Browse Arch Wiki and official installation guide in TTY:
+
+```bash
+pacman -S lynx arch-wiki-docs arch-wiki-lite
+less /usr/share/aif/docs/official_installation_guide_en
+lynx /usr/share/doc/arch-wiki/html/index.html
+```
+
+:::
+
+## Setup [#setup]
+
+```bash
+sudo pacman -S firefox
+```
+
+```bash
+sudo sed -i '/^#\[multilib\]/{N;s/^#//gm}' /etc/pacman.conf
+sudo sed -i 's/^#Color/Color/' /etc/pacman.conf
+sudo sed -i 's/^#VerbosePkgLists/VerbosePkgLists/' /etc/pacman.conf
+
+cat << EOF | sudo tee -a /etc/pacman.conf
+[archlinuxcn]
+Server = https://mirrors.tuna.tsinghua.edu.cn/archlinuxcn/\$arch
+Server = https://mirrors.ustc.edu.cn/archlinuxcn/\$arch
+Server = https://mirrors.aliyun.com/archlinuxcn/\$arch
+EOF
+```
+
+```bash
+sudo systemctl enable --now NetworkManager.service
+sudo pacman -Sy archlinuxcn-keyring
+```
+
+```bash
+sudo pacman -S --needed base-devel btrfs-progs os-prober \
+  linux-headers linux-lts linux-lts-headers \
+  git neovim paru clash-verge-rev
+```
+
+```bash
+echo "EDITOR=nvim" | sudo tee -a /etc/environment
+sudo sed -i 's/^Devel$/#Devel/' /etc/paru.conf
+sudo sed -i 's/^#NewsOnUpgrade$/NewsOnUpgrade/' /etc/paru.conf
+```
+
+:::tip[Polkit]
+
+Use `polkit-gnome` to enable `clash-verge-rev` tun mode:
+
+```bash
+sudo pacman -S polkit-gnome
+/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 & disown
+```
+
+:::
+
+## Desktop [#desktop]
+
+```bash
+curl -fsSL https://install.danklinux.com | sh
+```
+
+```bash
+paru -S greetd-dms-greeter-git qt6ct-kde
+```
+
+```bash
+dms greeter enable
+dms greeter sync
+```
+
+:::tip[Qt]
+
+After Qt updates, rebuild AUR packages:
+
+```bash
+paru -S --rebuild qt6ct-kde
+```
+
+:::
+
+## Pacman [#pacman]
+
+```bash
+sudo pacman -S --needed snapper snap-pac grub-btrfs inotify-tools \
+  pacman-contrib downgrade man-db man-pages man-pages-zh_cn tldr less \
+  noto-fonts noto-fonts-cjk noto-fonts-emoji ttf-liberation \
+  ttf-maplemono-nf-cn-unhinted ttf-jetbrains-mono-nerd ttf-firacode-nerd \
+  ttf-lxgw-wenkai ttf-lxgw-wenkai-mono adobe-source-han-sans-cn-fonts adobe-source-han-serif-cn-fonts wqy-zenhei \
+  fcitx5-im fcitx5-chinese-addons fcitx5-rime rime-ice-pinyin-git rime-wanxiang-gram-zh-hans \
+  zoxide bat eza fd ripgrep fzf television jq fx \
+  procs duf dust gdu bottom nvtop s-tui fastfetch \
+  gping curlie wget ddgr doggo net-tools speedtest-cli rsync rclone \
+  git-delta lazygit tmux zsh starship chezmoi \
+  nodejs npm pnpm python uv rustup go luarocks just \
+  tree-sitter-cli github-cli \
+  bluez bluez-utils pipewire-pulse pipewire-alsa pipewire-jack \
+  fprintd fwupd i2c-tools power-profiles-daemon speech-dispatcher espeak-ng \
+  xdg-desktop-portal xdg-desktop-portal-gnome gnome-keyring libsecret \
+  nautilus-python file-roller gvfs-smb ffmpegthumbnailer \
+  yazi 7zip unzip trash-cli \
+  grim slurp satty wl-clipboard xclip \
+  poppler poppler-glib python-pylatexenc \
+  imagemagick imv chafa kimageformats resvg \
+  ffmpeg mpv qt6-multimedia cava yt-dlp go-musicfox-git \
+  lib32-nvidia-utils lib32-mesa lib32-vulkan-radeon vulkan-headers mesa-utils \
+  papirus-icon-theme firefox firefox-i18n-zh-cn steam
+```
+
+```bash
+sudo pacman -Rns polkit-gnome lightdm lightdm-gtk-greeter alacritty fuzzel mako waybar swaybg swayidle swaylock
+```
+
+### Sync [#sync]
+
+```bash
+# Search
+pacman -Ss <keyword>
+# Information
+pacman -Si <package-name>
+# Needed only
+sudo pacman -S --needed <package-list>
+```
+
+:::danger[Partial Upgrade]
+
+DO NOT use `pacman -Sy <package-name>`.
+[Partial upgrade](https://wiki.archlinux.org/title/System_maintenance#Partial_upgrades_are_unsupported) are unsupported.
+
+:::
+
+### Query [#query]
+
+```bash
+# Information
+pacman -Qi <package-name>
+# Contents
+pacman -Ql <package-name> | grep '/usr/bin/'
+# Installed
+pacman -Qq | wc -l
+# Upgradable (`checkupdates`)
+pacman -Qu
+# Orphans
+pacman -Qdtq
+# Owns
+pacman -Qo /usr/lib/bluetooth/bluetoothd # -> bluez
+```
+
+### Remove [#remove]
+
+```bash
+# Package
+sudo pacman -Rns <package-name>
+# Orphans
+sudo pacman -Rns $(pacman -Qdtq)
+# Cache
+sudo pacman -Sc     # 清理未安装包的缓存
+sudo pacman -Scc    # 清理全部缓存
+sudo paccache -ruk0 # 清理未安装包的缓存
+sudo paccache -rk0  # 清理全部缓存
+```
+
+## AUR [#aur]
+
+```bash
+paru -S --needed chsrc-bin shellcheck-bin libtexprintf \
+  claude-code cc-switch-bin models-bin \
+  uudeck linuxqq wechat google-chrome-dev \
+  wps-office-cn wps-office-mui-zh-cn wps-office-fonts ttf-wps-fonts \
+  mpv-thumbfast-git mpv-modernz-git
+```
+
+### Helpers [#helpers]
+
+Rolling updates:
+
+```bash
+# sudo pacman -Syu
+paru
+```
+
+Clean up packages:
+
+```bash
+# sudo pacman -Rns $(pacman -Qtdq)
+paru -c
+```
+
+Show diagnostics and statistics:
+
+```bash
+paru -Qm
+paru -Ps
+```
+
+Install, remove, and browse packages with [`fzf`](https://github.com/sabertaz/dotfiles/blob/main/dot_zshrc).
+
+:::danger[Supply Chain Attack]
+
+AUR 唯一[安全](https://discuss.cachyos.org/t/aur-compromised-1500-packages-affected-20260611/31040)
+的使用方式是**审查每一个 `PKGBUILD`**,
+绝大多数更新只会改变 `pkgver` 和 `md5sums`:
+
+```bash
+pacman -Qm
+comm -12 <(pacman -Qq | sort) \
+  <(curl -s https://cscs.pastes.sh/raw/aurvulnlist20260611.txt | sort)
+```
+
+:::
+
+### Repository [#repository]
+
+- `PKGBUILD` 在 [AUR 仓库](https://aur.archlinux.org) 单独维护
+- `-git` 包的 `pkgver()` 由 `makepkg` 自动执行, 格式: `0.2.0.r1.g783b971` (`tag.revision.commit`)
+- `-git` 包的**更新频率**由维护者控制, 确保代码可用后才推送 `pkgver` 更新
+
+```bash
+# Target
+paru -Syu qt6ct-kde
+# Ignore
+paru -Syu --ignore qt6ct-kde
+# Latest commit
+paru -Syu --devel
+# Force rebuild
+paru -S --rebuild qt6ct-kde
+# Manual
+git clone https://aur.archlinux.org/qt6ct-kde.git
+cd qt6ct-kde && makepkg -si
+```
+
+:::caution[`Devel`]
+
+paru 在 `/etc/paru.conf` 默认开启 `--devel` 选项:
+运行 `sudo sed -i 's/^Devel$/# Devel/' /etc/paru.conf` 进行关闭.
+
+:::
+
+## GRUB [#grub]
+
+```bash
+sudo sed -i "/GRUB_CMDLINE_LINUX=/s/\"$/ panic=10\"/" /etc/default/grub
+sudo sed -i 's/^#GRUB_DISABLE_OS_PROBER=false/GRUB_DISABLE_OS_PROBER=false/' /etc/default/grub
+echo 'GRUB_TOP_LEVEL="/boot/vmlinuz-linux"' | sudo tee -a /etc/default/grub
+git clone --depth=1 https://github.com/vinceliuice/grub2-themes \
+  && cd grub2-themes && sudo ./install.sh -b -t tela -s 2k && cd .. && rm -rf grub2-themes
+sudo grub-mkconfig -o /boot/grub/grub.cfg
+```
+
+## Snapshot [#snapshot]
+
+```bash
+sudo systemctl status grub-btrfsd.service
+sudo snapper list-configs
+```
+
+```bash
+sudo systemctl enable --now grub-btrfsd.service
+reboot
+```
+
+```bash
+sudo snapper -c root create-config /
+sudo snapper -c root create -d "Initial root snapshot"
+sudo snapper -c root set-config \
+  NUMBER_LIMIT=10 \
+  NUMBER_LIMIT_IMPORTANT=5 \
+  TIMELINE_LIMIT_HOURLY=5 \
+  TIMELINE_LIMIT_DAILY=7 \
+  TIMELINE_LIMIT_WEEKLY=0 \
+  TIMELINE_LIMIT_MONTHLY=3 \
+  TIMELINE_LIMIT_YEARLY=3
+
+sudo snapper -c home create-config /home
+sudo snapper -c home create -d "Initial home snapshot"
+sudo snapper -c home set-config TIMELINE_CREATE=no
+```
+
+```bash
+sudo systemctl enable --now snapper-cleanup.timer
+sudo grub-mkconfig -o /boot/grub/grub.cfg
+```
+
+```bash
+sudo btrfs subvolume list /
+sudo btrfs filesystem du -s /.snapshots /home/.snapshots
+```
+
+## Keyring [#keyring]
+
+```bash
+echo -e "auth       optional     pam_gnome_keyring.so\nsession    optional     pam_gnome_keyring.so    auto_start" | sudo tee -a /etc/pam.d/login
+echo -e "auth       optional     pam_gnome_keyring.so\nsession    optional     pam_gnome_keyring.so    auto_start" | sudo tee -a /etc/pam.d/greetd
+```
+
+## Locale [#locale]
+
+```bash
+sudo sed -i '/zh_CN\.UTF-8 UTF-8/s/^#\s*//' /etc/locale.gen
+sudo locale-gen
+sudo localectl set-locale LANG=zh_CN.UTF-8
+```
+
+```bash
+LC_ALL=C.UTF-8 xdg-user-dirs-update --force
+cat ~/.config/user-dirs.dirs
+```
+
+## Dotfiles [#dotfiles]
+
+```bash
+chezmoi init sabertaz
+chezmoi diff
+chezmoi apply -v
+```
+
+## Zsh [#zsh]
+
+```bash
+chsh -s $(which zsh)
+exec zsh -l
+```
+
+## Development [#development]
+
+Modern Linux [toolchain](./toolchain.md):
+
+```bash
+chsrc set node
+rustup default stable
+tv update-channels
+```
+
+## Git [#git]
+
+**Complete setup** in git config [guide](../git/config.md#setup).
+
+## GitHub [#github]
+
+**Complete setup** in GPG config [guide](../git/config.md#gpg).
+
+## Claude Code [#claude-code]
+
+**Complete setup** in Claude Code [guide](../../ai/agent/claude-code.md#setup).
+
+## OneDrive [#onedrive]
+
+```bash
+rclone config
+```
+
+## Steam [#steam]
+
+Appearance (设置 -> 界面) `中文` + `24小时制`:
+
+```bash
+sudo systemctl enable --now uuplugin.service
+```
+
+## WeChat [#wechat]
+
+Add `DLAGENTS=("https::/usr/bin/curl -A 'apt' -fLC - --retry 3 --retry-delay 3 -o %o %u")`
+to [`deepin-wine8-stable.PKGBUILD`](https://aur.archlinux.org/packages/deepin-wine8-stable#comment-1057371):
+
+```bash
+paru -S --fm nvim com.qq.weixin.work.deepin
+```
+
+## WPS [#wps]
+
+修复[中文输入法](https://wiki.archlinuxcn.org/wiki/WPS_Office#Fcitx5_无法输入中文):
+
+```bash
+sudo sed -i '1a export GTK_IM_MODULE=fcitx\nexport QT_IM_MODULE=fcitx5\nexport XMODIFIERS=@im=fcitx' /usr/bin/wps
+```
+
+## Wallpapers [#wallpapers]
+
+```bash
+chezmoi cd
+bash wallpapers/third-party.sh
+exit
+```
+
+## Settings [#settings]
+
+- 头像.
+- 配色: `应用 Qt 配色` 与 `应用 GTK 配色`.
+- 天气.
+
+## Virtualization [#virtualization]
+
+```bash
+sudo pacman -S qemu-full virt-manager dnsmasq swtpm
+sudo usermod -aG libvirt $USER
+sudo systemctl enable --now libvirtd.service
+```
+
+## Microsoft Fonts [#microsoft-fonts]
+
+Delete `_loopDev` related lines (`10` + `4` lines),
+add `7z e -aoa "${_isoFile}" path-with-prefix`,
+and update `7z e -aoa "path-without-prefix" \`
+to all [`PKGBUILD`](https://aur.archlinux.org/packages/ttf-ms-win11-auto#comment-1060433):
+
+```bash
+paru -S --fm nvim ttf-ms-win11-auto ttf-ms-win11-auto-zh_cn ttf-ms-win11-fod-auto-hans
+```
+
+## References [#references]
+
+- Linux from scratch [guide](https://www.linuxfromscratch.org/lfs/read.html).
+- Arch Linux [简明指南](https://github.com/nakanomikuorg/arch-guide).
+- `Shorin` Arch Linux [guide](https://github.com/SHORiN-KiWATA/Shorin-ArchLinux-Guide).
+- [`Shorin`](https://github.com/SHORiN-KiWATA/shorin-arch-setup):
+  One-click Arch Linux desktop environment configuration.
+- AUR package [action](https://manateelazycat.github.io/2026/01/12/publish-aur).

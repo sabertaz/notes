@@ -1,0 +1,1 @@
+[{"_1":2},"routes/llms.mdx",{"_3":4},"data","# XML (/web/security/xml)\n\n## Attack [#attack]\n\nInline document type definition in XML\nled to dangerous macros:\n\n- XML bombs.\n- XML external entities.\n\n## Protection [#protection]\n\n- Disable DTD (Document Type Definitions) parse in XML parser:\n  `xml2js`, `parse-xml`, `node-xml`.\n- Least privilege principle."]

@@ -1,0 +1,1 @@
+[{"_1":2},"routes/llms.mdx",{"_3":4},"data","# Module (/ai/python/module)\n\n```python\nimport module_name\nimport module_name as mn\nfrom module_name import function_name, ClassName\nfrom module_name import long_long_name as lln\nfrom module_name import *\n```"]

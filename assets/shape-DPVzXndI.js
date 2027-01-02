@@ -1,0 +1,108 @@
+import{t as e}from"./jsx-runtime-Cc41bMZE.js";import{t}from"./server.browser-1vc4CRSt.js";var n=e(),r=`/notes/assets/fill-rule-non-zero-PfjlbWrz.png`,i=`/notes/assets/fill-rule-even-odd-BoWHCzvh.png`,a={title:`Shape`,tags:[`Web`,`CSS`,`Shape`]};function o(e){return t()?n.jsxs(n.Fragment,{children:["[CSS shapes](https://css-tricks.com/the-shapes-of-css):\n\n- `aspect-ratio`.\n- `border`.\n- `box-shadow` (inset).\n- Background:\n  `position`/`size`/`color`/`image`/[`gradient`](https://css-tricks.com/drawing-images-with-css-gradients).\n  In modern browsers,\n  background shapes with `transition`/`transform` are better than pseudo elements.\n- [`clip-path`](https://css-tricks.com/using-css-clip-path-create-interactive-effects).\n- `mask`\n- `filter`.\n- SVG:\n  - SVG icon.\n  - SVG filter.\n  - SVG clip-path.\n  - SVG mask.\n- [Pseudo elements](https://css-tricks.com/pseudo-element-roundup).\n\n## Outside [#outside]\n\n[`shape-outside`](https://developer.mozilla.org/docs/Web/CSS/shape-outside)\nprovides a way to customize wrapping effect for `float` element,\ncombined with\n[`shape-margin`](https://developer.mozilla.org/docs/Web/CSS/shape-margin)\n[`shape-image-threshold](https://developer.mozilla.org/docs/Web/CSS/shape-image-threshold)\nmaking it possible to wrap text around complex objects rather than simple boxes:\n\n```css\n.shape {\n  float: left;\n  shape-outside: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);\n  shape-image-threshold: 20%;\n  shape-margin: 20px;\n}\n```\n\n## Clip [#clip]\n\n[`clip`](https://developer.mozilla.org/docs/Web/CSS/clip)\n属性只对 `absolute` 与 `fixed` 元素起作用,\n是对 `overflow` 属性的有力补充\n(`overflow` 对于上述两种元素的裁剪作用有限):\n\n- `auto`.\n- `rect(<top-length>, <right-length>, <bottom-length>, <left-length>)`.\n- `clip` 元素 `clientWidth`, `clientHeight`, `computedStyle` 保持不变:\n  仅视觉上裁剪, 元素尺寸仍为原本尺寸, 原始布局仍然保留.\n- `clip` 元素非可见部分无法响应点击事件.\n\n```css\n.fixed-clip {\n  position: fixed;\n  clip-path: rect(30px 200px 200px 20px);\n}\n```\n\n## Clip Path [#clip-path]\n\n[`clip-path`](https://developer.mozilla.org/docs/Web/CSS/clip-path):\n\n- `none`.\n- `<url>`.\n- `<geometry-box> || <basic-shape>`:\n  - `<geometry-box>`:\n    - `border-box`.\n    - `padding-box`.\n    - `content-box`.\n    - `margin-box`.\n    - `fill-box`.\n    - `stroke-box`.\n    - `view-box`.\n  - [`<basic-shape>`](https://developer.mozilla.org/docs/Web/CSS/basic-shape):\n    - [`inset(<length-percentage>{1,4} [round <'border-radius'>]?)`](https://developer.mozilla.org/docs/Web/CSS/basic-shape/inset).\n    - [`circle([<shape-radius>]? [at <position>]?)`](https://developer.mozilla.org/docs/Web/CSS/basic-shape/circle).\n    - [`ellipse([<shape-radius>{2}]? [at <position>]?)`](https://developer.mozilla.org/docs/Web/CSS/basic-shape/ellipse).\n    - [`polygon([<fill-rule>,]? [<length-percentage> <length-percentage>]#)`](https://developer.mozilla.org/docs/Web/CSS/basic-shape/polygon).\n    - [`path([<fill-rule>,]? <string>)`](https://developer.mozilla.org/docs/Web/CSS/path).\n- `clip-path` 元素 `clientWidth`, `clientHeight`, `computedStyle` 保持不变:\n  仅视觉上裁剪, 元素尺寸仍为原本尺寸, 原始布局仍然保留.\n- `clip-path` 元素非可见部分无法响应点击事件.\n- [`<fill-rule>`](https://developer.mozilla.org/docs/Web/SVG/Attribute/fill-rule)\n  用于确定复杂路径构成的图形的内部与外部, 内部填充, 外部透明.\n\n![NonZero Fill Rule](<",r.src??r,`> "NonZero Fill Rule")
+
+![EvenOdd Fill Rule](<`,i.src??i,`> "EvenOdd Fill Rule")
+
+\`\`\`css
+.clip-path {
+  clip-path: inset(10% 20% 30% 40%);
+  clip-path: circle(50% at 50% 50%);
+  clip-path: ellipse(50% 25% at 50% 50%);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  clip-path: path('M 0 0 L 100 0 L 100 100 L 0 100 Z');
+}
+\`\`\`
+`]}):null}var s=e=>[{content:`CSS shapes:`},{content:"`aspect-ratio`."},{content:"`border`."},{content:"`box-shadow` (inset)."},{content:"Background:\n`position`/`size`/`color`/`image`/`gradient`.\nIn modern browsers,\nbackground shapes with `transition`/`transform` are better than pseudo elements."},{content:"`clip-path`."},{content:"`mask`"},{content:"`filter`."},{content:`SVG:`},{content:`SVG icon.`},{content:`SVG filter.`},{content:`SVG clip-path.`},{content:`SVG mask.`},{content:`Pseudo elements.`},{content:`Outside`,id:`outside`},{content:"`shape-outside`\nprovides a way to customize wrapping effect for `float` element,\ncombined with\n`shape-margin`\n`shape-image-threshold\nmaking it possible to wrap text around complex objects rather than simple boxes:"},{content:`Clip`,id:`clip`},{content:"`clip`\n属性只对 `absolute` 与 `fixed` 元素起作用,\n是对 `overflow` 属性的有力补充\n(`overflow` 对于上述两种元素的裁剪作用有限):"},{content:"`auto`."},{content:"`rect(<top-length>, <right-length>, <bottom-length>, <left-length>)`."},{content:"`clip` 元素 `clientWidth`, `clientHeight`, `computedStyle` 保持不变:\n仅视觉上裁剪, 元素尺寸仍为原本尺寸, 原始布局仍然保留."},{content:"`clip` 元素非可见部分无法响应点击事件."},{content:`Clip Path`,id:`clip-path`},{content:"`clip-path`:"},{content:"`none`."},{content:"`<url>`."},{content:"`<geometry-box> || <basic-shape>`:"},{content:"`<geometry-box>`:"},{content:"`border-box`."},{content:"`padding-box`."},{content:"`content-box`."},{content:"`margin-box`."},{content:"`fill-box`."},{content:"`stroke-box`."},{content:"`view-box`."},{content:"`<basic-shape>`:"},{content:"`inset(<length-percentage>{1,4} [round <'border-radius'>]?)`."},{content:"`circle([<shape-radius>]? [at <position>]?)`."},{content:"`ellipse([<shape-radius>{2}]? [at <position>]?)`."},{content:"`polygon([<fill-rule>,]? [<length-percentage> <length-percentage>]#)`."},{content:"`path([<fill-rule>,]? <string>)`."},{content:"`clip-path` 元素 `clientWidth`, `clientHeight`, `computedStyle` 保持不变:\n仅视觉上裁剪, 元素尺寸仍为原本尺寸, 原始布局仍然保留."},{content:"`clip-path` 元素非可见部分无法响应点击事件."},{content:"`<fill-rule>`\n用于确定复杂路径构成的图形的内部与外部, 内部填充, 外部透明."}],c=e=>[{depth:2,url:`#outside`,title:n.jsx(n.Fragment,{children:`Outside`})},{depth:2,url:`#clip`,title:n.jsx(n.Fragment,{children:`Clip`})},{depth:2,url:`#clip-path`,title:n.jsx(n.Fragment,{children:`Clip Path`})}];function l(e){let t={a:`a`,code:`code`,h2:`h2`,img:`img`,li:`li`,p:`p`,pre:`pre`,ul:`ul`,...e.components};return n.jsxs(n.Fragment,{children:[n.jsxs(t.p,{children:[n.jsx(t.a,{href:`https://css-tricks.com/the-shapes-of-css`,children:`CSS shapes`}),`:`]}),`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`aspect-ratio`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`border`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`box-shadow`}),` (inset).`]}),`
+`,n.jsxs(t.li,{children:[`Background:
+`,n.jsx(t.code,{children:`position`}),`/`,n.jsx(t.code,{children:`size`}),`/`,n.jsx(t.code,{children:`color`}),`/`,n.jsx(t.code,{children:`image`}),`/`,n.jsx(t.a,{href:`https://css-tricks.com/drawing-images-with-css-gradients`,children:n.jsx(t.code,{children:`gradient`})}),`.
+In modern browsers,
+background shapes with `,n.jsx(t.code,{children:`transition`}),`/`,n.jsx(t.code,{children:`transform`}),` are better than pseudo elements.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.a,{href:`https://css-tricks.com/using-css-clip-path-create-interactive-effects`,children:n.jsx(t.code,{children:`clip-path`})}),`.`]}),`
+`,n.jsx(t.li,{children:n.jsx(t.code,{children:`mask`})}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`filter`}),`.`]}),`
+`,n.jsxs(t.li,{children:[`SVG:`,`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsx(t.li,{children:`SVG icon.`}),`
+`,n.jsx(t.li,{children:`SVG filter.`}),`
+`,n.jsx(t.li,{children:`SVG clip-path.`}),`
+`,n.jsx(t.li,{children:`SVG mask.`}),`
+`]}),`
+`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.a,{href:`https://css-tricks.com/pseudo-element-roundup`,children:`Pseudo elements`}),`.`]}),`
+`]}),`
+`,n.jsx(t.h2,{id:`outside`,children:`Outside`}),`
+`,n.jsxs(t.p,{children:[n.jsx(t.a,{href:`https://developer.mozilla.org/docs/Web/CSS/shape-outside`,children:n.jsx(t.code,{children:`shape-outside`})}),`
+provides a way to customize wrapping effect for `,n.jsx(t.code,{children:`float`}),` element,
+combined with
+`,n.jsx(t.a,{href:`https://developer.mozilla.org/docs/Web/CSS/shape-margin`,children:n.jsx(t.code,{children:`shape-margin`})}),`
+`,n.jsx(t.a,{href:`https://developer.mozilla.org/docs/Web/CSS/shape-image-threshold`,children:"`shape-image-threshold"}),`
+making it possible to wrap text around complex objects rather than simple boxes:`]}),`
+`,n.jsx(n.Fragment,{children:n.jsx(t.pre,{className:`shiki shiki-themes github-light github-dark`,style:{"--shiki-dark":`#e1e4e8`,"--shiki-light":`#24292e`,"--shiki-dark-bg":`#24292e`,"--shiki-light-bg":`#ffffff`},tabIndex:`0`,icon:`<svg viewBox="0 0 24 24"><path d="M 6,1 C 4.354992,1 3,2.354992 3,4 v 16 c 0,1.645008 1.354992,3 3,3 h 12 c 1.645008,0 3,-1.354992 3,-3 V 8 7 A 1.0001,1.0001 0 0 0 20.707031,6.2929687 l -5,-5 A 1.0001,1.0001 0 0 0 15,1 h -1 z m 0,2 h 7 v 3 c 0,1.645008 1.354992,3 3,3 h 3 v 11 c 0,0.564129 -0.435871,1 -1,1 H 6 C 5.4358712,21 5,20.564129 5,20 V 4 C 5,3.4358712 5.4358712,3 6,3 Z M 15,3.4140625 18.585937,7 H 16 C 15.435871,7 15,6.5641288 15,6 Z" fill="currentColor" /></svg>`,children:n.jsx(t.code,{dangerouslySetInnerHTML:{__html:`<span class="line"><span style="--shiki-dark:#b392f0;--shiki-light:#6f42c1">.shape </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">{</span></span>
+<span class="line"><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">  float</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">: </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">left</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">;</span></span>
+<span class="line"><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">  shape-outside</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">: </span><span style="--shiki-dark:#b392f0;--shiki-light:#6f42c1">polygon</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">(</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">50% 0</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">, </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">100% 50%</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">, </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">50% 100%</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">, </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">0 50%</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">)</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">;</span></span>
+<span class="line"><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">  shape-image-threshold</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">: </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">20%</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">;</span></span>
+<span class="line"><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">  shape-margin</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">: </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">20px</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">;</span></span>
+<span class="line"><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">}</span></span>`}})})}),`
+`,n.jsx(t.h2,{id:`clip`,children:`Clip`}),`
+`,n.jsxs(t.p,{children:[n.jsx(t.a,{href:`https://developer.mozilla.org/docs/Web/CSS/clip`,children:n.jsx(t.code,{children:`clip`})}),`
+属性只对 `,n.jsx(t.code,{children:`absolute`}),` 与 `,n.jsx(t.code,{children:`fixed`}),` 元素起作用,
+是对 `,n.jsx(t.code,{children:`overflow`}),` 属性的有力补充
+(`,n.jsx(t.code,{children:`overflow`}),` 对于上述两种元素的裁剪作用有限):`]}),`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`auto`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`rect(<top-length>, <right-length>, <bottom-length>, <left-length>)`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`clip`}),` 元素 `,n.jsx(t.code,{children:`clientWidth`}),`, `,n.jsx(t.code,{children:`clientHeight`}),`, `,n.jsx(t.code,{children:`computedStyle`}),` 保持不变:
+仅视觉上裁剪, 元素尺寸仍为原本尺寸, 原始布局仍然保留.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`clip`}),` 元素非可见部分无法响应点击事件.`]}),`
+`]}),`
+`,n.jsx(n.Fragment,{children:n.jsx(t.pre,{className:`shiki shiki-themes github-light github-dark`,style:{"--shiki-dark":`#e1e4e8`,"--shiki-light":`#24292e`,"--shiki-dark-bg":`#24292e`,"--shiki-light-bg":`#ffffff`},tabIndex:`0`,icon:`<svg viewBox="0 0 24 24"><path d="M 6,1 C 4.354992,1 3,2.354992 3,4 v 16 c 0,1.645008 1.354992,3 3,3 h 12 c 1.645008,0 3,-1.354992 3,-3 V 8 7 A 1.0001,1.0001 0 0 0 20.707031,6.2929687 l -5,-5 A 1.0001,1.0001 0 0 0 15,1 h -1 z m 0,2 h 7 v 3 c 0,1.645008 1.354992,3 3,3 h 3 v 11 c 0,0.564129 -0.435871,1 -1,1 H 6 C 5.4358712,21 5,20.564129 5,20 V 4 C 5,3.4358712 5.4358712,3 6,3 Z M 15,3.4140625 18.585937,7 H 16 C 15.435871,7 15,6.5641288 15,6 Z" fill="currentColor" /></svg>`,children:n.jsx(t.code,{dangerouslySetInnerHTML:{__html:`<span class="line"><span style="--shiki-dark:#b392f0;--shiki-light:#6f42c1">.fixed-clip </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">{</span></span>
+<span class="line"><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">  position</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">: </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">fixed</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">;</span></span>
+<span class="line"><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">  clip-path</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">: </span><span style="--shiki-dark:#b392f0;--shiki-light:#6f42c1">rect</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">(</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">30px 200px 200px 20px</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">)</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">;</span></span>
+<span class="line"><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">}</span></span>`}})})}),`
+`,n.jsx(t.h2,{id:`clip-path`,children:`Clip Path`}),`
+`,n.jsxs(t.p,{children:[n.jsx(t.a,{href:`https://developer.mozilla.org/docs/Web/CSS/clip-path`,children:n.jsx(t.code,{children:`clip-path`})}),`:`]}),`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`none`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`<url>`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`<geometry-box> || <basic-shape>`}),`:`,`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`<geometry-box>`}),`:`,`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`border-box`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`padding-box`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`content-box`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`margin-box`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`fill-box`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`stroke-box`}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`view-box`}),`.`]}),`
+`]}),`
+`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.a,{href:`https://developer.mozilla.org/docs/Web/CSS/basic-shape`,children:n.jsx(t.code,{children:`<basic-shape>`})}),`:`,`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[n.jsx(t.a,{href:`https://developer.mozilla.org/docs/Web/CSS/basic-shape/inset`,children:n.jsx(t.code,{children:`inset(<length-percentage>{1,4} [round <'border-radius'>]?)`})}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.a,{href:`https://developer.mozilla.org/docs/Web/CSS/basic-shape/circle`,children:n.jsx(t.code,{children:`circle([<shape-radius>]? [at <position>]?)`})}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.a,{href:`https://developer.mozilla.org/docs/Web/CSS/basic-shape/ellipse`,children:n.jsx(t.code,{children:`ellipse([<shape-radius>{2}]? [at <position>]?)`})}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.a,{href:`https://developer.mozilla.org/docs/Web/CSS/basic-shape/polygon`,children:n.jsx(t.code,{children:`polygon([<fill-rule>,]? [<length-percentage> <length-percentage>]#)`})}),`.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.a,{href:`https://developer.mozilla.org/docs/Web/CSS/path`,children:n.jsx(t.code,{children:`path([<fill-rule>,]? <string>)`})}),`.`]}),`
+`]}),`
+`]}),`
+`]}),`
+`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`clip-path`}),` 元素 `,n.jsx(t.code,{children:`clientWidth`}),`, `,n.jsx(t.code,{children:`clientHeight`}),`, `,n.jsx(t.code,{children:`computedStyle`}),` 保持不变:
+仅视觉上裁剪, 元素尺寸仍为原本尺寸, 原始布局仍然保留.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.code,{children:`clip-path`}),` 元素非可见部分无法响应点击事件.`]}),`
+`,n.jsxs(t.li,{children:[n.jsx(t.a,{href:`https://developer.mozilla.org/docs/Web/SVG/Attribute/fill-rule`,children:n.jsx(t.code,{children:`<fill-rule>`})}),`
+用于确定复杂路径构成的图形的内部与外部, 内部填充, 外部透明.`]}),`
+`]}),`
+`,n.jsx(t.p,{children:n.jsx(t.img,{alt:`NonZero Fill Rule`,src:r,title:`NonZero Fill Rule`})}),`
+`,n.jsx(t.p,{children:n.jsx(t.img,{alt:`EvenOdd Fill Rule`,src:i,title:`EvenOdd Fill Rule`})}),`
+`,n.jsx(n.Fragment,{children:n.jsx(t.pre,{className:`shiki shiki-themes github-light github-dark`,style:{"--shiki-dark":`#e1e4e8`,"--shiki-light":`#24292e`,"--shiki-dark-bg":`#24292e`,"--shiki-light-bg":`#ffffff`},tabIndex:`0`,icon:`<svg viewBox="0 0 24 24"><path d="M 6,1 C 4.354992,1 3,2.354992 3,4 v 16 c 0,1.645008 1.354992,3 3,3 h 12 c 1.645008,0 3,-1.354992 3,-3 V 8 7 A 1.0001,1.0001 0 0 0 20.707031,6.2929687 l -5,-5 A 1.0001,1.0001 0 0 0 15,1 h -1 z m 0,2 h 7 v 3 c 0,1.645008 1.354992,3 3,3 h 3 v 11 c 0,0.564129 -0.435871,1 -1,1 H 6 C 5.4358712,21 5,20.564129 5,20 V 4 C 5,3.4358712 5.4358712,3 6,3 Z M 15,3.4140625 18.585937,7 H 16 C 15.435871,7 15,6.5641288 15,6 Z" fill="currentColor" /></svg>`,children:n.jsx(t.code,{dangerouslySetInnerHTML:{__html:`<span class="line"><span style="--shiki-dark:#b392f0;--shiki-light:#6f42c1">.clip-path </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">{</span></span>
+<span class="line"><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">  clip-path</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">: </span><span style="--shiki-dark:#b392f0;--shiki-light:#6f42c1">inset</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">(</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">10% 20% 30% 40%</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">)</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">;</span></span>
+<span class="line"><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">  clip-path</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">: </span><span style="--shiki-dark:#b392f0;--shiki-light:#6f42c1">circle</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">(</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">50% </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">at </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">50% 50%</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">)</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">;</span></span>
+<span class="line"><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">  clip-path</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">: </span><span style="--shiki-dark:#b392f0;--shiki-light:#6f42c1">ellipse</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">(</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">50% 25% </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">at </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">50% 50%</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">)</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">;</span></span>
+<span class="line"><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">  clip-path</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">: </span><span style="--shiki-dark:#b392f0;--shiki-light:#6f42c1">polygon</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">(</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">0 0</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">, </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">100% 0</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">, </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">100% 100%</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">, </span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">0 100%</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">)</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">;</span></span>
+<span class="line"><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">  clip-path</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">: </span><span style="--shiki-dark:#b392f0;--shiki-light:#6f42c1">path</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">(</span><span style="--shiki-dark:#9ecbff;--shiki-light:#032f62">&#x27;M 0 0 L 100 0 L 100 100 L 0 100 Z&#x27;</span><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">)</span><span style="--shiki-dark:#f97583;--shiki-light:#d73a49">;</span></span>
+<span class="line"><span style="--shiki-dark:#79b8ff;--shiki-light:#005cc5">}</span></span>`}})})})]})}function u(e={}){let{wrapper:t}=e.components||{};return t?n.jsx(t,{...e,children:n.jsx(l,{...e})}):l(e)}var d=new Date(1798796683e3);export{o as _markdown,u as default,a as frontmatter,d as lastModified,s as structuredData,c as toc};

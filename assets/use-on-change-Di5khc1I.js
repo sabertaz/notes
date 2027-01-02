@@ -1,0 +1,1 @@
+import{pt as e,ut as t}from"./jsx-runtime-Cc41bMZE.js";var n=e(t(),1);function r(e,t){return e===t?!0:Array.isArray(e)&&Array.isArray(t)?t.length===e.length&&e.every((e,n)=>r(e,t[n])):!1}function i(e,t,i=(e,t)=>!r(e,t)){let[a,o]=n.useState(e);i(a,e)&&(t(e,a),o(e))}export{r as n,i as t};

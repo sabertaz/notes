@@ -1,0 +1,1 @@
+[{"_1":2},"routes/llms.mdx",{"_3":4},"data","# Directory Traversal (/web/security/directory)\n\n## Attack [#attack]\n\n```bash\nGET /../../../passwd.key HTTP/1.1\n```\n\n## Protection [#protection]\n\n- 检查请求路径是否安全, 否则不返回响应.\n- Use mature hosting service.\n- Use indirect file reference.\n- Sanitize file reference."]

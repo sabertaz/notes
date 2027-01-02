@@ -1,0 +1,1 @@
+[{"_1":2},"routes/llms.mdx",{"_3":4},"data","# Primitive (/language/cpp/primitive)\n\n## Union [#union]\n\n匿名联合具有以下性质:\n\n- 没有对象的全局匿名联合必须 static\n- 只可定义 public 成员\n- 数据成员与联合本身作用域相同\n- 数据成员共享存储空间\n\n### 位段 [#位段]\n\nclass/struct/union 都可定义位段成员, 但类型必须为 char/short/int/enum, 不可为 long/float/array/class"]

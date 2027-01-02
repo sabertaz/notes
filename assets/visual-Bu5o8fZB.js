@@ -1,0 +1,14 @@
+import{t as e}from"./jsx-runtime-Cc41bMZE.js";import{t}from"./server.browser-1vc4CRSt.js";var n=e(),r={title:`Visual`,tags:[`Programming`,`Vim`]};function i(e){return t()?"可视模式:\n\n| 命令    | 作用                                    |\n| :------ | :-------------------------------------- |\n| `v`     | 激活面向字符的可视模式                  |\n| `V`     | 激活面向行的可视模式                    |\n| `<C-v>` | 激活面向列块的可视模式                  |\n| `gv`    | 重选上次的高亮选区                      |\n| `gq`    | Split selected line into multiple lines |\n| `o`     | 切换高亮选区的活动端                    |\n":null}var a=e=>[{content:`可视模式:`},{content:`| 命令  | 作用          |
+| --- | ----------- |
+| \`v\` | 激活面向字符的可视模式 |`,table:`table-0`},{content:`| 命令  | 作用         |
+| --- | ---------- |
+| \`V\` | 激活面向行的可视模式 |`,table:`table-0`},{content:`| 命令      | 作用          |
+| ------- | ----------- |
+| \`<C-v>\` | 激活面向列块的可视模式 |`,table:`table-0`},{content:`| 命令   | 作用        |
+| ---- | --------- |
+| \`gv\` | 重选上次的高亮选区 |`,table:`table-0`},{content:`| 命令   | 作用                                      |
+| ---- | --------------------------------------- |
+| \`gq\` | Split selected line into multiple lines |`,table:`table-0`},{content:`| 命令  | 作用         |
+| --- | ---------- |
+| \`o\` | 切换高亮选区的活动端 |`,table:`table-0`}],o=e=>[];function s(e){let t={code:`code`,p:`p`,table:`table`,tbody:`tbody`,td:`td`,th:`th`,thead:`thead`,tr:`tr`,...e.components};return n.jsxs(n.Fragment,{children:[n.jsx(t.p,{children:`可视模式:`}),`
+`,n.jsxs(t.table,{children:[n.jsx(t.thead,{children:n.jsxs(t.tr,{children:[n.jsx(t.th,{style:{textAlign:`left`},children:`命令`}),n.jsx(t.th,{style:{textAlign:`left`},children:`作用`})]})}),n.jsxs(t.tbody,{children:[n.jsxs(t.tr,{children:[n.jsx(t.td,{style:{textAlign:`left`},children:n.jsx(t.code,{children:`v`})}),n.jsx(t.td,{style:{textAlign:`left`},children:`激活面向字符的可视模式`})]}),n.jsxs(t.tr,{children:[n.jsx(t.td,{style:{textAlign:`left`},children:n.jsx(t.code,{children:`V`})}),n.jsx(t.td,{style:{textAlign:`left`},children:`激活面向行的可视模式`})]}),n.jsxs(t.tr,{children:[n.jsx(t.td,{style:{textAlign:`left`},children:n.jsx(t.code,{children:`<C-v>`})}),n.jsx(t.td,{style:{textAlign:`left`},children:`激活面向列块的可视模式`})]}),n.jsxs(t.tr,{children:[n.jsx(t.td,{style:{textAlign:`left`},children:n.jsx(t.code,{children:`gv`})}),n.jsx(t.td,{style:{textAlign:`left`},children:`重选上次的高亮选区`})]}),n.jsxs(t.tr,{children:[n.jsx(t.td,{style:{textAlign:`left`},children:n.jsx(t.code,{children:`gq`})}),n.jsx(t.td,{style:{textAlign:`left`},children:`Split selected line into multiple lines`})]}),n.jsxs(t.tr,{children:[n.jsx(t.td,{style:{textAlign:`left`},children:n.jsx(t.code,{children:`o`})}),n.jsx(t.td,{style:{textAlign:`left`},children:`切换高亮选区的活动端`})]})]})]})]})}function c(e={}){let{wrapper:t}=e.components||{};return t?n.jsx(t,{...e,children:n.jsx(s,{...e})}):s(e)}var l=new Date(1798796683e3);export{i as _markdown,c as default,r as frontmatter,l as lastModified,a as structuredData,o as toc};

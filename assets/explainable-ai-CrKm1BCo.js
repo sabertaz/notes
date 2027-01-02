@@ -1,0 +1,29 @@
+import{t as e}from"./jsx-runtime-Cc41bMZE.js";import{t}from"./server.browser-1vc4CRSt.js";var n=e(),r={title:`Explainable AI`,tags:[`AI`,`XAI`,`Explainable`]};function i(e){return t()?`## Local Explanation [#local-explanation]
+
+Explain the decision of a single instance
+(why do you think this image is a \`cat\`):
+
+- Saliency map:
+  use gradient to highlight most important pixels for model's decision
+  $|\\frac{\\partial{e}}{\\partial{x_n}}|$.
+- Probing:
+  perturb input and observe how prediction changes (via 3rd NNs).
+
+## Global Explanation [#global-explanation]
+
+Explain the whole model (what does a \`cat\` look like).
+`:null}var a=e=>[{content:`Local Explanation`,id:`local-explanation`},{content:"Explain the decision of a single instance\n(why do you think this image is a `cat`):"},{content:`Saliency map:
+use gradient to highlight most important pixels for model's decision
+$|\\frac{\\partial{e}}{\\partial{x_n}}|$.`},{content:`Probing:
+perturb input and observe how prediction changes (via 3rd NNs).`},{content:`Global Explanation`,id:`global-explanation`},{content:"Explain the whole model (what does a `cat` look like)."}],o=e=>[{depth:2,url:`#local-explanation`,title:n.jsx(n.Fragment,{children:`Local Explanation`})},{depth:2,url:`#global-explanation`,title:n.jsx(n.Fragment,{children:`Global Explanation`})}];function s(e){let t={annotation:`annotation`,code:`code`,h2:`h2`,li:`li`,math:`math`,mfrac:`mfrac`,mi:`mi`,mrow:`mrow`,msub:`msub`,p:`p`,semantics:`semantics`,span:`span`,ul:`ul`,...e.components};return n.jsxs(n.Fragment,{children:[n.jsx(t.h2,{id:`local-explanation`,children:`Local Explanation`}),`
+`,n.jsxs(t.p,{children:[`Explain the decision of a single instance
+(why do you think this image is a `,n.jsx(t.code,{children:`cat`}),`):`]}),`
+`,n.jsxs(t.ul,{children:[`
+`,n.jsxs(t.li,{children:[`Saliency map:
+use gradient to highlight most important pixels for model's decision
+`,n.jsxs(t.span,{className:`katex`,children:[n.jsx(t.span,{className:`katex-mathml`,children:n.jsx(t.math,{xmlns:`http://www.w3.org/1998/Math/MathML`,children:n.jsxs(t.semantics,{children:[n.jsxs(t.mrow,{children:[n.jsx(t.mi,{mathvariant:`normal`,children:`∣`}),n.jsxs(t.mfrac,{children:[n.jsxs(t.mrow,{children:[n.jsx(t.mi,{mathvariant:`normal`,children:`∂`}),n.jsx(t.mi,{children:`e`})]}),n.jsxs(t.mrow,{children:[n.jsx(t.mi,{mathvariant:`normal`,children:`∂`}),n.jsxs(t.msub,{children:[n.jsx(t.mi,{children:`x`}),n.jsx(t.mi,{children:`n`})]})]})]}),n.jsx(t.mi,{mathvariant:`normal`,children:`∣`})]}),n.jsx(t.annotation,{encoding:`application/x-tex`,children:`|\\frac{\\partial{e}}{\\partial{x_n}}|`})]})})}),n.jsx(t.span,{className:`katex-html`,"aria-hidden":`true`,children:n.jsxs(t.span,{className:`base`,children:[n.jsx(t.span,{className:`strut`,style:{height:`1.3252em`,verticalAlign:`-0.4451em`}}),n.jsx(t.span,{className:`mord`,children:`∣`}),n.jsxs(t.span,{className:`mord`,children:[n.jsx(t.span,{className:`mopen nulldelimiter`}),n.jsx(t.span,{className:`mfrac`,children:n.jsxs(t.span,{className:`vlist-t vlist-t2`,children:[n.jsxs(t.span,{className:`vlist-r`,children:[n.jsxs(t.span,{className:`vlist`,style:{height:`0.8801em`},children:[n.jsxs(t.span,{style:{top:`-2.655em`},children:[n.jsx(t.span,{className:`pstrut`,style:{height:`3em`}}),n.jsx(t.span,{className:`sizing reset-size6 size3 mtight`,children:n.jsxs(t.span,{className:`mord mtight`,children:[n.jsx(t.span,{className:`mord mtight`,style:{marginRight:`0.0556em`},children:`∂`}),n.jsx(t.span,{className:`mord mtight`,children:n.jsxs(t.span,{className:`mord mtight`,children:[n.jsx(t.span,{className:`mord mathnormal mtight`,children:`x`}),n.jsx(t.span,{className:`msupsub`,children:n.jsxs(t.span,{className:`vlist-t vlist-t2`,children:[n.jsxs(t.span,{className:`vlist-r`,children:[n.jsx(t.span,{className:`vlist`,style:{height:`0.1645em`},children:n.jsxs(t.span,{style:{top:`-2.357em`,marginLeft:`0em`,marginRight:`0.0714em`},children:[n.jsx(t.span,{className:`pstrut`,style:{height:`2.5em`}}),n.jsx(t.span,{className:`sizing reset-size3 size1 mtight`,children:n.jsx(t.span,{className:`mord mathnormal mtight`,children:`n`})})]})}),n.jsx(t.span,{className:`vlist-s`,children:`​`})]}),n.jsx(t.span,{className:`vlist-r`,children:n.jsx(t.span,{className:`vlist`,style:{height:`0.143em`},children:n.jsx(t.span,{})})})]})})]})})]})})]}),n.jsxs(t.span,{style:{top:`-3.23em`},children:[n.jsx(t.span,{className:`pstrut`,style:{height:`3em`}}),n.jsx(t.span,{className:`frac-line`,style:{borderBottomWidth:`0.04em`}})]}),n.jsxs(t.span,{style:{top:`-3.394em`},children:[n.jsx(t.span,{className:`pstrut`,style:{height:`3em`}}),n.jsx(t.span,{className:`sizing reset-size6 size3 mtight`,children:n.jsxs(t.span,{className:`mord mtight`,children:[n.jsx(t.span,{className:`mord mtight`,style:{marginRight:`0.0556em`},children:`∂`}),n.jsx(t.span,{className:`mord mtight`,children:n.jsx(t.span,{className:`mord mathnormal mtight`,children:`e`})})]})})]})]}),n.jsx(t.span,{className:`vlist-s`,children:`​`})]}),n.jsx(t.span,{className:`vlist-r`,children:n.jsx(t.span,{className:`vlist`,style:{height:`0.4451em`},children:n.jsx(t.span,{})})})]})}),n.jsx(t.span,{className:`mclose nulldelimiter`})]}),n.jsx(t.span,{className:`mord`,children:`∣`})]})})]}),`.`]}),`
+`,n.jsx(t.li,{children:`Probing:
+perturb input and observe how prediction changes (via 3rd NNs).`}),`
+`]}),`
+`,n.jsx(t.h2,{id:`global-explanation`,children:`Global Explanation`}),`
+`,n.jsxs(t.p,{children:[`Explain the whole model (what does a `,n.jsx(t.code,{children:`cat`}),` look like).`]})]})}function c(e={}){let{wrapper:t}=e.components||{};return t?n.jsx(t,{...e,children:n.jsx(s,{...e})}):s(e)}var l=new Date(1798796683e3);export{i as _markdown,c as default,r as frontmatter,l as lastModified,a as structuredData,o as toc};

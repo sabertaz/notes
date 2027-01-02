@@ -1,0 +1,1 @@
+[{"_1":2},"routes/llms.mdx",{"_3":4},"data","# Toolchain (/web/network/toolchain)\n\n- `ifconfig` + `egrep`.\n- `netstat` + `egrep`.\n- `tcpdump`.\n- `nslookup`.\n- `wireshark`.\n\n```bash\nsudo dpkg-reconfigure wireshark-common\nsudo gpasswd -a $USER wireshark\n```"]

@@ -1,0 +1,1 @@
+[{"_1":2},"routes/llms.mdx",{"_3":4},"data","# Exception (/ai/python/exception)\n\n```python\ntry:\n  answer = int(first_number) / int(second_number)\nexcept ZeroDivisionError:\n  print(\"You can't divide by 0!\")\nelse:\n  print(answer)\n```"]

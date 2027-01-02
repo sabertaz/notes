@@ -1,0 +1,1 @@
+[{"_1":2},"routes/llms.mdx",{"_3":4},"data","# Machine Learning (/ai/ml)\n\n## Paradigms [#paradigms]\n\n- [Supervised Learning](./supervised.md) - 回归、分类、结构化学习\n- [Unsupervised Learning](./unsupervised.md) - PCA、词嵌入、VAE、GAN"]

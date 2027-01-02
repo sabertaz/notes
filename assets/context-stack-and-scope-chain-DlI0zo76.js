@@ -1,0 +1,1 @@
+var e=`/notes/assets/context-stack-and-scope-chain-CUfb-EkR.png`;export{e as t};

@@ -1,0 +1,1 @@
+[{"_1":2},"routes/llms.mdx",{"_3":4},"data","# State Machine (/language/verilog/state-machine)\n\n## Finite [#finite]\n\n- reset: initial state\n- default: illegal/unreachable state\n\n## Arithmetic [#arithmetic]\n\n- state box: moore fsm\n- conditional box: mealy fsm\n- decision box: `x_input` = 0/1"]

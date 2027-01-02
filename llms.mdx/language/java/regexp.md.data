@@ -1,0 +1,1 @@
+[{"_1":2},"routes/llms.mdx",{"_3":4},"data","# Regular Expression (/language/java/regexp)\n\n`([字符]){数量}\\位置`.\n\n## Group [#group]\n\n- matcher.group(int)\n- 0 表示整个正则表达式, i 表示第 i 个圆括号"]
